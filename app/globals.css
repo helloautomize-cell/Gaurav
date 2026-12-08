@@ -1,0 +1,8 @@
+/* Global rules shared by every page. Page styles live next to each page and are scoped. */
+html, body { margin: 0; }
+body { background: #F8F5EF; }
+:root:has(.tk) body { background: #0D1236; }
+/* SVG labels written with font-family attributes use the self-hosted fonts. */
+svg text[font-family^="JetBrains Mono"], svg [font-family^="JetBrains Mono"] { font-family: var(--font-jbm), monospace; }
+svg text[font-family^="Instrument Serif"] { font-family: var(--font-is), serif; }
+svg text[font-family^="Instrument Sans"] { font-family: var(--font-isans), sans-serif; }

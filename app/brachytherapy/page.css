@@ -1,0 +1,652 @@
+/* Styles for this page, scoped under .pg-brachytherapy so pages never clash. */
+:root:has(.pg-brachytherapy){color-scheme:light;
+--paper:#F8F5EF;--paper-2:#EEF4F8;--ink:#151B3D;--ink-2:#4B5470;--line:#DDD8CE;--accent:#2265A3;--accent-h:#1A487A;--panel:#1F286B;--panel-2:#151B4A;--deep:#0D1236;--panel-ink:#F3F6FA;--sky:#2BB5E1;--sky-2:#BBE7F5;--alert:#B42318;--success:#1D7A4B;--wa:#25D366;
+--serif:var(--font-is),"Instrument Serif",Georgia,serif;--sans:var(--font-isans),"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:var(--font-jbm),"JetBrains Mono",ui-monospace,monospace;
+--max:1680px;--pad:clamp(20px,3.2vw,56px);--r:40px;--fs:17px;--ease:cubic-bezier(.2,.7,.1,1)}
+.pg-brachytherapy *{box-sizing:border-box;min-width:0}
+:root:has(.pg-brachytherapy){scroll-behavior:smooth;scroll-padding-top:90px;font-size:var(--fs)}
+:root.big:has(.pg-brachytherapy){--fs:19px}
+div.pg-brachytherapy{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.62 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.pg-brachytherapy img{max-width:100%;display:block}
+.pg-brachytherapy a{color:inherit}
+.pg-brachytherapy button{font:inherit;color:inherit}
+.pg-brachytherapy :focus-visible{outline:2.5px solid var(--sky);outline-offset:3px;border-radius:8px}
+.pg-brachytherapy .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.pg-brachytherapy .band{padding:clamp(80px,10vw,160px) 0}
+.pg-brachytherapy .eyebrow{font:500 12.5px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:12px;margin:0 0 22px}
+.pg-brachytherapy .eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+.pg-brachytherapy h1,.pg-brachytherapy h2,.pg-brachytherapy h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+.pg-brachytherapy h1{font-size:clamp(52px,7.4vw,128px);line-height:.94}
+.pg-brachytherapy h2{font-size:clamp(40px,5.6vw,88px);line-height:.98}
+.pg-brachytherapy h3{font-size:clamp(28px,2.6vw,40px);line-height:1.06}
+.pg-brachytherapy h1 em,.pg-brachytherapy h2 em,.pg-brachytherapy h3 em{color:var(--accent);font-style:italic}
+.pg-brachytherapy .dark h2 em,.pg-brachytherapy .dark h3 em{color:var(--sky)}
+.pg-brachytherapy p{margin:0 0 1em;max-width:66ch}
+.pg-brachytherapy .lede{font-size:clamp(18px,1.45vw,21px);color:var(--ink-2);max-width:56ch}
+.pg-brachytherapy .muted{color:var(--ink-2)}
+.pg-brachytherapy .note{font:500 11.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.pg-brachytherapy .dark{background:var(--panel);color:var(--panel-ink)}
+.pg-brachytherapy .dark .eyebrow{color:var(--sky)}
+.pg-brachytherapy .dark .lede,.pg-brachytherapy .dark p{color:#CBD1E6}
+.pg-brachytherapy svg.i{width:22px;height:22px;stroke:currentColor;stroke-width:1.75;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pg-brachytherapy .btn{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 8px 0 26px;border-radius:999px;font-weight:600;font-size:16.5px;text-decoration:none;border:0;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s;will-change:transform}
+.pg-brachytherapy .btn .ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;transition:transform .45s var(--ease)}
+.pg-brachytherapy .btn:hover .ic{transform:rotate(-45deg) scale(1.05)}
+.pg-brachytherapy .btn-p{background:var(--accent);color:#fff;box-shadow:0 14px 30px -14px rgba(34,101,163,.8)}
+.pg-brachytherapy .btn-p .ic{background:#fff;color:var(--accent)}
+.pg-brachytherapy .btn-p:hover{background:var(--accent-h)}
+.pg-brachytherapy .btn-o{box-shadow:inset 0 0 0 1.5px var(--panel);color:var(--panel);padding:0 26px}
+.pg-brachytherapy .btn-o:hover{background:var(--panel);color:#fff}
+.pg-brachytherapy .btn-l{background:#fff;color:var(--panel)}
+.pg-brachytherapy .btn-l .ic{background:var(--panel);color:#fff}
+.pg-brachytherapy .btn-g{box-shadow:inset 0 0 0 1.5px rgba(243,246,250,.45);color:#fff;padding:0 26px}
+.pg-brachytherapy .btn-g:hover{background:rgba(255,255,255,.1)}
+.pg-brachytherapy .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pg-brachytherapy .slot{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 20% 10%,#FFFFFF 0,#E3ECF5 45%,#C9DAEB 100%);display:flex;align-items:flex-end;isolation:isolate}
+.pg-brachytherapy .slot::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 80% 90%,rgba(43,181,225,.28),transparent 70%),radial-gradient(50% 40% at 10% 100%,rgba(31,40,107,.18),transparent 70%);z-index:-1}
+.pg-brachytherapy .slot::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.12 0 0 0 0 0.3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");z-index:-1;mix-blend-mode:multiply}
+.pg-brachytherapy .slot .sl{margin:16px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);border-radius:14px;padding:9px 13px;font-size:13.5px;line-height:1.3;color:var(--ink);max-width:calc(100% - 32px)}
+.pg-brachytherapy .slot .sl b{font:500 11px/1 var(--mono);letter-spacing:.1em;color:var(--accent);white-space:nowrap}
+.pg-brachytherapy .slot .cam{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.6);display:grid;place-items:center;color:var(--accent)}
+.pg-brachytherapy .slot.dk{background:radial-gradient(120% 90% at 20% 10%,#2A3478 0,#1C2463 50%,#121845 100%)}
+.pg-brachytherapy .slot.dk .sl{background:rgba(13,18,54,.6);color:#E7EBF7;border-color:rgba(255,255,255,.15)}
+.pg-brachytherapy .slot.dk .sl b{color:var(--sky)}
+.pg-brachytherapy .slot.dk .cam{background:rgba(255,255,255,.08);color:var(--sky)}
+.pg-brachytherapy .aicap{position:absolute;left:14px;bottom:14px;background:rgba(13,18,54,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:12.5px;padding:6px 12px;border-radius:999px}
+.pg-brachytherapy #prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--sky),var(--accent));transform-origin:0 50%;transform:scaleX(0);z-index:90}
+.pg-brachytherapy .util{background:var(--deep);color:#DCE1F0;font-size:14px}
+.pg-brachytherapy .util .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:40px;flex-wrap:wrap}
+.pg-brachytherapy .util b{color:var(--sky);font-weight:600}
+.pg-brachytherapy .util .r{display:flex;gap:20px;align-items:center}
+.pg-brachytherapy .util a{text-decoration:none}
+.pg-brachytherapy .tsz{display:flex;gap:4px}
+.pg-brachytherapy .tsz button{background:transparent;border:1px solid rgba(243,246,250,.28);color:#DCE1F0;border-radius:6px;min-width:34px;height:28px;cursor:pointer;font-size:13px}
+.pg-brachytherapy .tsz button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.pg-brachytherapy header.top{position:sticky;top:0;z-index:80;transition:background .4s,box-shadow .4s}
+.pg-brachytherapy header.top.s{background:rgba(248,245,239,.82);backdrop-filter:saturate(1.5) blur(16px);-webkit-backdrop-filter:saturate(1.5) blur(16px);box-shadow:0 1px 0 var(--line)}
+.pg-brachytherapy header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:86px;transition:min-height .4s}
+.pg-brachytherapy header.top.s .wrap{min-height:68px}
+.pg-brachytherapy .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.pg-brachytherapy .brand img{width:48px;height:48px;transition:width .4s,height .4s}
+.pg-brachytherapy header.top.s .brand img{width:40px;height:40px}
+.pg-brachytherapy .brand b{display:block;font:400 25px/1 var(--serif);color:var(--panel)}
+.pg-brachytherapy .brand small{display:block;font:500 10.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-top:4px}
+.pg-brachytherapy nav.m{display:flex;gap:6px;background:rgba(255,255,255,.55);border:1px solid rgba(221,216,206,.8);border-radius:999px;padding:5px;backdrop-filter:blur(10px)}
+.pg-brachytherapy nav.m a{text-decoration:none;font-weight:500;font-size:15.5px;padding:10px 18px;border-radius:999px;transition:background .3s,color .3s}
+.pg-brachytherapy nav.m a:hover{background:var(--panel);color:#fff}
+.pg-brachytherapy .hb{min-height:50px;padding-left:22px}
+.pg-brachytherapy .hb .ic{width:36px;height:36px}
+.pg-brachytherapy .kick{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px 7px 8px;font-size:14.5px;color:var(--ink-2);margin-bottom:28px}
+.pg-brachytherapy .kick span{background:var(--panel);color:#fff;border-radius:999px;padding:4px 10px;font:500 11px/1.2 var(--mono);letter-spacing:.1em}
+.pg-brachytherapy .ld{opacity:0;transform:translateY(22px);animation:ldin-brachytherapy 1s var(--ease) forwards}
+.pg-brachytherapy .ld.d1{animation-delay:.25s}
+.pg-brachytherapy .ld.d2{animation-delay:.4s}
+.pg-brachytherapy .ld.d3{animation-delay:.55s}
+.pg-brachytherapy .ld.d4{animation-delay:.75s}
+.pg-brachytherapy .ld.d5{animation-delay:.95s}
+@keyframes ldin-brachytherapy{to{opacity:1;transform:none}}
+.pg-brachytherapy .status{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-size:15px;color:var(--ink-2);background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:9px 18px 9px 13px}
+.pg-brachytherapy .status i{width:9px;height:9px;border-radius:50%;background:#98A1B8}
+.pg-brachytherapy .status.open i{background:var(--success);animation:pulse-brachytherapy 2.2s infinite}
+.pg-brachytherapy .status b{color:var(--ink);font-weight:600}
+@keyframes pulse-brachytherapy{0%{box-shadow:0 0 0 0 rgba(29,122,75,.5)}70%{box-shadow:0 0 0 10px rgba(29,122,75,0)}100%{box-shadow:0 0 0 0 rgba(29,122,75,0)}}
+.pg-brachytherapy .spot{--mx:50%;--my:50%}
+.pg-brachytherapy .spot::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx) var(--my),rgba(43,181,225,.14),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none;z-index:0}
+.pg-brachytherapy .spot:hover::before{opacity:1}
+.pg-brachytherapy .spot>*{position:relative;z-index:1}
+.pg-brachytherapy footer{background:var(--deep);color:#E7EBF7;margin-top:clamp(60px,8vw,100px);padding:clamp(60px,7vw,100px) 0 0;border-radius:var(--r) var(--r) 0 0}
+.pg-brachytherapy .fq{font:italic 400 clamp(34px,4vw,64px)/1.08 var(--serif);max-width:22ch;margin-bottom:60px}
+.pg-brachytherapy .fq em{color:var(--sky)}
+.pg-brachytherapy .fcols{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:30px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy .fcols h4{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky-2);margin:0 0 14px}
+.pg-brachytherapy .fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.pg-brachytherapy .fcols a{text-decoration:none;color:#D7DCEC;font-size:15.5px;display:inline-block;padding:6px 0}
+.pg-brachytherapy .fcols a:hover{color:#fff}
+.pg-brachytherapy .fcols p{font-size:15.5px;color:#D7DCEC}
+.pg-brachytherapy .disc{font-size:14px;color:#AEB4CF;max-width:90ch;padding-top:22px}
+.pg-brachytherapy .fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:10px 0 30px;font-size:14px;color:#C9CEE3;align-items:center}
+.pg-brachytherapy .fbot a{color:#fff;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:48px}
+.pg-brachytherapy .dock{position:fixed;right:28px;bottom:28px;z-index:85;display:flex;flex-direction:column;gap:12px;align-items:flex-end;transform:translateY(30px);opacity:0;pointer-events:none;transition:opacity .5s,transform .5s var(--ease)}
+.pg-brachytherapy .dock.show{opacity:1;transform:none;pointer-events:auto}
+.pg-brachytherapy .dock a{display:flex;align-items:center;gap:0;height:62px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15.5px;box-shadow:0 18px 40px -14px rgba(13,18,54,.55);overflow:hidden;transition:gap .4s var(--ease)}
+.pg-brachytherapy .dock a span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .5s var(--ease),padding .5s var(--ease)}
+.pg-brachytherapy .dock a:hover span,.pg-brachytherapy .dock a:focus-visible span{max-width:200px;padding-left:22px}
+.pg-brachytherapy .dock a .o{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;flex:none}
+.pg-brachytherapy .dock .wa{background:var(--wa);color:#fff}
+.pg-brachytherapy .dock .wa .o svg{width:32px;height:32px;fill:#fff}
+.pg-brachytherapy .dock .wa::after{content:"";position:absolute;right:0;bottom:0;width:62px;height:62px;border-radius:50%;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:wap-brachytherapy 2.4s infinite;pointer-events:none}
+@keyframes wap-brachytherapy{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}80%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.pg-brachytherapy .dock .bk{background:var(--accent);color:#fff}
+.pg-brachytherapy .dock .bk .o svg{width:26px;height:26px}
+.pg-brachytherapy .dock a{position:relative}
+.pg-brachytherapy .mbar{display:none}
+.js .pg-brachytherapy .rv{opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
+.js .pg-brachytherapy .rv.in{opacity:1;transform:none;filter:none}
+.pg-brachytherapy .rv.d1{transition-delay:.1s}
+.pg-brachytherapy .rv.d2{transition-delay:.2s}
+.pg-brachytherapy .rv.d3{transition-delay:.3s}
+.pg-brachytherapy .rv.d4{transition-delay:.4s}
+.js .pg-brachytherapy .wipe{clip-path:inset(0 0 100% 0 round 30px);transition:clip-path 1.3s var(--ease)}
+.js .pg-brachytherapy .wipe.in{clip-path:inset(0 0 0 0 round 30px)}
+.js .pg-brachytherapy .hl{background:linear-gradient(transparent 62%,rgba(43,181,225,.32) 62%) no-repeat 0 0/0% 100%;transition:background-size 1.2s .3s var(--ease)}
+.js .pg-brachytherapy .hl.in,.js .pg-brachytherapy .in .hl{background-size:100% 100%}
+@media(max-width:1180px){.pg-brachytherapy nav.m{display:none}
+.pg-brachytherapy .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.pg-brachytherapy .dock{display:none}}
+@media(max-width:1023px){.pg-brachytherapy .mbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:95;background:var(--panel);border-radius:22px 22px 0 0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px -10px rgba(13,18,54,.5)}
+.pg-brachytherapy .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;border-radius:14px}
+.pg-brachytherapy .mbar a:first-child{background:var(--accent)}
+.pg-brachytherapy .mbar a:last-child svg{fill:var(--wa)}
+div.pg-brachytherapy{padding-bottom:86px}
+.pg-brachytherapy .util .hide-s{display:none}}
+@media(max-width:640px){:root:has(.pg-brachytherapy){--r:28px}
+.pg-brachytherapy .util{font-size:13px}
+.pg-brachytherapy header.top .wrap{min-height:64px}
+.pg-brachytherapy .brand img{width:38px;height:38px}
+.pg-brachytherapy .brand b{font-size:21px}
+.pg-brachytherapy .brand small{display:none}
+.pg-brachytherapy .hb{display:none}}
+@media(prefers-reduced-motion:reduce){.pg-brachytherapy *,.pg-brachytherapy *::before,.pg-brachytherapy *::after{animation:none!important;transition:none!important}
+:root:has(.pg-brachytherapy){scroll-behavior:auto}
+.pg-brachytherapy .ld,.js .pg-brachytherapy .rv{opacity:1;transform:none;filter:none}}
+:root:has(.pg-brachytherapy){scroll-padding-top:140px}
+.pg-brachytherapy .crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:24px}
+.pg-brachytherapy .crumb a{text-decoration:none;color:var(--accent)}
+.pg-brachytherapy .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.pg-brachytherapy .ln>span{display:inline-block;transform:translateY(105%);animation:rise-brachytherapy 1.1s var(--ease) forwards}
+@keyframes rise-brachytherapy{to{transform:none}}
+.pg-brachytherapy .chero{position:relative;padding:clamp(24px,3.5vw,50px) 0 0;overflow:hidden}
+.pg-brachytherapy .chero::before{content:"";position:absolute;right:-12%;top:-25%;width:60vw;height:60vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(43,181,225,.15),transparent);pointer-events:none}
+.pg-brachytherapy .chgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,90px);align-items:center;position:relative}
+.pg-brachytherapy .ckick{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-size:14.5px;color:var(--ink-2);margin-bottom:26px}
+.pg-brachytherapy .ckick .ib{width:38px;height:38px;border-radius:50%;background:var(--panel);color:#fff;display:grid;place-items:center}
+.pg-brachytherapy .ckick .ib svg{width:24px;height:24px}
+.pg-brachytherapy .tic .tg{fill:var(--sky);stroke:none}
+.pg-brachytherapy .tic .tg2{stroke:var(--sky)}
+.pg-brachytherapy .chero h1{font-size:clamp(46px,5.4vw,96px);line-height:.98;margin-bottom:26px}
+.pg-brachytherapy .scard2{position:relative;margin:0;background:var(--deep);border-radius:34px;padding:14px;box-shadow:0 60px 100px -50px rgba(13,18,54,.7);width:100%;max-width:min(600px,calc(100svh - 230px));justify-self:end}
+.pg-brachytherapy .sbox{position:relative;aspect-ratio:1;border-radius:24px;overflow:hidden;background:#070B26}
+.pg-brachytherapy .sbox svg{position:absolute;inset:0;width:100%;height:100%}
+.pg-brachytherapy .sbox .hud{position:absolute;left:16px;right:16px;top:14px;display:flex;justify-content:space-between;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8B93BC;z-index:3}
+.pg-brachytherapy .pill{position:absolute;z-index:3;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;white-space:nowrap;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s var(--ease)}
+.pg-brachytherapy .pill.on{opacity:1;transform:none}
+.pg-brachytherapy .oar{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .5s}
+.pg-brachytherapy .show-oar .oar{opacity:1}
+.pg-brachytherapy .show-oar .pill{opacity:0!important}
+.pg-brachytherapy .oar circle{fill:rgba(242,193,78,.12);stroke:#F2C14E;stroke-width:2;stroke-dasharray:5 4}
+.pg-brachytherapy .oar text{font:600 15px var(--font-isans),"Instrument Sans",sans-serif;fill:#fff;paint-order:stroke;stroke:#070B26;stroke-width:4px}
+.pg-brachytherapy .stog{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 6px 4px;color:#AEB5D3;font-size:14px}
+.pg-brachytherapy .sw{position:relative;width:52px;height:30px;border-radius:999px;background:rgba(255,255,255,.16);border:0;cursor:pointer;flex:none;transition:background .3s}
+.pg-brachytherapy .sw::after{content:"";position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .4s var(--ease)}
+.pg-brachytherapy .sw[aria-pressed=true]{background:var(--sky)}
+.pg-brachytherapy .sw[aria-pressed=true]::after{transform:translateX(22px)}
+.pg-brachytherapy .cfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(50px,6vw,90px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pg-brachytherapy .cfacts div{padding:24px 24px 24px 0}
+.pg-brachytherapy .cfacts div+div{padding-left:28px;border-left:1px solid var(--line)}
+.pg-brachytherapy .cfacts small{display:block;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.pg-brachytherapy .cfacts b{font:400 clamp(26px,2.4vw,38px)/1.1 var(--serif);font-weight:400}
+.pg-brachytherapy .otp{position:sticky;top:68px;z-index:70;pointer-events:none}
+.pg-brachytherapy .otp-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;background:rgba(255,255,255,.8);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line);border-radius:999px;padding:5px;width:max-content;max-width:100%;margin:10px auto 0;pointer-events:auto;box-shadow:0 14px 30px -20px rgba(13,18,54,.4)}
+.pg-brachytherapy .otp-in::-webkit-scrollbar{display:none}
+.pg-brachytherapy .otp a{flex:none;text-decoration:none;font-size:14.5px;font-weight:500;padding:9px 16px;border-radius:999px;color:var(--ink-2);transition:background .3s,color .3s}
+.pg-brachytherapy .otp a.on{background:var(--panel);color:#fff}
+.pg-brachytherapy .ugrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(30px,5vw,90px);align-items:start}
+.pg-brachytherapy .ugrid .p1{font:400 clamp(24px,2.1vw,34px)/1.3 var(--serif);color:var(--ink);max-width:36ch}
+.pg-brachytherapy .ugrid .p1::first-letter{float:left;font-size:3.3em;line-height:.82;padding:.06em .1em 0 0;color:var(--accent);font-style:italic}
+.pg-brachytherapy .ugrid .p2{font-size:18.5px;color:var(--ink-2);margin-top:20px;max-width:62ch}
+.pg-brachytherapy .istat{background:var(--panel);color:#fff;border-radius:32px;padding:32px;position:sticky;top:150px}
+.pg-brachytherapy .istat .n{font:400 clamp(90px,9vw,150px)/.85 var(--serif);letter-spacing:-.03em}
+.pg-brachytherapy .istat .n span{font-size:.32em;color:var(--sky);margin-left:8px;letter-spacing:0}
+.pg-brachytherapy .istat p{color:#D2D8EC;font-size:17.5px;margin:18px 0 12px}
+.pg-brachytherapy .istat small{font:500 11px var(--mono);letter-spacing:.1em;color:var(--sky-2)}
+.pg-brachytherapy .istat.alt{background:var(--paper-2);color:var(--ink)}
+.pg-brachytherapy .istat.alt p{color:var(--ink-2)}
+.pg-brachytherapy .istat .bigic{width:120px;height:120px;color:var(--panel);margin-bottom:10px}
+.pg-brachytherapy .istat .bigic path,.pg-brachytherapy .istat .bigic ellipse,.pg-brachytherapy .istat .bigic circle:not(.tg){stroke-dasharray:80;stroke-dashoffset:80;transition:stroke-dashoffset 2s var(--ease)}
+.pg-brachytherapy .istat.in .bigic path,.pg-brachytherapy .istat.in .bigic ellipse,.pg-brachytherapy .istat.in .bigic circle{stroke-dashoffset:0}
+.pg-brachytherapy .sites{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;margin-top:70px;border-radius:34px;background:#fff;border:1px solid var(--line);padding:16px}
+.pg-brachytherapy .slist{display:flex;flex-direction:column}
+.pg-brachytherapy .slist button{display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:18px 14px;font:400 clamp(22px,1.9vw,30px)/1.15 var(--serif);color:var(--ink-2);cursor:pointer;transition:color .3s,padding .5s var(--ease)}
+.pg-brachytherapy .slist button:last-child{border-bottom:0}
+.pg-brachytherapy .slist button i{font:500 11px var(--mono);font-style:normal;color:var(--ink-2)}
+.pg-brachytherapy .slist button[aria-selected=true]{color:var(--ink);padding-left:24px}
+.pg-brachytherapy .slist button[aria-selected=true] i{color:var(--accent)}
+.pg-brachytherapy .spane{position:relative;border-radius:24px;background:var(--panel);color:#fff;padding:clamp(28px,3vw,48px);display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;overflow:hidden}
+.pg-brachytherapy .spane .bg{position:absolute;right:-30px;top:-30px;width:300px;height:300px;color:rgba(43,181,225,.18)}
+.pg-brachytherapy .spane .bg svg{width:100%;height:100%;stroke-width:.8}
+.pg-brachytherapy .spane .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin-bottom:12px}
+.pg-brachytherapy .spane h3{font-size:clamp(34px,3vw,52px);color:#fff;margin-bottom:14px}
+.pg-brachytherapy .spane p{color:#D2D8EC;font-size:18px;margin:0;max-width:44ch}
+.pg-brachytherapy .spane .in{animation:bci-brachytherapy .6s var(--ease)}
+@keyframes bci-brachytherapy{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.pg-brachytherapy .shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.pg-brachytherapy .arrows{display:flex;gap:10px}
+.pg-brachytherapy .arrows button{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--panel);background:transparent;color:var(--panel);cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s}
+.pg-brachytherapy .arrows button:hover{background:var(--panel);color:#fff}
+.pg-brachytherapy .arrows button:first-child svg{transform:rotate(180deg)}
+.pg-brachytherapy .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:40px;padding:4px var(--pad) 20px;margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);cursor:grab}
+.pg-brachytherapy .track::-webkit-scrollbar{display:none}
+.pg-brachytherapy .track.drag{cursor:grabbing;scroll-snap-type:none}
+.pg-brachytherapy .sgn{flex:0 0 clamp(250px,24vw,330px);scroll-snap-align:start;border-radius:28px;background:#fff;border:1px solid var(--line);padding:26px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .6s var(--ease),box-shadow .6s;user-select:none}
+.pg-brachytherapy .sgn:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(13,18,54,.45)}
+.pg-brachytherapy .sgn .no{font:400 64px/1 var(--serif);color:var(--paper-2);-webkit-text-stroke:1.2px var(--accent)}
+.pg-brachytherapy .sgn p{font:400 clamp(22px,1.8vw,28px)/1.2 var(--serif);color:var(--ink);margin:0}
+.pg-brachytherapy .sbar{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.pg-brachytherapy .sbar i{display:block;height:100%;width:30%;background:var(--accent);border-radius:3px;transform-origin:0 50%}
+.pg-brachytherapy .snote{display:flex;gap:12px;align-items:flex-start;margin-top:22px;font-size:16px;color:var(--ink-2);max-width:80ch}
+.pg-brachytherapy .snote svg{color:var(--accent);margin-top:2px}
+.pg-brachytherapy .rtabs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);margin-top:50px;align-items:start}
+.pg-brachytherapy .rt{display:grid;gap:10px}
+.pg-brachytherapy .rt button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:24px;padding:20px 22px;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;transition:background .4s,color .4s,border-color .4s}
+.pg-brachytherapy .rt button i{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--paper-2);display:grid;place-items:center;font:500 12px var(--mono);font-style:normal;color:var(--accent);transition:background .4s,color .4s}
+.pg-brachytherapy .rt button b{font:400 clamp(24px,2vw,32px)/1.1 var(--serif);font-weight:400}
+.pg-brachytherapy .rt button small{font-size:14.5px;color:var(--ink-2)}
+.pg-brachytherapy .rt button[aria-selected=true]{background:var(--panel);color:#fff;border-color:var(--panel)}
+.pg-brachytherapy .rt button[aria-selected=true] i{background:var(--sky);color:var(--deep)}
+.pg-brachytherapy .rt button[aria-selected=true] small{color:#C9CEE3}
+.pg-brachytherapy .rpane{border-radius:32px;background:var(--paper-2);padding:clamp(26px,3vw,44px)}
+.pg-brachytherapy .rpane .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.pg-brachytherapy .rpane h3{font-size:clamp(32px,2.8vw,48px);margin-bottom:14px}
+.pg-brachytherapy .rpane p{font-size:18px;color:var(--ink-2)}
+.pg-brachytherapy .dots{display:grid;grid-template-columns:auto repeat(5,minmax(0,1fr));gap:7px;align-items:center;margin-top:22px;max-width:420px}
+.pg-brachytherapy .dots .wl{font:500 10.5px var(--mono);letter-spacing:.06em;color:var(--ink-2);padding-right:8px}
+.pg-brachytherapy .dots i{height:16px;border-radius:6px;background:#fff;transform:scale(.4);opacity:0;transition:transform .45s var(--ease),opacity .45s,background .3s}
+.pg-brachytherapy .dots i.f{transform:none;opacity:1;background:linear-gradient(150deg,#2BB5E1,#2265A3)}
+.pg-brachytherapy .course{display:flex;gap:10px;align-items:center;margin-top:18px;font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--panel)}
+.pg-brachytherapy .course b{font:400 24px var(--serif);text-transform:none;letter-spacing:0}
+.pg-brachytherapy .prot{border-radius:var(--r);margin:0 12px;padding:clamp(80px,9vw,140px) 0;background:radial-gradient(70% 50% at 0% 100%,#28327A,#1F286B 50%,#141A4C)}
+.pg-brachytherapy .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;margin-top:46px}
+.pg-brachytherapy .pmap{position:relative;aspect-ratio:1;border-radius:30px;overflow:hidden;background:#070B26;max-width:min(100%,calc(100svh - 160px))}
+.pg-brachytherapy .pmap svg{position:absolute;inset:0;width:100%;height:100%}
+.pg-brachytherapy .pmap .ov circle{fill:rgba(242,193,78,.06);stroke:#F2C14E;stroke-width:1.6;stroke-dasharray:5 4;transition:fill .4s,stroke-width .4s}
+.pg-brachytherapy .pmap .ov g.on circle{fill:rgba(242,193,78,.28);stroke-width:3;stroke-dasharray:none}
+.pg-brachytherapy .pmap .ov text{font:600 15px var(--font-isans),"Instrument Sans",sans-serif;fill:#fff;opacity:0;transition:opacity .4s;paint-order:stroke;stroke:#070B26;stroke-width:4px}
+.pg-brachytherapy .pmap .ov g.on text{opacity:1}
+.pg-brachytherapy .plist{display:grid;gap:12px}
+.pg-brachytherapy .pc{border-radius:24px;padding:22px 24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);cursor:default;transition:background .4s,border-color .4s,transform .5s var(--ease)}
+.pg-brachytherapy .pc.on{background:rgba(255,255,255,.1);border-color:rgba(242,193,78,.6);transform:translateX(8px)}
+.pg-brachytherapy .pc b{display:flex;align-items:center;gap:12px;font:400 clamp(24px,2vw,32px)/1.1 var(--serif);font-weight:400;color:#fff;margin-bottom:6px}
+.pg-brachytherapy .pc b::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #F2C14E;flex:none}
+.pg-brachytherapy .pc p{margin:0;font-size:16.5px}
+.pg-brachytherapy .river{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:60px}
+.pg-brachytherapy .river::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,var(--sky),var(--accent),var(--panel));transform-origin:0 50%;transform:scaleX(0);transition:transform 1.6s var(--ease)}
+.pg-brachytherapy .river.in::before{transform:scaleX(1)}
+.pg-brachytherapy .rcol .hd{position:relative;display:inline-flex;align-items:center;gap:10px;background:var(--paper);padding-right:14px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:22px;height:56px}
+.pg-brachytherapy .rcol .hd i{width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--accent)}
+.pg-brachytherapy .rcol:nth-child(2) .hd i{border-color:#2265A3;background:var(--sky)}
+.pg-brachytherapy .rcol:nth-child(3) .hd i{background:var(--panel);border-color:var(--panel)}
+.pg-brachytherapy .fx{border-radius:22px;background:#fff;border:1px solid var(--line);padding:18px 20px;margin-bottom:12px;transition:transform .5s var(--ease)}
+.pg-brachytherapy .fx:hover{transform:translateY(-4px)}
+.pg-brachytherapy .fx b{display:block;font-weight:600;font-size:17px;margin-bottom:4px}
+.pg-brachytherapy .fx span{font-size:15.5px;color:var(--ink-2);display:flex;gap:8px}
+.pg-brachytherapy .fx span::before{content:"→";color:var(--accent)}
+.pg-brachytherapy .notes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:50px}
+.pg-brachytherapy .note2{border-radius:26px;padding:24px;min-height:260px;background:#fff;border:1px solid var(--line);transform:rotate(var(--r,0deg));transition:transform .6s var(--ease),box-shadow .6s;display:flex;flex-direction:column;box-shadow:0 20px 40px -30px rgba(13,18,54,.35)}
+.pg-brachytherapy .note2:nth-child(odd){--r:-1.4deg}
+.pg-brachytherapy .note2:nth-child(even){--r:1.2deg;margin-top:26px}
+.pg-brachytherapy .note2:nth-child(3n){background:var(--paper-2);border-color:var(--paper-2)}
+.pg-brachytherapy .note2:nth-child(5){background:var(--panel);border-color:var(--panel);color:#fff}
+.pg-brachytherapy .note2:nth-child(5) p{color:#D2D8EC}
+.pg-brachytherapy .note2:hover{transform:rotate(0) translateY(-8px);box-shadow:0 40px 60px -36px rgba(13,18,54,.5)}
+.pg-brachytherapy .note2 .nn{font:500 11px var(--mono);letter-spacing:.14em;color:var(--accent);margin-bottom:auto}
+.pg-brachytherapy .note2:nth-child(5) .nn{color:var(--sky)}
+.pg-brachytherapy .note2 h3{font-size:clamp(24px,1.9vw,30px);margin:24px 0 10px}
+.pg-brachytherapy .note2 p{font-size:16px;color:var(--ink-2);margin:0}
+.pg-brachytherapy .why{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(24px,3vw,48px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:34px;padding:clamp(20px,2.4vw,32px)}
+.pg-brachytherapy .why img{width:clamp(120px,12vw,180px);aspect-ratio:1;border-radius:26px;object-fit:cover;object-position:50% 20%}
+.pg-brachytherapy .why .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.pg-brachytherapy .why p.t{font:400 clamp(22px,1.9vw,30px)/1.3 var(--serif);margin:0}
+.pg-brachytherapy .fq2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,90px)}
+.pg-brachytherapy details{border-top:1px solid var(--line)}
+.pg-brachytherapy details:last-child{border-bottom:1px solid var(--line)}
+.pg-brachytherapy summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font:400 clamp(24px,2vw,32px)/1.2 var(--serif)}
+.pg-brachytherapy summary::-webkit-details-marker{display:none}
+.pg-brachytherapy summary i{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--panel);flex:none;position:relative;transition:background .3s,transform .5s var(--ease)}
+.pg-brachytherapy summary i::before,.pg-brachytherapy summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:var(--panel);transform:translate(-50%,-50%)}
+.pg-brachytherapy summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s}
+.pg-brachytherapy details[open] summary i{background:var(--panel);transform:rotate(180deg)}
+.pg-brachytherapy details[open] summary i::before{background:#fff}
+.pg-brachytherapy details[open] summary i::after{opacity:0}
+.pg-brachytherapy details .a{padding:0 70px 24px 0;color:var(--ink-2)}
+.pg-brachytherapy .revw{display:flex;gap:14px;align-items:center;margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px 18px;max-width:440px}
+.pg-brachytherapy .revw img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.pg-brachytherapy .revw small{display:block;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.pg-brachytherapy .revw b{display:block;font-weight:600;font-size:15.5px}
+.pg-brachytherapy .revw span{font-size:13.5px;color:var(--ink-2)}
+.pg-brachytherapy .rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.pg-brachytherapy .rl{display:flex;gap:14px;align-items:center;padding:16px;border-radius:22px;background:#fff;border:1px solid var(--line);text-decoration:none;transition:background .3s,transform .5s var(--ease)}
+.pg-brachytherapy .rl:hover{transform:translateY(-4px);background:var(--paper-2)}
+.pg-brachytherapy .rl .ib{width:52px;height:52px;border-radius:16px;background:var(--paper-2);display:grid;place-items:center;color:var(--panel);flex:none;transition:background .3s,color .3s}
+.pg-brachytherapy .rl:hover .ib{background:var(--panel);color:#fff}
+.pg-brachytherapy .rl .ib svg{width:30px;height:30px}
+.pg-brachytherapy .rl b{font-weight:600;font-size:16px}
+.pg-brachytherapy .rl small{display:block;font-size:13px;color:var(--ink-2)}
+.pg-brachytherapy .acta{position:relative;overflow:hidden;border-radius:var(--r);margin:0 12px;background:var(--deep);color:#fff;padding:clamp(90px,11vw,170px) 0;text-align:center}
+.pg-brachytherapy .acta h2{font-size:clamp(46px,7vw,116px);max-width:16ch;margin:0 auto 24px}
+.pg-brachytherapy .acta .lede{color:#C6CCE2;margin:0 auto}
+.pg-brachytherapy .acta .row{justify-content:center;margin-top:40px}
+.pg-brachytherapy .acta canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.pg-brachytherapy .acta .wrap{position:relative}
+.pg-brachytherapy .srcs{font-size:13.5px;color:var(--ink-2);margin-top:30px}
+.pg-brachytherapy .srcs a{color:var(--accent)}
+@keyframes spin-brachytherapy{to{transform:rotate(360deg)}}
+@media(max-width:1180px){.pg-brachytherapy .notes{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pg-brachytherapy .rel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.pg-brachytherapy .chgrid,.pg-brachytherapy .ugrid,.pg-brachytherapy .sites,.pg-brachytherapy .rtabs,.pg-brachytherapy .pgrid,.pg-brachytherapy .fq2{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .scard2{justify-self:center}
+.pg-brachytherapy .istat{position:static}
+.pg-brachytherapy .river{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .river::before{display:none}
+.pg-brachytherapy .why{grid-template-columns:auto minmax(0,1fr)}
+.pg-brachytherapy .why .btn{grid-column:1/-1}
+.pg-brachytherapy .otp{top:64px}}
+@media(max-width:640px){.pg-brachytherapy .chero h1{font-size:42px}
+.pg-brachytherapy .cfacts{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .cfacts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+.pg-brachytherapy .cfacts div{padding:16px 0}
+.pg-brachytherapy .notes,.pg-brachytherapy .rel{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .note2{min-height:0;margin-top:0!important}
+.pg-brachytherapy .prot,.pg-brachytherapy .acta{margin-left:8px;margin-right:8px}
+.pg-brachytherapy .spane{min-height:300px}
+.pg-brachytherapy details .a{padding-right:0}
+.pg-brachytherapy .why{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .pill{font-size:11px;padding:4px 9px}}
+@media(prefers-reduced-motion:reduce){.pg-brachytherapy .ln>span{transform:none}
+.pg-brachytherapy .dots i{transform:none;opacity:1}}
+.pg-brachytherapy .sgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,90px);align-items:start}
+.pg-brachytherapy .sthead{position:sticky;top:150px}
+.pg-brachytherapy .qcard{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px}
+.pg-brachytherapy .qcard .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.pg-brachytherapy .qcard ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.pg-brachytherapy .qcard label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;cursor:pointer;font-size:16.5px;border-bottom:1px dashed var(--line)}
+.pg-brachytherapy .qcard input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:7px;border:1.6px solid var(--accent);flex:none;margin-top:1px;display:grid;place-items:center;cursor:pointer;transition:background .3s}
+.pg-brachytherapy .qcard input:checked{background:var(--accent)}
+.pg-brachytherapy .qcard input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.pg-brachytherapy .qcard input:checked+span{color:var(--ink-2);text-decoration:line-through;text-decoration-color:var(--sky)}
+.pg-brachytherapy .qact{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px}
+.pg-brachytherapy .qact .btn{min-height:50px;font-size:15px}
+.pg-brachytherapy .qact .btn .ic{width:36px;height:36px}
+.pg-brachytherapy .qn{font:500 12px var(--mono);letter-spacing:.1em;color:var(--ink-2)}
+.pg-brachytherapy .tl{position:relative;list-style:none;margin:0;padding:0 0 0 84px}
+.pg-brachytherapy .tline{position:absolute;left:31px;top:30px;bottom:30px;width:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.pg-brachytherapy .tline i{position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(180deg,var(--sky),var(--accent));transform-origin:0 0;transform:scaleY(0)}
+.pg-brachytherapy .stp{position:relative;padding:0 0 clamp(40px,5vw,70px)}
+.pg-brachytherapy .stp .sn{position:absolute;left:-84px;top:0;width:64px;height:64px;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:grid;place-items:center;font:400 24px var(--serif);color:var(--ink-2);transition:background .5s,border-color .5s,color .5s,transform .6s var(--ease)}
+.pg-brachytherapy .stp.on .sn{background:var(--panel);border-color:var(--panel);color:#fff;transform:scale(1.06)}
+.pg-brachytherapy .stp h3{font-size:clamp(28px,2.4vw,40px);margin:12px 0 12px;transition:color .5s}
+.pg-brachytherapy .stp p{font-size:18px;color:var(--ink-2);opacity:.55;transition:opacity .6s}
+.pg-brachytherapy .stp.on p{opacity:1}
+@media(max-width:960px){.pg-brachytherapy .sgrid{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .sthead{position:static}
+.pg-brachytherapy .tl{padding-left:70px}
+.pg-brachytherapy .stp .sn{left:-70px;width:52px;height:52px;font-size:20px}
+.pg-brachytherapy .tline{left:25px}}
+.pg-brachytherapy .fam{margin-top:16px;border-radius:34px;background:var(--paper-2);padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:30px;align-items:start}
+.pg-brachytherapy .fam .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:6px 0 0}
+.pg-brachytherapy .fam p:last-child{font:400 clamp(21px,1.7vw,27px)/1.4 var(--serif);margin:0;max-width:60ch}
+@media(max-width:960px){.pg-brachytherapy .fam{grid-template-columns:minmax(0,1fr);gap:8px}}
+:root:has(.pg-brachytherapy){scroll-padding-top:110px}
+div.pg-brachytherapy.tk{background:var(--deep);color:var(--panel-ink)}
+div.pg-brachytherapy.tk header.top .brand b{color:#fff}
+div.pg-brachytherapy.tk header.top .brand small{color:#AEB5D3}
+div.pg-brachytherapy.tk header.top.s{background:rgba(13,18,54,.82);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+div.pg-brachytherapy.tk nav.m{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}
+div.pg-brachytherapy.tk nav.m>a,div.pg-brachytherapy.tk .ddb{color:#E7EBF7}
+div.pg-brachytherapy.tk .mm{background:transparent;border-color:rgba(255,255,255,.2)}
+div.pg-brachytherapy.tk .mm i,div.pg-brachytherapy.tk .mm i::before,div.pg-brachytherapy.tk .mm i::after{background:#fff}
+div.pg-brachytherapy.tk h1,div.pg-brachytherapy.tk h2,div.pg-brachytherapy.tk h3{color:#fff}
+div.pg-brachytherapy.tk h2 em,div.pg-brachytherapy.tk h3 em,div.pg-brachytherapy.tk h1 em{color:var(--sky)}
+div.pg-brachytherapy.tk .eyebrow{color:var(--sky)}
+div.pg-brachytherapy.tk .lede,div.pg-brachytherapy.tk p{color:#C9CEE3}
+div.pg-brachytherapy.tk footer{background:#080C28;margin-top:0}
+.pg-brachytherapy .grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(80% 70% at 50% 30%,#000,transparent);pointer-events:none}
+.pg-brachytherapy .crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8B93BC;margin-bottom:24px}
+.pg-brachytherapy .crumb a{text-decoration:none;color:var(--sky)}
+.pg-brachytherapy .khero{position:relative;padding:clamp(24px,3vw,44px) 0 0;overflow:hidden}
+.pg-brachytherapy .khgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;position:relative}
+.pg-brachytherapy .tno{font:500 12.5px var(--mono);letter-spacing:.16em;color:var(--sky);display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.pg-brachytherapy .tno i{width:44px;height:44px;border-radius:14px;background:rgba(43,181,225,.12);border:1px solid rgba(43,181,225,.35);display:grid;place-items:center;color:var(--sky)}
+.pg-brachytherapy .tno i svg{width:26px;height:26px}
+.pg-brachytherapy .tic .tg{fill:var(--sky);stroke:none}
+.pg-brachytherapy .tic .tg2{stroke:var(--sky)}
+.pg-brachytherapy .acr{font:400 clamp(80px,10vw,190px)/.82 var(--serif);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(187,231,245,.85);margin:0 0 16px;white-space:nowrap;background:linear-gradient(90deg,#BBE7F5,#2BB5E1) no-repeat 0 0/0% 100%;-webkit-background-clip:text;background-clip:text;animation:fillacr-brachytherapy 2.2s .5s var(--ease) forwards}
+.pg-brachytherapy .acr span{font-size:.5em;vertical-align:.5em;margin:0 .08em}
+@keyframes fillacr-brachytherapy{to{background-size:100% 100%}}
+.pg-brachytherapy .khero h1{font-size:clamp(28px,2.6vw,42px);line-height:1.15;margin-bottom:18px;max-width:22ch}
+.pg-brachytherapy .khero .lede{max-width:54ch}
+.pg-brachytherapy .inst{position:relative;background:#080C28;border:1px solid rgba(255,255,255,.1);border-radius:32px;padding:14px;box-shadow:0 60px 100px -50px rgba(0,0,0,.8);justify-self:end;width:100%;max-width:min(580px,calc(100svh - 390px));min-width:min(100%,440px)}
+.pg-brachytherapy .inst .bar{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 12px;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8B93BC}
+.pg-brachytherapy .inst .bar b{color:var(--sky);font-weight:500}
+.pg-brachytherapy .inst .led{display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EE7B7;margin-right:8px;box-shadow:0 0 10px #6EE7B7;animation:pulse2-brachytherapy 2s infinite}
+@keyframes pulse2-brachytherapy{50%{opacity:.35}}
+.pg-brachytherapy .inst canvas{display:block;width:100%;aspect-ratio:1;border-radius:22px;background:#050820;touch-action:pan-y}
+.pg-brachytherapy .ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:14px 6px 4px}
+.pg-brachytherapy .ctrl label{font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8B93BC}
+.pg-brachytherapy .ctrl input[type=range]{flex:1;min-width:120px;-webkit-appearance:none;appearance:none;height:6px;border-radius:9px;background:linear-gradient(90deg,var(--sky) var(--v,0%),rgba(255,255,255,.14) var(--v,0%))}
+.pg-brachytherapy .ctrl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(43,181,225,.3);cursor:grab}
+.pg-brachytherapy .ctrl input[type=range]::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#fff;cursor:grab}
+.pg-brachytherapy .seg2{display:inline-flex;background:rgba(255,255,255,.08);border-radius:999px;padding:4px}
+.pg-brachytherapy .seg2 button{border:0;background:transparent;color:#C9CEE3;font:600 13.5px var(--sans);padding:8px 14px;border-radius:999px;cursor:pointer}
+.pg-brachytherapy .seg2 button[aria-pressed=true]{background:var(--sky);color:var(--deep)}
+.pg-brachytherapy .gbtn{border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font:600 13.5px var(--sans);padding:9px 16px;border-radius:999px;cursor:pointer}
+.pg-brachytherapy .gbtn:hover{background:rgba(255,255,255,.1)}
+.pg-brachytherapy .read{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;padding:8px 0 2px}
+.pg-brachytherapy .read div{background:rgba(255,255,255,.05);border-radius:14px;padding:10px 12px}
+.pg-brachytherapy .read small{display:block;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8B93BC}
+.pg-brachytherapy .read b{font:400 24px/1.15 var(--serif);font-weight:400;color:#fff}
+.pg-brachytherapy .read b.ok{color:#6EE7B7}
+.pg-brachytherapy .read b.warn{color:#F2C14E}
+.pg-brachytherapy .hint{font-size:13.5px;color:#AEB5D3;padding:8px 6px 2px;margin:0;line-height:1.5}
+.pg-brachytherapy .spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(50px,6vw,90px);border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy .spec div{padding:24px 22px 24px 0}
+.pg-brachytherapy .spec div+div{padding-left:24px;border-left:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy .spec small{display:block;font:500 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin-bottom:6px}
+.pg-brachytherapy .spec b{font:400 clamp(24px,2.1vw,34px)/1.1 var(--serif);font-weight:400;color:#fff}
+.pg-brachytherapy .chw{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(30px,5vw,90px);padding-top:clamp(80px,9vw,140px);padding-bottom:clamp(80px,9vw,140px)}
+.pg-brachytherapy .toc{position:sticky;top:120px;align-self:start}
+.pg-brachytherapy .toc p{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8B93BC;margin-bottom:14px}
+.pg-brachytherapy .toc ol{list-style:none;margin:0;padding:0;position:relative}
+.pg-brachytherapy .toc ol::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.14)}
+.pg-brachytherapy .toc li a{display:flex;align-items:center;gap:14px;text-decoration:none;color:#8B93BC;font-size:15px;padding:9px 0;transition:color .3s}
+.pg-brachytherapy .toc li a i{width:23px;height:23px;border-radius:50%;background:var(--deep);border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;font:500 9.5px var(--mono);font-style:normal;position:relative;transition:background .3s,border-color .3s,color .3s}
+.pg-brachytherapy .toc li a.on{color:#fff}
+.pg-brachytherapy .toc li a.on i{background:var(--sky);border-color:var(--sky);color:var(--deep)}
+.pg-brachytherapy .toc .tp{height:2px;background:rgba(255,255,255,.12);border-radius:2px;margin-top:18px;overflow:hidden}
+.pg-brachytherapy .toc .tp i{display:block;height:100%;background:var(--sky);transform-origin:0 0;transform:scaleX(0)}
+.pg-brachytherapy .ch{padding-bottom:clamp(80px,9vw,140px);border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:clamp(80px,9vw,140px)}
+.pg-brachytherapy .ch:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.pg-brachytherapy .chn{font:500 12px var(--mono);letter-spacing:.16em;color:var(--sky);margin-bottom:16px;display:block}
+.pg-brachytherapy .ch h2{font-size:clamp(40px,4.4vw,72px);margin-bottom:24px}
+.pg-brachytherapy .pull{font:italic 400 clamp(32px,3.4vw,58px)/1.15 var(--serif);color:#fff;max-width:26ch;margin:0}
+.pg-brachytherapy .pull .w{color:rgba(255,255,255,.2);transition:color .4s}
+.pg-brachytherapy .pull .w.on{color:#fff}
+.pg-brachytherapy .mech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:m}
+.pg-brachytherapy .mc2{position:relative;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);padding:24px;overflow:hidden}
+.pg-brachytherapy .mc2 .ill{height:150px;margin:-4px -4px 16px;border-radius:18px;background:#080C28;display:grid;place-items:center}
+.pg-brachytherapy .mc2 .ill svg{width:100%;height:100%}
+.pg-brachytherapy .mc2 .ill .an{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s var(--ease)}
+.pg-brachytherapy .mc2.in .ill .an{stroke-dashoffset:0}
+.pg-brachytherapy .mc2 .k{font:500 11px var(--mono);letter-spacing:.14em;color:var(--sky);margin-bottom:8px}
+.pg-brachytherapy .mc2 h3{font-size:clamp(26px,2vw,32px);margin-bottom:10px}
+.pg-brachytherapy .mc2 p{font-size:16.5px;margin:0}
+.pg-brachytherapy .mc2::after{content:"";position:absolute;right:-1px;top:50%;width:16px;height:1px;background:var(--sky)}
+.pg-brachytherapy .cmpt{border-radius:28px;border:1px solid rgba(255,255,255,.12);overflow:hidden}
+.pg-brachytherapy .cmpt .row2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);border-top:1px solid rgba(255,255,255,.08);transition:background .3s}
+.pg-brachytherapy .cmpt .row2:first-child{border-top:0;background:rgba(255,255,255,.04)}
+.pg-brachytherapy .cmpt .row2:not(:first-child):hover{background:rgba(43,181,225,.06)}
+.pg-brachytherapy .cmpt .row2>div{padding:18px 22px;font-size:16.5px;color:#C9CEE3}
+.pg-brachytherapy .cmpt .row2>div:first-child{font-weight:600;color:#fff}
+.pg-brachytherapy .cmpt .row2>div:last-child{color:#fff;background:rgba(43,181,225,.08);border-left:1px solid rgba(43,181,225,.3)}
+.pg-brachytherapy .cmpt .row2:first-child>div{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8B93BC}
+.pg-brachytherapy .cmpt .row2:first-child>div:last-child{color:var(--sky)}
+.pg-brachytherapy .cmpt .row2 .x{opacity:0;transform:translateX(-10px);transition:opacity .6s,transform .6s var(--ease)}
+.pg-brachytherapy .cmpt.in .row2 .x{opacity:1;transform:none}
+.pg-brachytherapy .who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+.pg-brachytherapy .wl2{display:flex;flex-direction:column;gap:30px;justify-content:space-between;padding:20px;border-radius:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);text-decoration:none;min-height:170px;transition:background .4s,transform .5s var(--ease),border-color .4s}
+.pg-brachytherapy .wl2:hover{background:rgba(43,181,225,.1);border-color:rgba(43,181,225,.4);transform:translateY(-5px)}
+.pg-brachytherapy .wl2 svg{width:40px;height:40px;color:#fff}
+.pg-brachytherapy .wl2 b{font:400 24px/1.1 var(--serif);font-weight:400;color:#fff}
+.pg-brachytherapy .wl2 small{display:block;font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sky);margin-top:6px}
+.pg-brachytherapy .dial{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.pg-brachytherapy .dial svg{width:100%;max-width:440px;aspect-ratio:1;overflow:visible}
+.pg-brachytherapy .dial .sg{fill:none;stroke-width:34;cursor:pointer;transition:stroke-width .3s,opacity .3s}
+.pg-brachytherapy .dial .sg:hover,.pg-brachytherapy .dial .sg.on{stroke-width:44}
+.pg-brachytherapy .dial .ctr b{font:400 72px var(--serif)}
+.pg-brachytherapy .dial text{fill:#fff}
+.pg-brachytherapy .dlist{list-style:none;margin:0;padding:0}
+.pg-brachytherapy .dlist li{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);cursor:default;transition:padding .4s var(--ease)}
+.pg-brachytherapy .dlist li.on{padding-left:10px}
+.pg-brachytherapy .dlist li i{width:14px;height:14px;border-radius:4px}
+.pg-brachytherapy .dlist li span{font-size:18px;color:#fff}
+.pg-brachytherapy .dlist li em{font:500 13px var(--mono);font-style:normal;color:#8B93BC}
+.pg-brachytherapy .qa{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pg-brachytherapy .qa li{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-size:16.5px;color:#C9CEE3;transition:background .5s,border-color .5s,color .5s}
+.pg-brachytherapy .qa li i{width:26px;height:26px;border-radius:50%;border:1.6px solid rgba(255,255,255,.3);flex:none;display:grid;place-items:center;transition:background .4s,border-color .4s}
+.pg-brachytherapy .qa li i::after{content:"";width:9px;height:5px;border-left:2px solid var(--deep);border-bottom:2px solid var(--deep);transform:rotate(-45deg) translate(1px,-1px);opacity:0;transition:opacity .3s}
+.pg-brachytherapy .qa li.on{background:rgba(110,231,183,.06);border-color:rgba(110,231,183,.3);color:#fff}
+.pg-brachytherapy .qa li.on i{background:#6EE7B7;border-color:#6EE7B7}
+.pg-brachytherapy .qa li.on i::after{opacity:1}
+.pg-brachytherapy .qmeta{display:flex;align-items:center;gap:12px;margin:24px 0 0;font:500 12px var(--mono);letter-spacing:.1em;color:#8B93BC}
+.pg-brachytherapy .qmeta b{color:#6EE7B7;font-weight:500}
+.pg-brachytherapy details{border-top:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy details:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font:400 clamp(24px,2vw,30px)/1.2 var(--serif);color:#fff}
+.pg-brachytherapy summary::-webkit-details-marker{display:none}
+.pg-brachytherapy summary i{width:42px;height:42px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);flex:none;position:relative;transition:background .3s,transform .5s var(--ease)}
+.pg-brachytherapy summary i::before,.pg-brachytherapy summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:#fff;transform:translate(-50%,-50%)}
+.pg-brachytherapy summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.pg-brachytherapy details[open] summary i{background:var(--sky);transform:rotate(180deg)}
+.pg-brachytherapy details[open] summary i::before{background:var(--deep)}
+.pg-brachytherapy details[open] summary i::after{opacity:0}
+.pg-brachytherapy details .a{padding:0 60px 22px 0}
+.pg-brachytherapy .nxt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pg-brachytherapy .nx{display:flex;align-items:center;gap:16px;padding:22px;border-radius:24px;background:#fff;color:var(--ink);text-decoration:none;transition:transform .5s var(--ease)}
+.pg-brachytherapy .nx:hover{transform:translateY(-5px)}
+.pg-brachytherapy .nx .ib{width:56px;height:56px;border-radius:16px;background:var(--panel);color:#fff;display:grid;place-items:center;flex:none}
+.pg-brachytherapy .nx .ib svg{width:32px;height:32px}
+.pg-brachytherapy .nx b{font:400 26px/1.1 var(--serif);font-weight:400;color:var(--ink)}
+.pg-brachytherapy .nx small{display:block;font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-top:4px}
+.pg-brachytherapy .kcta{position:relative;overflow:hidden;border-radius:var(--r);margin:0 12px clamp(60px,8vw,100px);background:linear-gradient(135deg,#2265A3,#1F286B 60%);padding:clamp(80px,10vw,150px) 0;text-align:center}
+.pg-brachytherapy .kcta h2{font-size:clamp(44px,6.4vw,104px);max-width:16ch;margin:0 auto 24px}
+.pg-brachytherapy .kcta .row{justify-content:center;margin-top:36px}
+.pg-brachytherapy .kcta .grid-bg{mask-image:radial-gradient(60% 60% at 50% 50%,#000,transparent)}
+.pg-brachytherapy .kcta .wrap{position:relative}
+.pg-brachytherapy .revw{display:flex;gap:14px;align-items:center;margin-top:30px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:14px 18px;max-width:460px}
+.pg-brachytherapy .revw img{width:50px;height:50px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.pg-brachytherapy .revw small{display:block;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky)}
+.pg-brachytherapy .revw b{display:block;font-weight:600;font-size:15px;color:#fff}
+.pg-brachytherapy .revw span{font-size:13px;color:#AEB5D3}
+@keyframes spin-brachytherapy{to{transform:rotate(360deg)}}
+@media(max-width:1180px){.pg-brachytherapy .who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.pg-brachytherapy .khgrid,.pg-brachytherapy .dial{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .inst{justify-self:center}
+.pg-brachytherapy .chw{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .toc{display:none}
+.pg-brachytherapy .mech,.pg-brachytherapy .nxt{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .mc2::after{display:none}
+.pg-brachytherapy .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg-brachytherapy .spec div:nth-child(3){padding-left:0;border-left:0}
+.pg-brachytherapy .spec div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy .qa{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.pg-brachytherapy .acr{font-size:76px}
+.pg-brachytherapy .cmpt .row2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pg-brachytherapy .cmpt .row2>div:first-child{grid-column:1/-1;padding-bottom:4px}
+.pg-brachytherapy .cmpt .row2>div{padding:12px 16px;font-size:15px}
+.pg-brachytherapy .who{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .kcta{margin-left:8px;margin-right:8px}
+.pg-brachytherapy details .a{padding-right:0}
+.pg-brachytherapy .spec div{padding:16px 10px 16px 0}
+.pg-brachytherapy .spec div+div{padding-left:12px}}
+@media(prefers-reduced-motion:reduce){.pg-brachytherapy .acr{background-size:100% 100%}
+.pg-brachytherapy .pull .w{color:#fff}}
+.pg-brachytherapy .dial .sg{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s var(--ease),stroke-width .3s,opacity .3s}
+.pg-brachytherapy .dial svg.in .sg{stroke-dashoffset:0}
+.pg-brachytherapy .idea{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:50px}
+.pg-brachytherapy .idea p{font-size:17.5px;line-height:1.7;margin:0}
+.pg-brachytherapy .idea p::first-letter{font:400 54px/.8 var(--serif);float:left;margin:6px 10px 0 0;color:var(--sky)}
+.pg-brachytherapy .idea p+p::first-letter{font:inherit;float:none;margin:0;color:inherit}
+.pg-brachytherapy .feel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:50px}
+.pg-brachytherapy .feel div{padding:22px;border-radius:22px;border:1px dashed rgba(255,255,255,.18)}
+.pg-brachytherapy .feel b{display:block;font:400 24px/1.15 var(--serif);color:#fff;margin-bottom:8px;font-weight:400}
+.pg-brachytherapy .feel p{font-size:16.5px;margin:0}
+.pg-brachytherapy .lim{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy .lim div{display:grid;grid-template-columns:70px minmax(0,.8fr) minmax(0,1.2fr);gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.12);transition:padding .5s var(--ease),background .4s}
+.pg-brachytherapy .lim div:hover{padding-left:14px;background:linear-gradient(90deg,rgba(242,193,78,.06),transparent)}
+.pg-brachytherapy .lim i{font:500 12px var(--mono);font-style:normal;color:#F2C14E}
+.pg-brachytherapy .lim b{font:400 clamp(24px,2vw,30px)/1.15 var(--serif);color:#fff;font-weight:400}
+.pg-brachytherapy .lim p{margin:0;font-size:17px}
+.pg-brachytherapy .srcs2{font-size:14px;color:#8B93BC;margin-top:40px;max-width:80ch}
+@media(max-width:960px){.pg-brachytherapy .idea,.pg-brachytherapy .feel{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .lim div{grid-template-columns:40px minmax(0,1fr)}
+.pg-brachytherapy .lim p{grid-column:2}}
+.pg-brachytherapy .gl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:50px;border-top:1px solid rgba(255,255,255,.12)}
+.pg-brachytherapy .gl div{padding:20px 20px 4px 0}
+.pg-brachytherapy .gl div+div{padding-left:20px;border-left:1px solid rgba(255,255,255,.08)}
+.pg-brachytherapy .gl dt{font:500 13px var(--mono);letter-spacing:.08em;color:var(--sky);margin-bottom:8px}
+.pg-brachytherapy .gl dd{margin:0;font-size:16px;color:#C9CEE3;line-height:1.55}
+.pg-brachytherapy .team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:50px}
+.pg-brachytherapy .team div{padding:22px;border-radius:22px;background:rgba(255,255,255,.04);border-top:3px solid var(--sky)}
+.pg-brachytherapy .team b{display:block;font:400 22px/1.15 var(--serif);color:#fff;font-weight:400;margin-bottom:8px}
+.pg-brachytherapy .team p{font-size:16px;margin:0}
+.pg-brachytherapy .myth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pg-brachytherapy .mf{perspective:1200px;min-height:260px;cursor:pointer;border:0;background:none;padding:0;text-align:left;font:inherit}
+.pg-brachytherapy .mf .in2{display:block;position:relative;height:100%;min-height:260px;transition:transform .8s var(--ease);transform-style:preserve-3d}
+.pg-brachytherapy .mf[aria-pressed=true] .in2{transform:rotateY(180deg)}
+.pg-brachytherapy .mf .mfa,.pg-brachytherapy .mf .mfb{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.pg-brachytherapy .mf .mfa{background:rgba(180,35,24,.12);border:1px solid rgba(242,120,100,.35)}
+.pg-brachytherapy .mf .mfb{background:rgba(110,231,183,.08);border:1px solid rgba(110,231,183,.35);transform:rotateY(180deg)}
+.pg-brachytherapy .mf small{font:500 11px var(--mono);letter-spacing:.14em;color:#F2A08F}
+.pg-brachytherapy .mf .mfb small{color:#6EE7B7}
+.pg-brachytherapy .mf .mfa b{font:italic 400 28px/1.2 var(--serif);color:#fff}
+.pg-brachytherapy .mf .mfb p{font-size:17px;color:#fff;margin:0}
+.pg-brachytherapy .mf em{font:500 11px var(--mono);font-style:normal;letter-spacing:.1em;color:#8B93BC}
+@media(max-width:1180px){.pg-brachytherapy .gl,.pg-brachytherapy .team{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg-brachytherapy .gl div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:960px){.pg-brachytherapy .myth{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.pg-brachytherapy .gl,.pg-brachytherapy .team{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .gl div,.pg-brachytherapy .gl div+div{padding-left:0;border-left:0}}
+.pg-brachytherapy .dd{position:relative}
+.pg-brachytherapy .ddb{display:flex;align-items:center;gap:8px;background:transparent;border:0;cursor:pointer;font-weight:500;font-size:15.5px;padding:10px 18px;border-radius:999px;transition:background .3s,color .3s}
+.pg-brachytherapy .ddb svg{width:12px;height:12px;transition:transform .4s var(--ease)}
+.pg-brachytherapy .dd.open .ddb,.pg-brachytherapy .ddb:hover,.pg-brachytherapy .ddb.cur{background:var(--panel);color:#fff}
+.pg-brachytherapy .dd.open .ddb svg{transform:rotate(180deg)}
+.pg-brachytherapy .ddp{position:absolute;left:50%;top:calc(100% + 14px);width:min(880px,92vw);transform:translate(-50%,10px);opacity:0;visibility:hidden;transition:opacity .35s,transform .5s var(--ease),visibility .35s;background:rgba(255,255,255,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:30px;padding:14px;box-shadow:0 40px 80px -30px rgba(13,18,54,.45);z-index:90}
+.pg-brachytherapy .ddp::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.pg-brachytherapy .dd.open .ddp{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.pg-brachytherapy .ddg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.pg-brachytherapy .ddi{display:flex;gap:14px;align-items:center;padding:12px;border-radius:18px;text-decoration:none;transition:background .3s}
+.pg-brachytherapy .ddi:hover,.pg-brachytherapy .ddi:focus-visible,.pg-brachytherapy .ddi.cur{background:var(--paper-2)}
+.pg-brachytherapy .ddi .ib{width:48px;height:48px;border-radius:15px;background:var(--paper-2);display:grid;place-items:center;color:var(--panel);flex:none;transition:background .3s,color .3s,transform .5s var(--ease)}
+.pg-brachytherapy .ddi:hover .ib,.pg-brachytherapy .ddi.cur .ib{background:var(--panel);color:#fff;transform:rotate(-6deg) scale(1.05)}
+.pg-brachytherapy .ddi .ib svg{width:28px;height:28px}
+.pg-brachytherapy .tic .tg{fill:var(--sky);stroke:none}
+.pg-brachytherapy .tic .tg2{stroke:var(--sky)}
+.pg-brachytherapy .ddi:hover .tic path:not(.tg2),.pg-brachytherapy .ddi:hover .tic ellipse{stroke-dasharray:60;animation:icd-brachytherapy 1.1s var(--ease)}
+@keyframes icd-brachytherapy{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+.pg-brachytherapy .ddi b{display:block;font-weight:600;font-size:15.5px;color:var(--ink)}
+.pg-brachytherapy .ddi small{display:block;font-size:13px;color:var(--ink-2);line-height:1.35;margin-top:2px}
+.pg-brachytherapy .ddf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding:14px 16px;border-radius:18px;background:var(--panel);color:#fff;text-decoration:none}
+.pg-brachytherapy .ddf span{font:400 22px/1.1 var(--serif)}
+.pg-brachytherapy .ddf em{color:var(--sky);font-style:italic}
+.pg-brachytherapy .ddf small{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky-2)}
+.pg-brachytherapy .ddtr{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;padding:8px 6px;border-top:1px solid var(--line)}
+.pg-brachytherapy .ddl{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.pg-brachytherapy .ddt{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink);padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line);transition:background .3s,color .3s,border-color .3s}
+.pg-brachytherapy .ddt svg{width:20px;height:20px;color:var(--accent)}
+.pg-brachytherapy .navcur{background:var(--panel);color:#fff!important}
+.pg-brachytherapy .ddt:hover,.pg-brachytherapy .ddt.cur{background:var(--panel);color:#fff;border-color:var(--panel)}
+.pg-brachytherapy .ddt:hover svg,.pg-brachytherapy .ddt.cur svg{color:var(--sky)}
+.pg-brachytherapy .mm{display:none}
+@media(max-width:1180px){.pg-brachytherapy .mm{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;margin-left:auto}
+.pg-brachytherapy .mm i{display:block;width:18px;height:1.6px;background:var(--ink);position:relative}
+.pg-brachytherapy .mm i::before,.pg-brachytherapy .mm i::after{content:"";position:absolute;left:0;width:18px;height:1.6px;background:var(--ink)}
+.pg-brachytherapy .mm i::before{top:-6px}
+.pg-brachytherapy .mm i::after{top:6px}
+.pg-brachytherapy header.top .wrap{gap:12px}}
+.pg-brachytherapy .msheet{position:fixed;inset:0;z-index:120;background:var(--paper);overflow:auto;padding:18px 20px 120px;transform:translateY(-102%);transition:transform .6s var(--ease);visibility:hidden}
+.pg-brachytherapy .msheet.open{transform:none;visibility:visible}
+.pg-brachytherapy .msheet .top2{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.pg-brachytherapy .msheet .x{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;cursor:pointer}
+.pg-brachytherapy .msheet h4{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:18px 0 8px}
+.pg-brachytherapy .msheet .ddg{grid-template-columns:minmax(0,1fr)}
+.pg-brachytherapy .msheet .ml{display:block;font:400 34px/1.3 var(--serif);text-decoration:none;color:var(--ink);padding:6px 0;border-bottom:1px solid var(--line)}

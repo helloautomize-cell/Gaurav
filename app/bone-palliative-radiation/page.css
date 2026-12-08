@@ -1,0 +1,432 @@
+/* Styles for this page, scoped under .pg-bone-palliative-radiation so pages never clash. */
+:root:has(.pg-bone-palliative-radiation){color-scheme:light;
+--paper:#F8F5EF;--paper-2:#EEF4F8;--ink:#151B3D;--ink-2:#4B5470;--line:#DDD8CE;--accent:#2265A3;--accent-h:#1A487A;--panel:#1F286B;--panel-2:#151B4A;--deep:#0D1236;--panel-ink:#F3F6FA;--sky:#2BB5E1;--sky-2:#BBE7F5;--alert:#B42318;--success:#1D7A4B;--wa:#25D366;
+--serif:var(--font-is),"Instrument Serif",Georgia,serif;--sans:var(--font-isans),"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:var(--font-jbm),"JetBrains Mono",ui-monospace,monospace;
+--max:1680px;--pad:clamp(20px,3.2vw,56px);--r:40px;--fs:17px;--ease:cubic-bezier(.2,.7,.1,1)}
+.pg-bone-palliative-radiation *{box-sizing:border-box;min-width:0}
+:root:has(.pg-bone-palliative-radiation){scroll-behavior:smooth;scroll-padding-top:90px;font-size:var(--fs)}
+:root.big:has(.pg-bone-palliative-radiation){--fs:19px}
+div.pg-bone-palliative-radiation{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.62 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.pg-bone-palliative-radiation img{max-width:100%;display:block}
+.pg-bone-palliative-radiation a{color:inherit}
+.pg-bone-palliative-radiation button{font:inherit;color:inherit}
+.pg-bone-palliative-radiation :focus-visible{outline:2.5px solid var(--sky);outline-offset:3px;border-radius:8px}
+.pg-bone-palliative-radiation .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.pg-bone-palliative-radiation .band{padding:clamp(80px,10vw,160px) 0}
+.pg-bone-palliative-radiation .eyebrow{font:500 12.5px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:12px;margin:0 0 22px}
+.pg-bone-palliative-radiation .eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+.pg-bone-palliative-radiation h1,.pg-bone-palliative-radiation h2,.pg-bone-palliative-radiation h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+.pg-bone-palliative-radiation h1{font-size:clamp(52px,7.4vw,128px);line-height:.94}
+.pg-bone-palliative-radiation h2{font-size:clamp(40px,5.6vw,88px);line-height:.98}
+.pg-bone-palliative-radiation h3{font-size:clamp(28px,2.6vw,40px);line-height:1.06}
+.pg-bone-palliative-radiation h1 em,.pg-bone-palliative-radiation h2 em,.pg-bone-palliative-radiation h3 em{color:var(--accent);font-style:italic}
+.pg-bone-palliative-radiation .dark h2 em,.pg-bone-palliative-radiation .dark h3 em{color:var(--sky)}
+.pg-bone-palliative-radiation p{margin:0 0 1em;max-width:66ch}
+.pg-bone-palliative-radiation .lede{font-size:clamp(18px,1.45vw,21px);color:var(--ink-2);max-width:56ch}
+.pg-bone-palliative-radiation .muted{color:var(--ink-2)}
+.pg-bone-palliative-radiation .note{font:500 11.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.pg-bone-palliative-radiation .dark{background:var(--panel);color:var(--panel-ink)}
+.pg-bone-palliative-radiation .dark .eyebrow{color:var(--sky)}
+.pg-bone-palliative-radiation .dark .lede,.pg-bone-palliative-radiation .dark p{color:#CBD1E6}
+.pg-bone-palliative-radiation svg.i{width:22px;height:22px;stroke:currentColor;stroke-width:1.75;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pg-bone-palliative-radiation .btn{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 8px 0 26px;border-radius:999px;font-weight:600;font-size:16.5px;text-decoration:none;border:0;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s;will-change:transform}
+.pg-bone-palliative-radiation .btn .ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;transition:transform .45s var(--ease)}
+.pg-bone-palliative-radiation .btn:hover .ic{transform:rotate(-45deg) scale(1.05)}
+.pg-bone-palliative-radiation .btn-p{background:var(--accent);color:#fff;box-shadow:0 14px 30px -14px rgba(34,101,163,.8)}
+.pg-bone-palliative-radiation .btn-p .ic{background:#fff;color:var(--accent)}
+.pg-bone-palliative-radiation .btn-p:hover{background:var(--accent-h)}
+.pg-bone-palliative-radiation .btn-o{box-shadow:inset 0 0 0 1.5px var(--panel);color:var(--panel);padding:0 26px}
+.pg-bone-palliative-radiation .btn-o:hover{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .btn-l{background:#fff;color:var(--panel)}
+.pg-bone-palliative-radiation .btn-l .ic{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .btn-g{box-shadow:inset 0 0 0 1.5px rgba(243,246,250,.45);color:#fff;padding:0 26px}
+.pg-bone-palliative-radiation .btn-g:hover{background:rgba(255,255,255,.1)}
+.pg-bone-palliative-radiation .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pg-bone-palliative-radiation .slot{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 20% 10%,#FFFFFF 0,#E3ECF5 45%,#C9DAEB 100%);display:flex;align-items:flex-end;isolation:isolate}
+.pg-bone-palliative-radiation .slot::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 80% 90%,rgba(43,181,225,.28),transparent 70%),radial-gradient(50% 40% at 10% 100%,rgba(31,40,107,.18),transparent 70%);z-index:-1}
+.pg-bone-palliative-radiation .slot::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.12 0 0 0 0 0.3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");z-index:-1;mix-blend-mode:multiply}
+.pg-bone-palliative-radiation .slot .sl{margin:16px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);border-radius:14px;padding:9px 13px;font-size:13.5px;line-height:1.3;color:var(--ink);max-width:calc(100% - 32px)}
+.pg-bone-palliative-radiation .slot .sl b{font:500 11px/1 var(--mono);letter-spacing:.1em;color:var(--accent);white-space:nowrap}
+.pg-bone-palliative-radiation .slot .cam{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.6);display:grid;place-items:center;color:var(--accent)}
+.pg-bone-palliative-radiation .slot.dk{background:radial-gradient(120% 90% at 20% 10%,#2A3478 0,#1C2463 50%,#121845 100%)}
+.pg-bone-palliative-radiation .slot.dk .sl{background:rgba(13,18,54,.6);color:#E7EBF7;border-color:rgba(255,255,255,.15)}
+.pg-bone-palliative-radiation .slot.dk .sl b{color:var(--sky)}
+.pg-bone-palliative-radiation .slot.dk .cam{background:rgba(255,255,255,.08);color:var(--sky)}
+.pg-bone-palliative-radiation .aicap{position:absolute;left:14px;bottom:14px;background:rgba(13,18,54,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:12.5px;padding:6px 12px;border-radius:999px}
+.pg-bone-palliative-radiation #prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--sky),var(--accent));transform-origin:0 50%;transform:scaleX(0);z-index:90}
+.pg-bone-palliative-radiation .util{background:var(--deep);color:#DCE1F0;font-size:14px}
+.pg-bone-palliative-radiation .util .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:40px;flex-wrap:wrap}
+.pg-bone-palliative-radiation .util b{color:var(--sky);font-weight:600}
+.pg-bone-palliative-radiation .util .r{display:flex;gap:20px;align-items:center}
+.pg-bone-palliative-radiation .util a{text-decoration:none}
+.pg-bone-palliative-radiation .tsz{display:flex;gap:4px}
+.pg-bone-palliative-radiation .tsz button{background:transparent;border:1px solid rgba(243,246,250,.28);color:#DCE1F0;border-radius:6px;min-width:34px;height:28px;cursor:pointer;font-size:13px}
+.pg-bone-palliative-radiation .tsz button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.pg-bone-palliative-radiation header.top{position:sticky;top:0;z-index:80;transition:background .4s,box-shadow .4s}
+.pg-bone-palliative-radiation header.top.s{background:rgba(248,245,239,.82);backdrop-filter:saturate(1.5) blur(16px);-webkit-backdrop-filter:saturate(1.5) blur(16px);box-shadow:0 1px 0 var(--line)}
+.pg-bone-palliative-radiation header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:86px;transition:min-height .4s}
+.pg-bone-palliative-radiation header.top.s .wrap{min-height:68px}
+.pg-bone-palliative-radiation .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.pg-bone-palliative-radiation .brand img{width:48px;height:48px;transition:width .4s,height .4s}
+.pg-bone-palliative-radiation header.top.s .brand img{width:40px;height:40px}
+.pg-bone-palliative-radiation .brand b{display:block;font:400 25px/1 var(--serif);color:var(--panel)}
+.pg-bone-palliative-radiation .brand small{display:block;font:500 10.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-top:4px}
+.pg-bone-palliative-radiation nav.m{display:flex;gap:6px;background:rgba(255,255,255,.55);border:1px solid rgba(221,216,206,.8);border-radius:999px;padding:5px;backdrop-filter:blur(10px)}
+.pg-bone-palliative-radiation nav.m a{text-decoration:none;font-weight:500;font-size:15.5px;padding:10px 18px;border-radius:999px;transition:background .3s,color .3s}
+.pg-bone-palliative-radiation nav.m a:hover{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .hb{min-height:50px;padding-left:22px}
+.pg-bone-palliative-radiation .hb .ic{width:36px;height:36px}
+.pg-bone-palliative-radiation .kick{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px 7px 8px;font-size:14.5px;color:var(--ink-2);margin-bottom:28px}
+.pg-bone-palliative-radiation .kick span{background:var(--panel);color:#fff;border-radius:999px;padding:4px 10px;font:500 11px/1.2 var(--mono);letter-spacing:.1em}
+.pg-bone-palliative-radiation .ld{opacity:0;transform:translateY(22px);animation:ldin-bone-palliative-radiation 1s var(--ease) forwards}
+.pg-bone-palliative-radiation .ld.d1{animation-delay:.25s}
+.pg-bone-palliative-radiation .ld.d2{animation-delay:.4s}
+.pg-bone-palliative-radiation .ld.d3{animation-delay:.55s}
+.pg-bone-palliative-radiation .ld.d4{animation-delay:.75s}
+.pg-bone-palliative-radiation .ld.d5{animation-delay:.95s}
+@keyframes ldin-bone-palliative-radiation{to{opacity:1;transform:none}}
+.pg-bone-palliative-radiation .status{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-size:15px;color:var(--ink-2);background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:9px 18px 9px 13px}
+.pg-bone-palliative-radiation .status i{width:9px;height:9px;border-radius:50%;background:#98A1B8}
+.pg-bone-palliative-radiation .status.open i{background:var(--success);animation:pulse-bone-palliative-radiation 2.2s infinite}
+.pg-bone-palliative-radiation .status b{color:var(--ink);font-weight:600}
+@keyframes pulse-bone-palliative-radiation{0%{box-shadow:0 0 0 0 rgba(29,122,75,.5)}70%{box-shadow:0 0 0 10px rgba(29,122,75,0)}100%{box-shadow:0 0 0 0 rgba(29,122,75,0)}}
+.pg-bone-palliative-radiation .spot{--mx:50%;--my:50%}
+.pg-bone-palliative-radiation .spot::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx) var(--my),rgba(43,181,225,.14),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none;z-index:0}
+.pg-bone-palliative-radiation .spot:hover::before{opacity:1}
+.pg-bone-palliative-radiation .spot>*{position:relative;z-index:1}
+.pg-bone-palliative-radiation footer{background:var(--deep);color:#E7EBF7;margin-top:clamp(60px,8vw,100px);padding:clamp(60px,7vw,100px) 0 0;border-radius:var(--r) var(--r) 0 0}
+.pg-bone-palliative-radiation .fq{font:italic 400 clamp(34px,4vw,64px)/1.08 var(--serif);max-width:22ch;margin-bottom:60px}
+.pg-bone-palliative-radiation .fq em{color:var(--sky)}
+.pg-bone-palliative-radiation .fcols{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:30px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12)}
+.pg-bone-palliative-radiation .fcols h4{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky-2);margin:0 0 14px}
+.pg-bone-palliative-radiation .fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.pg-bone-palliative-radiation .fcols a{text-decoration:none;color:#D7DCEC;font-size:15.5px;display:inline-block;padding:6px 0}
+.pg-bone-palliative-radiation .fcols a:hover{color:#fff}
+.pg-bone-palliative-radiation .fcols p{font-size:15.5px;color:#D7DCEC}
+.pg-bone-palliative-radiation .disc{font-size:14px;color:#AEB4CF;max-width:90ch;padding-top:22px}
+.pg-bone-palliative-radiation .fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:10px 0 30px;font-size:14px;color:#C9CEE3;align-items:center}
+.pg-bone-palliative-radiation .fbot a{color:#fff;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:48px}
+.pg-bone-palliative-radiation .dock{position:fixed;right:28px;bottom:28px;z-index:85;display:flex;flex-direction:column;gap:12px;align-items:flex-end;transform:translateY(30px);opacity:0;pointer-events:none;transition:opacity .5s,transform .5s var(--ease)}
+.pg-bone-palliative-radiation .dock.show{opacity:1;transform:none;pointer-events:auto}
+.pg-bone-palliative-radiation .dock a{display:flex;align-items:center;gap:0;height:62px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15.5px;box-shadow:0 18px 40px -14px rgba(13,18,54,.55);overflow:hidden;transition:gap .4s var(--ease)}
+.pg-bone-palliative-radiation .dock a span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .5s var(--ease),padding .5s var(--ease)}
+.pg-bone-palliative-radiation .dock a:hover span,.pg-bone-palliative-radiation .dock a:focus-visible span{max-width:200px;padding-left:22px}
+.pg-bone-palliative-radiation .dock a .o{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;flex:none}
+.pg-bone-palliative-radiation .dock .wa{background:var(--wa);color:#fff}
+.pg-bone-palliative-radiation .dock .wa .o svg{width:32px;height:32px;fill:#fff}
+.pg-bone-palliative-radiation .dock .wa::after{content:"";position:absolute;right:0;bottom:0;width:62px;height:62px;border-radius:50%;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:wap-bone-palliative-radiation 2.4s infinite;pointer-events:none}
+@keyframes wap-bone-palliative-radiation{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}80%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.pg-bone-palliative-radiation .dock .bk{background:var(--accent);color:#fff}
+.pg-bone-palliative-radiation .dock .bk .o svg{width:26px;height:26px}
+.pg-bone-palliative-radiation .dock a{position:relative}
+.pg-bone-palliative-radiation .mbar{display:none}
+.js .pg-bone-palliative-radiation .rv{opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
+.js .pg-bone-palliative-radiation .rv.in{opacity:1;transform:none;filter:none}
+.pg-bone-palliative-radiation .rv.d1{transition-delay:.1s}
+.pg-bone-palliative-radiation .rv.d2{transition-delay:.2s}
+.pg-bone-palliative-radiation .rv.d3{transition-delay:.3s}
+.pg-bone-palliative-radiation .rv.d4{transition-delay:.4s}
+.js .pg-bone-palliative-radiation .wipe{clip-path:inset(0 0 100% 0 round 30px);transition:clip-path 1.3s var(--ease)}
+.js .pg-bone-palliative-radiation .wipe.in{clip-path:inset(0 0 0 0 round 30px)}
+.js .pg-bone-palliative-radiation .hl{background:linear-gradient(transparent 62%,rgba(43,181,225,.32) 62%) no-repeat 0 0/0% 100%;transition:background-size 1.2s .3s var(--ease)}
+.js .pg-bone-palliative-radiation .hl.in,.js .pg-bone-palliative-radiation .in .hl{background-size:100% 100%}
+@media(max-width:1180px){.pg-bone-palliative-radiation nav.m{display:none}
+.pg-bone-palliative-radiation .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.pg-bone-palliative-radiation .dock{display:none}}
+@media(max-width:1023px){.pg-bone-palliative-radiation .mbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:95;background:var(--panel);border-radius:22px 22px 0 0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px -10px rgba(13,18,54,.5)}
+.pg-bone-palliative-radiation .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:600;border-radius:14px}
+.pg-bone-palliative-radiation .mbar a:first-child{background:var(--accent)}
+.pg-bone-palliative-radiation .mbar a:last-child svg{fill:var(--wa)}
+div.pg-bone-palliative-radiation{padding-bottom:86px}
+.pg-bone-palliative-radiation .util .hide-s{display:none}}
+@media(max-width:640px){:root:has(.pg-bone-palliative-radiation){--r:28px}
+.pg-bone-palliative-radiation .util{font-size:13px}
+.pg-bone-palliative-radiation header.top .wrap{min-height:64px}
+.pg-bone-palliative-radiation .brand img{width:38px;height:38px}
+.pg-bone-palliative-radiation .brand b{font-size:21px}
+.pg-bone-palliative-radiation .brand small{display:none}
+.pg-bone-palliative-radiation .hb{display:none}}
+@media(prefers-reduced-motion:reduce){.pg-bone-palliative-radiation *,.pg-bone-palliative-radiation *::before,.pg-bone-palliative-radiation *::after{animation:none!important;transition:none!important}
+:root:has(.pg-bone-palliative-radiation){scroll-behavior:auto}
+.pg-bone-palliative-radiation .ld,.js .pg-bone-palliative-radiation .rv{opacity:1;transform:none;filter:none}}
+:root:has(.pg-bone-palliative-radiation){scroll-padding-top:140px}
+.pg-bone-palliative-radiation .crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:24px}
+.pg-bone-palliative-radiation .crumb a{text-decoration:none;color:var(--accent)}
+.pg-bone-palliative-radiation .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.pg-bone-palliative-radiation .ln>span{display:inline-block;transform:translateY(105%);animation:rise-bone-palliative-radiation 1.1s var(--ease) forwards}
+@keyframes rise-bone-palliative-radiation{to{transform:none}}
+.pg-bone-palliative-radiation .chero{position:relative;padding:clamp(24px,3.5vw,50px) 0 0;overflow:hidden}
+.pg-bone-palliative-radiation .chero::before{content:"";position:absolute;right:-12%;top:-25%;width:60vw;height:60vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(43,181,225,.15),transparent);pointer-events:none}
+.pg-bone-palliative-radiation .chgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,90px);align-items:center;position:relative}
+.pg-bone-palliative-radiation .ckick{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;font-size:14.5px;color:var(--ink-2);margin-bottom:26px}
+.pg-bone-palliative-radiation .ckick .ib{width:38px;height:38px;border-radius:50%;background:var(--panel);color:#fff;display:grid;place-items:center}
+.pg-bone-palliative-radiation .ckick .ib svg{width:24px;height:24px}
+.pg-bone-palliative-radiation .tic .tg{fill:var(--sky);stroke:none}
+.pg-bone-palliative-radiation .tic .tg2{stroke:var(--sky)}
+.pg-bone-palliative-radiation .chero h1{font-size:clamp(46px,5.4vw,96px);line-height:.98;margin-bottom:26px}
+.pg-bone-palliative-radiation .scard2{position:relative;margin:0;background:var(--deep);border-radius:34px;padding:14px;box-shadow:0 60px 100px -50px rgba(13,18,54,.7);width:100%;max-width:min(600px,calc(100svh - 230px));justify-self:end}
+.pg-bone-palliative-radiation .sbox{position:relative;aspect-ratio:1;border-radius:24px;overflow:hidden;background:#070B26}
+.pg-bone-palliative-radiation .sbox svg{position:absolute;inset:0;width:100%;height:100%}
+.pg-bone-palliative-radiation .sbox .hud{position:absolute;left:16px;right:16px;top:14px;display:flex;justify-content:space-between;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8B93BC;z-index:3}
+.pg-bone-palliative-radiation .pill{position:absolute;z-index:3;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;white-space:nowrap;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s var(--ease)}
+.pg-bone-palliative-radiation .pill.on{opacity:1;transform:none}
+.pg-bone-palliative-radiation .oar{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .5s}
+.pg-bone-palliative-radiation .show-oar .oar{opacity:1}
+.pg-bone-palliative-radiation .show-oar .pill{opacity:0!important}
+.pg-bone-palliative-radiation .oar circle{fill:rgba(242,193,78,.12);stroke:#F2C14E;stroke-width:2;stroke-dasharray:5 4}
+.pg-bone-palliative-radiation .oar text{font:600 15px var(--font-isans),"Instrument Sans",sans-serif;fill:#fff;paint-order:stroke;stroke:#070B26;stroke-width:4px}
+.pg-bone-palliative-radiation .stog{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 6px 4px;color:#AEB5D3;font-size:14px}
+.pg-bone-palliative-radiation .sw{position:relative;width:52px;height:30px;border-radius:999px;background:rgba(255,255,255,.16);border:0;cursor:pointer;flex:none;transition:background .3s}
+.pg-bone-palliative-radiation .sw::after{content:"";position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .4s var(--ease)}
+.pg-bone-palliative-radiation .sw[aria-pressed=true]{background:var(--sky)}
+.pg-bone-palliative-radiation .sw[aria-pressed=true]::after{transform:translateX(22px)}
+.pg-bone-palliative-radiation .cfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(50px,6vw,90px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pg-bone-palliative-radiation .cfacts div{padding:24px 24px 24px 0}
+.pg-bone-palliative-radiation .cfacts div+div{padding-left:28px;border-left:1px solid var(--line)}
+.pg-bone-palliative-radiation .cfacts small{display:block;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.pg-bone-palliative-radiation .cfacts b{font:400 clamp(26px,2.4vw,38px)/1.1 var(--serif);font-weight:400}
+.pg-bone-palliative-radiation .otp{position:sticky;top:68px;z-index:70;pointer-events:none}
+.pg-bone-palliative-radiation .otp-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;background:rgba(255,255,255,.8);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line);border-radius:999px;padding:5px;width:max-content;max-width:100%;margin:10px auto 0;pointer-events:auto;box-shadow:0 14px 30px -20px rgba(13,18,54,.4)}
+.pg-bone-palliative-radiation .otp-in::-webkit-scrollbar{display:none}
+.pg-bone-palliative-radiation .otp a{flex:none;text-decoration:none;font-size:14.5px;font-weight:500;padding:9px 16px;border-radius:999px;color:var(--ink-2);transition:background .3s,color .3s}
+.pg-bone-palliative-radiation .otp a.on{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .ugrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(30px,5vw,90px);align-items:start}
+.pg-bone-palliative-radiation .ugrid .p1{font:400 clamp(24px,2.1vw,34px)/1.3 var(--serif);color:var(--ink);max-width:36ch}
+.pg-bone-palliative-radiation .ugrid .p1::first-letter{float:left;font-size:3.3em;line-height:.82;padding:.06em .1em 0 0;color:var(--accent);font-style:italic}
+.pg-bone-palliative-radiation .ugrid .p2{font-size:18.5px;color:var(--ink-2);margin-top:20px;max-width:62ch}
+.pg-bone-palliative-radiation .istat{background:var(--panel);color:#fff;border-radius:32px;padding:32px;position:sticky;top:150px}
+.pg-bone-palliative-radiation .istat .n{font:400 clamp(90px,9vw,150px)/.85 var(--serif);letter-spacing:-.03em}
+.pg-bone-palliative-radiation .istat .n span{font-size:.32em;color:var(--sky);margin-left:8px;letter-spacing:0}
+.pg-bone-palliative-radiation .istat p{color:#D2D8EC;font-size:17.5px;margin:18px 0 12px}
+.pg-bone-palliative-radiation .istat small{font:500 11px var(--mono);letter-spacing:.1em;color:var(--sky-2)}
+.pg-bone-palliative-radiation .istat.alt{background:var(--paper-2);color:var(--ink)}
+.pg-bone-palliative-radiation .istat.alt p{color:var(--ink-2)}
+.pg-bone-palliative-radiation .istat .bigic{width:120px;height:120px;color:var(--panel);margin-bottom:10px}
+.pg-bone-palliative-radiation .istat .bigic path,.pg-bone-palliative-radiation .istat .bigic ellipse,.pg-bone-palliative-radiation .istat .bigic circle:not(.tg){stroke-dasharray:80;stroke-dashoffset:80;transition:stroke-dashoffset 2s var(--ease)}
+.pg-bone-palliative-radiation .istat.in .bigic path,.pg-bone-palliative-radiation .istat.in .bigic ellipse,.pg-bone-palliative-radiation .istat.in .bigic circle{stroke-dashoffset:0}
+.pg-bone-palliative-radiation .sites{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;margin-top:70px;border-radius:34px;background:#fff;border:1px solid var(--line);padding:16px}
+.pg-bone-palliative-radiation .slist{display:flex;flex-direction:column}
+.pg-bone-palliative-radiation .slist button{display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:18px 14px;font:400 clamp(22px,1.9vw,30px)/1.15 var(--serif);color:var(--ink-2);cursor:pointer;transition:color .3s,padding .5s var(--ease)}
+.pg-bone-palliative-radiation .slist button:last-child{border-bottom:0}
+.pg-bone-palliative-radiation .slist button i{font:500 11px var(--mono);font-style:normal;color:var(--ink-2)}
+.pg-bone-palliative-radiation .slist button[aria-selected=true]{color:var(--ink);padding-left:24px}
+.pg-bone-palliative-radiation .slist button[aria-selected=true] i{color:var(--accent)}
+.pg-bone-palliative-radiation .spane{position:relative;border-radius:24px;background:var(--panel);color:#fff;padding:clamp(28px,3vw,48px);display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;overflow:hidden}
+.pg-bone-palliative-radiation .spane .bg{position:absolute;right:-30px;top:-30px;width:300px;height:300px;color:rgba(43,181,225,.18)}
+.pg-bone-palliative-radiation .spane .bg svg{width:100%;height:100%;stroke-width:.8}
+.pg-bone-palliative-radiation .spane .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin-bottom:12px}
+.pg-bone-palliative-radiation .spane h3{font-size:clamp(34px,3vw,52px);color:#fff;margin-bottom:14px}
+.pg-bone-palliative-radiation .spane p{color:#D2D8EC;font-size:18px;margin:0;max-width:44ch}
+.pg-bone-palliative-radiation .spane .in{animation:bci-bone-palliative-radiation .6s var(--ease)}
+@keyframes bci-bone-palliative-radiation{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.pg-bone-palliative-radiation .shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.pg-bone-palliative-radiation .arrows{display:flex;gap:10px}
+.pg-bone-palliative-radiation .arrows button{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--panel);background:transparent;color:var(--panel);cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s}
+.pg-bone-palliative-radiation .arrows button:hover{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .arrows button:first-child svg{transform:rotate(180deg)}
+.pg-bone-palliative-radiation .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:40px;padding:4px var(--pad) 20px;margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);cursor:grab}
+.pg-bone-palliative-radiation .track::-webkit-scrollbar{display:none}
+.pg-bone-palliative-radiation .track.drag{cursor:grabbing;scroll-snap-type:none}
+.pg-bone-palliative-radiation .sgn{flex:0 0 clamp(250px,24vw,330px);scroll-snap-align:start;border-radius:28px;background:#fff;border:1px solid var(--line);padding:26px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .6s var(--ease),box-shadow .6s;user-select:none}
+.pg-bone-palliative-radiation .sgn:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(13,18,54,.45)}
+.pg-bone-palliative-radiation .sgn .no{font:400 64px/1 var(--serif);color:var(--paper-2);-webkit-text-stroke:1.2px var(--accent)}
+.pg-bone-palliative-radiation .sgn p{font:400 clamp(22px,1.8vw,28px)/1.2 var(--serif);color:var(--ink);margin:0}
+.pg-bone-palliative-radiation .sbar{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.pg-bone-palliative-radiation .sbar i{display:block;height:100%;width:30%;background:var(--accent);border-radius:3px;transform-origin:0 50%}
+.pg-bone-palliative-radiation .snote{display:flex;gap:12px;align-items:flex-start;margin-top:22px;font-size:16px;color:var(--ink-2);max-width:80ch}
+.pg-bone-palliative-radiation .snote svg{color:var(--accent);margin-top:2px}
+.pg-bone-palliative-radiation .rtabs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px);margin-top:50px;align-items:start}
+.pg-bone-palliative-radiation .rt{display:grid;gap:10px}
+.pg-bone-palliative-radiation .rt button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:24px;padding:20px 22px;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;transition:background .4s,color .4s,border-color .4s}
+.pg-bone-palliative-radiation .rt button i{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--paper-2);display:grid;place-items:center;font:500 12px var(--mono);font-style:normal;color:var(--accent);transition:background .4s,color .4s}
+.pg-bone-palliative-radiation .rt button b{font:400 clamp(24px,2vw,32px)/1.1 var(--serif);font-weight:400}
+.pg-bone-palliative-radiation .rt button small{font-size:14.5px;color:var(--ink-2)}
+.pg-bone-palliative-radiation .rt button[aria-selected=true]{background:var(--panel);color:#fff;border-color:var(--panel)}
+.pg-bone-palliative-radiation .rt button[aria-selected=true] i{background:var(--sky);color:var(--deep)}
+.pg-bone-palliative-radiation .rt button[aria-selected=true] small{color:#C9CEE3}
+.pg-bone-palliative-radiation .rpane{border-radius:32px;background:var(--paper-2);padding:clamp(26px,3vw,44px)}
+.pg-bone-palliative-radiation .rpane .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.pg-bone-palliative-radiation .rpane h3{font-size:clamp(32px,2.8vw,48px);margin-bottom:14px}
+.pg-bone-palliative-radiation .rpane p{font-size:18px;color:var(--ink-2)}
+.pg-bone-palliative-radiation .dots{display:grid;grid-template-columns:auto repeat(5,minmax(0,1fr));gap:7px;align-items:center;margin-top:22px;max-width:420px}
+.pg-bone-palliative-radiation .dots .wl{font:500 10.5px var(--mono);letter-spacing:.06em;color:var(--ink-2);padding-right:8px}
+.pg-bone-palliative-radiation .dots i{height:16px;border-radius:6px;background:#fff;transform:scale(.4);opacity:0;transition:transform .45s var(--ease),opacity .45s,background .3s}
+.pg-bone-palliative-radiation .dots i.f{transform:none;opacity:1;background:linear-gradient(150deg,#2BB5E1,#2265A3)}
+.pg-bone-palliative-radiation .course{display:flex;gap:10px;align-items:center;margin-top:18px;font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--panel)}
+.pg-bone-palliative-radiation .course b{font:400 24px var(--serif);text-transform:none;letter-spacing:0}
+.pg-bone-palliative-radiation .prot{border-radius:var(--r);margin:0 12px;padding:clamp(80px,9vw,140px) 0;background:radial-gradient(70% 50% at 0% 100%,#28327A,#1F286B 50%,#141A4C)}
+.pg-bone-palliative-radiation .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;margin-top:46px}
+.pg-bone-palliative-radiation .pmap{position:relative;aspect-ratio:1;border-radius:30px;overflow:hidden;background:#070B26;max-width:min(100%,calc(100svh - 160px))}
+.pg-bone-palliative-radiation .pmap svg{position:absolute;inset:0;width:100%;height:100%}
+.pg-bone-palliative-radiation .pmap .ov circle{fill:rgba(242,193,78,.06);stroke:#F2C14E;stroke-width:1.6;stroke-dasharray:5 4;transition:fill .4s,stroke-width .4s}
+.pg-bone-palliative-radiation .pmap .ov g.on circle{fill:rgba(242,193,78,.28);stroke-width:3;stroke-dasharray:none}
+.pg-bone-palliative-radiation .pmap .ov text{font:600 15px var(--font-isans),"Instrument Sans",sans-serif;fill:#fff;opacity:0;transition:opacity .4s;paint-order:stroke;stroke:#070B26;stroke-width:4px}
+.pg-bone-palliative-radiation .pmap .ov g.on text{opacity:1}
+.pg-bone-palliative-radiation .plist{display:grid;gap:12px}
+.pg-bone-palliative-radiation .pc{border-radius:24px;padding:22px 24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);cursor:default;transition:background .4s,border-color .4s,transform .5s var(--ease)}
+.pg-bone-palliative-radiation .pc.on{background:rgba(255,255,255,.1);border-color:rgba(242,193,78,.6);transform:translateX(8px)}
+.pg-bone-palliative-radiation .pc b{display:flex;align-items:center;gap:12px;font:400 clamp(24px,2vw,32px)/1.1 var(--serif);font-weight:400;color:#fff;margin-bottom:6px}
+.pg-bone-palliative-radiation .pc b::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #F2C14E;flex:none}
+.pg-bone-palliative-radiation .pc p{margin:0;font-size:16.5px}
+.pg-bone-palliative-radiation .river{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:60px}
+.pg-bone-palliative-radiation .river::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,var(--sky),var(--accent),var(--panel));transform-origin:0 50%;transform:scaleX(0);transition:transform 1.6s var(--ease)}
+.pg-bone-palliative-radiation .river.in::before{transform:scaleX(1)}
+.pg-bone-palliative-radiation .rcol .hd{position:relative;display:inline-flex;align-items:center;gap:10px;background:var(--paper);padding-right:14px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:22px;height:56px}
+.pg-bone-palliative-radiation .rcol .hd i{width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--accent)}
+.pg-bone-palliative-radiation .rcol:nth-child(2) .hd i{border-color:#2265A3;background:var(--sky)}
+.pg-bone-palliative-radiation .rcol:nth-child(3) .hd i{background:var(--panel);border-color:var(--panel)}
+.pg-bone-palliative-radiation .fx{border-radius:22px;background:#fff;border:1px solid var(--line);padding:18px 20px;margin-bottom:12px;transition:transform .5s var(--ease)}
+.pg-bone-palliative-radiation .fx:hover{transform:translateY(-4px)}
+.pg-bone-palliative-radiation .fx b{display:block;font-weight:600;font-size:17px;margin-bottom:4px}
+.pg-bone-palliative-radiation .fx span{font-size:15.5px;color:var(--ink-2);display:flex;gap:8px}
+.pg-bone-palliative-radiation .fx span::before{content:"→";color:var(--accent)}
+.pg-bone-palliative-radiation .notes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:50px}
+.pg-bone-palliative-radiation .note2{border-radius:26px;padding:24px;min-height:260px;background:#fff;border:1px solid var(--line);transform:rotate(var(--r,0deg));transition:transform .6s var(--ease),box-shadow .6s;display:flex;flex-direction:column;box-shadow:0 20px 40px -30px rgba(13,18,54,.35)}
+.pg-bone-palliative-radiation .note2:nth-child(odd){--r:-1.4deg}
+.pg-bone-palliative-radiation .note2:nth-child(even){--r:1.2deg;margin-top:26px}
+.pg-bone-palliative-radiation .note2:nth-child(3n){background:var(--paper-2);border-color:var(--paper-2)}
+.pg-bone-palliative-radiation .note2:nth-child(5){background:var(--panel);border-color:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .note2:nth-child(5) p{color:#D2D8EC}
+.pg-bone-palliative-radiation .note2:hover{transform:rotate(0) translateY(-8px);box-shadow:0 40px 60px -36px rgba(13,18,54,.5)}
+.pg-bone-palliative-radiation .note2 .nn{font:500 11px var(--mono);letter-spacing:.14em;color:var(--accent);margin-bottom:auto}
+.pg-bone-palliative-radiation .note2:nth-child(5) .nn{color:var(--sky)}
+.pg-bone-palliative-radiation .note2 h3{font-size:clamp(24px,1.9vw,30px);margin:24px 0 10px}
+.pg-bone-palliative-radiation .note2 p{font-size:16px;color:var(--ink-2);margin:0}
+.pg-bone-palliative-radiation .why{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(24px,3vw,48px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:34px;padding:clamp(20px,2.4vw,32px)}
+.pg-bone-palliative-radiation .why img{width:clamp(120px,12vw,180px);aspect-ratio:1;border-radius:26px;object-fit:cover;object-position:50% 20%}
+.pg-bone-palliative-radiation .why .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.pg-bone-palliative-radiation .why p.t{font:400 clamp(22px,1.9vw,30px)/1.3 var(--serif);margin:0}
+.pg-bone-palliative-radiation .fq2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,90px)}
+.pg-bone-palliative-radiation details{border-top:1px solid var(--line)}
+.pg-bone-palliative-radiation details:last-child{border-bottom:1px solid var(--line)}
+.pg-bone-palliative-radiation summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font:400 clamp(24px,2vw,32px)/1.2 var(--serif)}
+.pg-bone-palliative-radiation summary::-webkit-details-marker{display:none}
+.pg-bone-palliative-radiation summary i{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--panel);flex:none;position:relative;transition:background .3s,transform .5s var(--ease)}
+.pg-bone-palliative-radiation summary i::before,.pg-bone-palliative-radiation summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:var(--panel);transform:translate(-50%,-50%)}
+.pg-bone-palliative-radiation summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s}
+.pg-bone-palliative-radiation details[open] summary i{background:var(--panel);transform:rotate(180deg)}
+.pg-bone-palliative-radiation details[open] summary i::before{background:#fff}
+.pg-bone-palliative-radiation details[open] summary i::after{opacity:0}
+.pg-bone-palliative-radiation details .a{padding:0 70px 24px 0;color:var(--ink-2)}
+.pg-bone-palliative-radiation .revw{display:flex;gap:14px;align-items:center;margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px 18px;max-width:440px}
+.pg-bone-palliative-radiation .revw img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.pg-bone-palliative-radiation .revw small{display:block;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.pg-bone-palliative-radiation .revw b{display:block;font-weight:600;font-size:15.5px}
+.pg-bone-palliative-radiation .revw span{font-size:13.5px;color:var(--ink-2)}
+.pg-bone-palliative-radiation .rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.pg-bone-palliative-radiation .rl{display:flex;gap:14px;align-items:center;padding:16px;border-radius:22px;background:#fff;border:1px solid var(--line);text-decoration:none;transition:background .3s,transform .5s var(--ease)}
+.pg-bone-palliative-radiation .rl:hover{transform:translateY(-4px);background:var(--paper-2)}
+.pg-bone-palliative-radiation .rl .ib{width:52px;height:52px;border-radius:16px;background:var(--paper-2);display:grid;place-items:center;color:var(--panel);flex:none;transition:background .3s,color .3s}
+.pg-bone-palliative-radiation .rl:hover .ib{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .rl .ib svg{width:30px;height:30px}
+.pg-bone-palliative-radiation .rl b{font-weight:600;font-size:16px}
+.pg-bone-palliative-radiation .rl small{display:block;font-size:13px;color:var(--ink-2)}
+.pg-bone-palliative-radiation .acta{position:relative;overflow:hidden;border-radius:var(--r);margin:0 12px;background:var(--deep);color:#fff;padding:clamp(90px,11vw,170px) 0;text-align:center}
+.pg-bone-palliative-radiation .acta h2{font-size:clamp(46px,7vw,116px);max-width:16ch;margin:0 auto 24px}
+.pg-bone-palliative-radiation .acta .lede{color:#C6CCE2;margin:0 auto}
+.pg-bone-palliative-radiation .acta .row{justify-content:center;margin-top:40px}
+.pg-bone-palliative-radiation .acta canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.pg-bone-palliative-radiation .acta .wrap{position:relative}
+.pg-bone-palliative-radiation .srcs{font-size:13.5px;color:var(--ink-2);margin-top:30px}
+.pg-bone-palliative-radiation .srcs a{color:var(--accent)}
+@keyframes spin-bone-palliative-radiation{to{transform:rotate(360deg)}}
+@media(max-width:1180px){.pg-bone-palliative-radiation .notes{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pg-bone-palliative-radiation .rel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.pg-bone-palliative-radiation .chgrid,.pg-bone-palliative-radiation .ugrid,.pg-bone-palliative-radiation .sites,.pg-bone-palliative-radiation .rtabs,.pg-bone-palliative-radiation .pgrid,.pg-bone-palliative-radiation .fq2{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .scard2{justify-self:center}
+.pg-bone-palliative-radiation .istat{position:static}
+.pg-bone-palliative-radiation .river{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .river::before{display:none}
+.pg-bone-palliative-radiation .why{grid-template-columns:auto minmax(0,1fr)}
+.pg-bone-palliative-radiation .why .btn{grid-column:1/-1}
+.pg-bone-palliative-radiation .otp{top:64px}}
+@media(max-width:640px){.pg-bone-palliative-radiation .chero h1{font-size:42px}
+.pg-bone-palliative-radiation .cfacts{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .cfacts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+.pg-bone-palliative-radiation .cfacts div{padding:16px 0}
+.pg-bone-palliative-radiation .notes,.pg-bone-palliative-radiation .rel{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .note2{min-height:0;margin-top:0!important}
+.pg-bone-palliative-radiation .prot,.pg-bone-palliative-radiation .acta{margin-left:8px;margin-right:8px}
+.pg-bone-palliative-radiation .spane{min-height:300px}
+.pg-bone-palliative-radiation details .a{padding-right:0}
+.pg-bone-palliative-radiation .why{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .pill{font-size:11px;padding:4px 9px}}
+@media(prefers-reduced-motion:reduce){.pg-bone-palliative-radiation .ln>span{transform:none}
+.pg-bone-palliative-radiation .dots i{transform:none;opacity:1}}
+.pg-bone-palliative-radiation .sgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,90px);align-items:start}
+.pg-bone-palliative-radiation .sthead{position:sticky;top:150px}
+.pg-bone-palliative-radiation .qcard{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px}
+.pg-bone-palliative-radiation .qcard .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.pg-bone-palliative-radiation .qcard ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.pg-bone-palliative-radiation .qcard label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;cursor:pointer;font-size:16.5px;border-bottom:1px dashed var(--line)}
+.pg-bone-palliative-radiation .qcard input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:7px;border:1.6px solid var(--accent);flex:none;margin-top:1px;display:grid;place-items:center;cursor:pointer;transition:background .3s}
+.pg-bone-palliative-radiation .qcard input:checked{background:var(--accent)}
+.pg-bone-palliative-radiation .qcard input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.pg-bone-palliative-radiation .qcard input:checked+span{color:var(--ink-2);text-decoration:line-through;text-decoration-color:var(--sky)}
+.pg-bone-palliative-radiation .qact{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px}
+.pg-bone-palliative-radiation .qact .btn{min-height:50px;font-size:15px}
+.pg-bone-palliative-radiation .qact .btn .ic{width:36px;height:36px}
+.pg-bone-palliative-radiation .qn{font:500 12px var(--mono);letter-spacing:.1em;color:var(--ink-2)}
+.pg-bone-palliative-radiation .tl{position:relative;list-style:none;margin:0;padding:0 0 0 84px}
+.pg-bone-palliative-radiation .tline{position:absolute;left:31px;top:30px;bottom:30px;width:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.pg-bone-palliative-radiation .tline i{position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(180deg,var(--sky),var(--accent));transform-origin:0 0;transform:scaleY(0)}
+.pg-bone-palliative-radiation .stp{position:relative;padding:0 0 clamp(40px,5vw,70px)}
+.pg-bone-palliative-radiation .stp .sn{position:absolute;left:-84px;top:0;width:64px;height:64px;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:grid;place-items:center;font:400 24px var(--serif);color:var(--ink-2);transition:background .5s,border-color .5s,color .5s,transform .6s var(--ease)}
+.pg-bone-palliative-radiation .stp.on .sn{background:var(--panel);border-color:var(--panel);color:#fff;transform:scale(1.06)}
+.pg-bone-palliative-radiation .stp h3{font-size:clamp(28px,2.4vw,40px);margin:12px 0 12px;transition:color .5s}
+.pg-bone-palliative-radiation .stp p{font-size:18px;color:var(--ink-2);opacity:.55;transition:opacity .6s}
+.pg-bone-palliative-radiation .stp.on p{opacity:1}
+@media(max-width:960px){.pg-bone-palliative-radiation .sgrid{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .sthead{position:static}
+.pg-bone-palliative-radiation .tl{padding-left:70px}
+.pg-bone-palliative-radiation .stp .sn{left:-70px;width:52px;height:52px;font-size:20px}
+.pg-bone-palliative-radiation .tline{left:25px}}
+.pg-bone-palliative-radiation .fam{margin-top:16px;border-radius:34px;background:var(--paper-2);padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,.35fr) minmax(0,1fr);gap:30px;align-items:start}
+.pg-bone-palliative-radiation .fam .k{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:6px 0 0}
+.pg-bone-palliative-radiation .fam p:last-child{font:400 clamp(21px,1.7vw,27px)/1.4 var(--serif);margin:0;max-width:60ch}
+@media(max-width:960px){.pg-bone-palliative-radiation .fam{grid-template-columns:minmax(0,1fr);gap:8px}}
+.pg-bone-palliative-radiation .dd{position:relative}
+.pg-bone-palliative-radiation .ddb{display:flex;align-items:center;gap:8px;background:transparent;border:0;cursor:pointer;font-weight:500;font-size:15.5px;padding:10px 18px;border-radius:999px;transition:background .3s,color .3s}
+.pg-bone-palliative-radiation .ddb svg{width:12px;height:12px;transition:transform .4s var(--ease)}
+.pg-bone-palliative-radiation .dd.open .ddb,.pg-bone-palliative-radiation .ddb:hover,.pg-bone-palliative-radiation .ddb.cur{background:var(--panel);color:#fff}
+.pg-bone-palliative-radiation .dd.open .ddb svg{transform:rotate(180deg)}
+.pg-bone-palliative-radiation .ddp{position:absolute;left:50%;top:calc(100% + 14px);width:min(880px,92vw);transform:translate(-50%,10px);opacity:0;visibility:hidden;transition:opacity .35s,transform .5s var(--ease),visibility .35s;background:rgba(255,255,255,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:30px;padding:14px;box-shadow:0 40px 80px -30px rgba(13,18,54,.45);z-index:90}
+.pg-bone-palliative-radiation .ddp::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.pg-bone-palliative-radiation .dd.open .ddp{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.pg-bone-palliative-radiation .ddg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.pg-bone-palliative-radiation .ddi{display:flex;gap:14px;align-items:center;padding:12px;border-radius:18px;text-decoration:none;transition:background .3s}
+.pg-bone-palliative-radiation .ddi:hover,.pg-bone-palliative-radiation .ddi:focus-visible,.pg-bone-palliative-radiation .ddi.cur{background:var(--paper-2)}
+.pg-bone-palliative-radiation .ddi .ib{width:48px;height:48px;border-radius:15px;background:var(--paper-2);display:grid;place-items:center;color:var(--panel);flex:none;transition:background .3s,color .3s,transform .5s var(--ease)}
+.pg-bone-palliative-radiation .ddi:hover .ib,.pg-bone-palliative-radiation .ddi.cur .ib{background:var(--panel);color:#fff;transform:rotate(-6deg) scale(1.05)}
+.pg-bone-palliative-radiation .ddi .ib svg{width:28px;height:28px}
+.pg-bone-palliative-radiation .tic .tg{fill:var(--sky);stroke:none}
+.pg-bone-palliative-radiation .tic .tg2{stroke:var(--sky)}
+.pg-bone-palliative-radiation .ddi:hover .tic path:not(.tg2),.pg-bone-palliative-radiation .ddi:hover .tic ellipse{stroke-dasharray:60;animation:icd-bone-palliative-radiation 1.1s var(--ease)}
+@keyframes icd-bone-palliative-radiation{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+.pg-bone-palliative-radiation .ddi b{display:block;font-weight:600;font-size:15.5px;color:var(--ink)}
+.pg-bone-palliative-radiation .ddi small{display:block;font-size:13px;color:var(--ink-2);line-height:1.35;margin-top:2px}
+.pg-bone-palliative-radiation .ddf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;padding:14px 16px;border-radius:18px;background:var(--panel);color:#fff;text-decoration:none}
+.pg-bone-palliative-radiation .ddf span{font:400 22px/1.1 var(--serif)}
+.pg-bone-palliative-radiation .ddf em{color:var(--sky);font-style:italic}
+.pg-bone-palliative-radiation .ddf small{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky-2)}
+.pg-bone-palliative-radiation .ddtr{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;padding:8px 6px;border-top:1px solid var(--line)}
+.pg-bone-palliative-radiation .ddl{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+.pg-bone-palliative-radiation .ddt{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink);padding:8px 14px 8px 10px;border-radius:999px;border:1px solid var(--line);transition:background .3s,color .3s,border-color .3s}
+.pg-bone-palliative-radiation .ddt svg{width:20px;height:20px;color:var(--accent)}
+.pg-bone-palliative-radiation .navcur{background:var(--panel);color:#fff!important}
+.pg-bone-palliative-radiation .ddt:hover,.pg-bone-palliative-radiation .ddt.cur{background:var(--panel);color:#fff;border-color:var(--panel)}
+.pg-bone-palliative-radiation .ddt:hover svg,.pg-bone-palliative-radiation .ddt.cur svg{color:var(--sky)}
+.pg-bone-palliative-radiation .mm{display:none}
+@media(max-width:1180px){.pg-bone-palliative-radiation .mm{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;margin-left:auto}
+.pg-bone-palliative-radiation .mm i{display:block;width:18px;height:1.6px;background:var(--ink);position:relative}
+.pg-bone-palliative-radiation .mm i::before,.pg-bone-palliative-radiation .mm i::after{content:"";position:absolute;left:0;width:18px;height:1.6px;background:var(--ink)}
+.pg-bone-palliative-radiation .mm i::before{top:-6px}
+.pg-bone-palliative-radiation .mm i::after{top:6px}
+.pg-bone-palliative-radiation header.top .wrap{gap:12px}}
+.pg-bone-palliative-radiation .msheet{position:fixed;inset:0;z-index:120;background:var(--paper);overflow:auto;padding:18px 20px 120px;transform:translateY(-102%);transition:transform .6s var(--ease);visibility:hidden}
+.pg-bone-palliative-radiation .msheet.open{transform:none;visibility:visible}
+.pg-bone-palliative-radiation .msheet .top2{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.pg-bone-palliative-radiation .msheet .x{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;cursor:pointer}
+.pg-bone-palliative-radiation .msheet h4{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:18px 0 8px}
+.pg-bone-palliative-radiation .msheet .ddg{grid-template-columns:minmax(0,1fr)}
+.pg-bone-palliative-radiation .msheet .ml{display:block;font:400 34px/1.3 var(--serif);text-decoration:none;color:var(--ink);padding:6px 0;border-bottom:1px solid var(--line)}
