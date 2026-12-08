@@ -3,13 +3,14 @@ import { NextResponse } from "next/server";
 import { SITE_URL } from "./lib/seo/url";
 
 /**
- * Canonical-host enforcement for production. Preview deployments remain untouched;
- * the production Vercel hostname and www host redirect to the apex canonical domain.
+ * Canonical-host enforcement is opt-in. Set ENFORCE_CANONICAL_HOST=true in the
+ * production environment when the apex domain is ready to receive traffic.
  */
 export function proxy(req: NextRequest) {
   const host = (req.headers.get("host") ?? "").toLowerCase();
   const canonicalHost = new URL(SITE_URL).host;
   const shouldRedirect =
+    process.env.ENFORCE_CANONICAL_HOST === "true" &&
     process.env.VERCEL_ENV === "production" &&
     (host.endsWith(".vercel.app") || host === `www.${canonicalHost}`);
 
@@ -21,6 +22,6 @@ export function proxy(req: NextRequest) {
 
 export const config = {
   // Static assets are excluded, but robots.txt, sitemap.xml and llms text files
-  // intentionally remain covered so production aliases canonicalise there too.
+  // intentionally remain covered when canonical enforcement is enabled.
   matcher: ["/((?!_next/|.*\\.(?:png|jpg|jpeg|webp|avif|svg|ico|css|js|map|woff|woff2)).*)"],
 };
