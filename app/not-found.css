@@ -98,7 +98,7 @@ div.pg-404{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.62 
 .pg-404 .fq{font:italic 400 clamp(34px,4vw,64px)/1.08 var(--serif);max-width:22ch;margin-bottom:60px}
 .pg-404 .fq em{color:var(--sky)}
 .pg-404 .fcols{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:30px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12)}
-.pg-404 .fcols h4{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky-2);margin:0 0 14px}
+.pg-404 .fcols h3{font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky-2);margin:0 0 14px}
 .pg-404 .fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .pg-404 .fcols a{text-decoration:none;color:#D7DCEC;font-size:15.5px;display:inline-block;padding:6px 0}
 .pg-404 .fcols a:hover{color:#fff}
