@@ -6,3 +6,14 @@ body { background: #F8F5EF; }
 svg text[font-family^="JetBrains Mono"], svg [font-family^="JetBrains Mono"] { font-family: var(--font-jbm), monospace; }
 svg text[font-family^="Instrument Serif"] { font-family: var(--font-is), serif; }
 svg text[font-family^="Instrument Sans"] { font-family: var(--font-isans), sans-serif; }
+
+/* Main nav: keep every label on one line (6 items incl. Second opinion) */
+header nav.m.m a, header nav.m.m .ddb, header .hb.hb { white-space: nowrap; }
+@media (min-width: 1181px) and (max-width: 1500px) {
+  header nav.m.m { gap: 0; }
+  header nav.m.m a, header nav.m.m .ddb { padding-left: 12px; padding-right: 12px; font-size: 15px; }
+}
+@media (min-width: 1181px) and (max-width: 1320px) {
+  header nav.m.m a, header nav.m.m .ddb { padding-left: 10px; padding-right: 10px; font-size: 14.5px; }
+  header .hb.hb { font-size: 14.5px; padding-left: 18px; gap: 10px; }
+}
