@@ -99,7 +99,7 @@ const accessibility: LegalContent = {
       title: "Visiting the clinic",
       plain: "Tell the team in advance if you need physical access support or extra time.",
       blocks: [
-        { type: "p", children: <>Consultations are held at TGH Onco-Life Cancer Centre in Talegaon Dabhade and at the Tuesday Wagholi OPD. Physical access arrangements can vary by location, entrance, parking, lift availability and treatment area.</> },
+        { type: "p", children: <>Consultations are held at the Talegaon Dabhade and at the Tuesday Wagholi OPD. Physical access arrangements can vary by location, entrance, parking, lift availability and treatment area.</> },
         { type: "p", children: <>If you use a wheelchair or walking aid, have severe pain, need help with transfers, require a caregiver, or need extra time because of communication or cognitive needs, tell the clinic when booking. The team can advise the most suitable entrance, timing and support available at that location.</> },
       ],
     },

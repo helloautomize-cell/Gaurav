@@ -200,6 +200,9 @@ const ms=document.getElementById('msheet'),mb=document.getElementById('mm');
 mb.onclick=()=>{ms.classList.add('open');ms.querySelector('.x').focus()};ms.querySelector('.x').onclick=()=>{ms.classList.remove('open');mb.focus()};
 })();
 
+(()=>{const ms=new Date('2026-12-13T16:05:00+05:30')-Date.now(),k=document.querySelector('[data-cmstat]'),l=document.querySelector('[data-cmleft]');if(!k)return;
+if(ms<=0){k.textContent='Recent';return}const dd=Math.ceil(ms/864e5);l.textContent='Shirur, Pune district · in '+dd+(dd===1?' day':' days')})();
+
   } catch (e) {
     console.error(e);
   }

@@ -14,7 +14,7 @@ export function GET(request: NextRequest) {
   const title = clamp(searchParams.get("title"), "Radiation therapy, precisely explained.", 92);
   const subtitle = clamp(
     searchParams.get("subtitle"),
-    "Dr Gaurav Jaswal · MBBS, MD Radiation Oncology · TGH Onco-Life Cancer Centre",
+    "Dr Gaurav Jaswal · MBBS, MD Radiation Oncology · Talegaon Dabhade and Wagholi, Pune",
     126,
   );
 

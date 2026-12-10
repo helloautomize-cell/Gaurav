@@ -57,7 +57,7 @@ export default function OgImage() {
             Radiation therapy, precisely explained.
           </div>
           <div style={{ fontSize: 29, color: "#3B4168", marginTop: 24 }}>
-            MBBS, MD Radiation Oncology · TGH Onco-Life Cancer Centre, Pune
+            MBBS, MD Radiation Oncology · Talegaon Dabhade and Wagholi, Pune
           </div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 22 }}>

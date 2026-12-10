@@ -82,6 +82,7 @@ const QUESTION_MAP: [string, string][] = [
   ["What happens during radiation treatment?", "/your-treatment/"],
   ["How should a patient or family plan travel and reports before visiting?", "/plan-your-visit/"],
   ["Can I send reports for a second opinion before travelling?", "/second-opinion/"],
+  ["Where can I see Dr Jaswal’s talks, community events and awareness videos?", "/talks/"],
   ["Which cancers and radiation techniques are explained on this site?", "/treatments/"],
   ["How is head and neck cancer radiation planned?", "/head-and-neck-cancer/"],
   ["What should breast cancer patients know about radiation after surgery?", "/breast-cancer/"],
@@ -107,7 +108,7 @@ export function llmsTxt() {
   const areas = MAHARASHTRA_CITIES.join(", ");
   return `# ${site.brand}
 
-> ${site.doctorFull}, is a radiation oncologist, serving as ${site.jobTitle} at ${site.hospital}, ${site.addressLocality}, Pune, Maharashtra, India. This site explains radiation therapy, cancer-specific radiation treatment, modern radiation techniques, appointments, second opinions and patient rights in plain language.
+> ${site.doctorFull}, is a radiation oncologist, a ${site.jobTitle} in Talegaon Dabhade and Wagholi, Pune, Maharashtra, India. This site explains radiation therapy, cancer-specific radiation treatment, modern radiation techniques, appointments, second opinions and patient rights in plain language.
 
 Canonical domain: ${SITE_URL}
 Full machine-readable content: ${SITE_URL}/llms-full.txt
@@ -117,7 +118,7 @@ Sitemap: ${SITE_URL}/sitemap.xml
 - Doctor: ${site.doctorFull}
 - Medical registration: ${site.registration.council} registration number ${site.registration.number}, registered in ${site.registration.year}
 - Registration verification: ${site.registration.verificationUrl}
-- Role: ${site.jobTitle}, ${site.hospital}
+- Role: ${site.jobTitle}, Talegaon Dabhade and Wagholi, Pune
 - Primary clinic address: ${site.addressLine1}, ${site.addressLocality}, ${site.addressRegion} ${site.postalCode}, India
 - Google Maps: ${site.mapUrl}
 - Phone and WhatsApp: ${site.mobile} (${site.tel})
@@ -221,7 +222,7 @@ Language: English (India)
 # Verified doctor, clinic and service-area facts
 
 - Name: ${site.doctorFull}
-- Professional title: ${site.jobTitle}, ${site.hospital}
+- Professional title: ${site.jobTitle}, Talegaon Dabhade and Wagholi, Pune
 - Qualifications: MBBS, MD (Radiation Oncology)
 - Medical registration: ${site.registration.council} registration number ${site.registration.number}, registered in ${site.registration.year}
 - Registration verification page: ${site.registration.verificationUrl}

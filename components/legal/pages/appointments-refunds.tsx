@@ -25,7 +25,7 @@ const appointmentsRefunds: LegalContent = {
       blocks: [
         { type: "p", children: <>You can request an appointment through the website form, WhatsApp or phone. The request becomes an appointment only when the clinic team confirms the <strong>date, time and location</strong>.</> },
         { type: "ul", items: [
-          <>Talegaon Dabhade OPD: Monday and Wednesday to Saturday, 9:30 am to 6 pm.</>,
+          <>Talegaon Dabhade: Monday and Wednesday to Saturday, 9:30 am to 6 pm.</>,
           <>Wagholi OPD: Tuesday, 9:30 am to 6 pm.</>,
           <>Sunday: closed.</>,
         ] },

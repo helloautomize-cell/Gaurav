@@ -28,7 +28,7 @@ export const seoPages: SeoPage[] = [
   {
     "path": "/",
     "title": "Dr Gaurav Jaswal, Radiation Oncologist in Pune",
-    "description": "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, at TGH Onco-Life Cancer Centre, Talegaon Dabhade and Wagholi, Pune.",
+    "description": "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, in Talegaon Dabhade and Wagholi, Pune.",
     "kind": "home",
     "slug": "home",
     "keywords": [
@@ -43,7 +43,7 @@ export const seoPages: SeoPage[] = [
     "og": [
       "Radiation oncologist · Pune",
       "Radiation therapy, precisely explained.",
-      "MBBS, MD Radiation Oncology · TGH Onco-Life Cancer Centre"
+      "MBBS, MD Radiation Oncology · Talegaon Dabhade and Wagholi, Pune"
     ],
     "faqs": [
       {
@@ -81,7 +81,7 @@ export const seoPages: SeoPage[] = [
     "keywords": [
       "Dr Gaurav Jaswal biography",
       "radiation oncologist credentials Pune",
-      "TGH Onco-Life radiation oncology"
+      "radiation oncology Talegaon Dabhade"
     ],
     "priority": 0.8,
     "changeFrequency": "yearly",
@@ -972,11 +972,11 @@ export const seoPages: SeoPage[] = [
   {
     "path": "/plan-your-visit/",
     "title": "Plan Your Visit to Dr Gaurav Jaswal in Pune",
-    "description": "OPD days and hours, directions to TGH Onco-Life Cancer Centre, routes from Pune and Maharashtra, what to bring and how to plan a longer stay.",
+    "description": "OPD days and hours, directions to the Talegaon Dabhade, routes from Pune and Maharashtra, what to bring and how to plan a longer stay.",
     "kind": "guide",
     "slug": "plan-your-visit",
     "keywords": [
-      "TGH Onco-Life directions",
+      "Talegaon Dabhade directions",
       "radiation oncologist Talegaon Dabhade",
       "cancer treatment travel Pune"
     ],
@@ -1046,6 +1046,27 @@ export const seoPages: SeoPage[] = [
     ]
   },
   {
+    "path": "/talks/",
+    "title": "Talks and community | Dr Gaurav Jaswal, Radiation Oncologist, Pune",
+    "description": "Cancer awareness talks and community events with Dr Gaurav Jaswal: a men's health talk on prostate and testicular cancer in Pune, the Nageshwar Hospital inauguration in Pabal, and a Hindi video on rectal cancer.",
+    "kind": "guide",
+    "slug": "talks",
+    "keywords": [
+      "cancer awareness talks Pune",
+      "Dr Gaurav Jaswal talks",
+      "cancer community events Pune"
+    ],
+    "priority": 0.6,
+    "changeFrequency": "weekly",
+    "dateModified": "2026-12-10",
+    "lastReviewed": "2026-12-10",
+    "og": [
+      "Talks and community",
+      "Cancer care starts before the clinic.",
+      "Talks, events and videos"
+    ]
+  },
+  {
     "path": "/contact/",
     "title": "Contact Dr Gaurav Jaswal, Radiation Oncologist in Pune",
     "description": "Book a consultation with Dr Gaurav Jaswal by WhatsApp or phone. OPD in Talegaon Dabhade and Wagholi, Pune, 9:30 am to 6 pm.",
@@ -1054,7 +1075,7 @@ export const seoPages: SeoPage[] = [
     "keywords": [
       "radiation oncologist appointment Pune",
       "Dr Gaurav Jaswal contact",
-      "TGH Onco-Life appointment"
+      "radiation oncologist appointment Talegaon"
     ],
     "priority": 0.85,
     "changeFrequency": "monthly",

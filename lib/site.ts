@@ -3,20 +3,19 @@
 export const site = {
   name: "Dr Gaurav Jaswal",
   doctorFull: "Dr Gaurav Jaswal, MBBS, MD (Radiation Oncology)",
-  jobTitle: "Director, Radiation Oncology",
+  jobTitle: "Radiation Oncologist",
   brand: "Dr Gaurav Jaswal, Radiation Oncology",
   practiceName: "Dr Gaurav Jaswal, Radiation Oncology OPD",
   experienceYears: "10+",
   reviewerLine:
-    "Medically reviewed by Dr Gaurav Jaswal, MBBS, MD (Radiation Oncology), Director of Radiation Oncology at TGH Onco-Life Cancer Centre, Talegaon Dabhade, Pune, Maharashtra, India.",
+    "Medically reviewed by Dr Gaurav Jaswal, MBBS, MD (Radiation Oncology), radiation oncologist, Talegaon Dabhade and Wagholi, Pune, Maharashtra, India.",
   registration: {
     council: "Punjab Medical Council",
     number: "39158",
     year: "2009",
     verificationUrl: "https://www.nmc.org.in/information-desk/indian-medical-register/",
   },
-  hospital: "TGH Onco-Life Cancer Centre",
-  clinic: "TGH Onco-Life Cancer Centre, Gate No. 1, Talegaon Chakan Road, Talegaon Dabhade, Maval, Pune 410507",
+  clinic: "Gate No. 1, Talegaon Chakan Road, Talegaon Dabhade, Maval, Pune 410507",
   addressLine1: "Gate No. 1, Talegaon Chakan Road",
   addressLine2: "Talegaon Dabhade, Maval, Pune 410507",
   addressLocality: "Talegaon Dabhade",

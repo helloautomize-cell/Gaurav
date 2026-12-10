@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "Dr Gaurav Jaswal, Radiation Oncologist in Pune", template: "%s" },
   description:
-    "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, at TGH Onco-Life Cancer Centre, Talegaon Dabhade and Wagholi, Pune.",
+    "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, in Talegaon Dabhade and Wagholi, Pune.",
   applicationName: site.brand,
   category: "healthcare",
   alternates: {
@@ -40,13 +40,13 @@ export const metadata: Metadata = {
     siteName: site.brand,
     title: "Dr Gaurav Jaswal, Radiation Oncologist in Pune",
     description:
-      "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, at TGH Onco-Life Cancer Centre, Talegaon Dabhade and Wagholi, Pune.",
+      "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, in Talegaon Dabhade and Wagholi, Pune.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Dr Gaurav Jaswal, Radiation Oncologist in Pune",
     description:
-      "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, at TGH Onco-Life Cancer Centre, Talegaon Dabhade and Wagholi, Pune.",
+      "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, in Talegaon Dabhade and Wagholi, Pune.",
   },
   verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
     ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }

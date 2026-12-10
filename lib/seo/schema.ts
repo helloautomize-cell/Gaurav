@@ -11,7 +11,6 @@ export const IDS = {
   website: `${SITE_URL}/#website`,
   org: `${SITE_URL}/#organization`,
   clinic: `${SITE_URL}/#radiation-oncology-opd`,
-  hospital: `${SITE_URL}/#tgh-onco-life-cancer-centre`,
   physician: `${SITE_URL}/#dr-gaurav-jaswal`,
 } as const;
 
@@ -100,26 +99,12 @@ export function orgNode() {
   };
 }
 
-export function hospitalNode() {
-  return {
-    "@type": "Hospital",
-    "@id": IDS.hospital,
-    name: site.hospital,
-    address: ADDRESS,
-    geo: GEO,
-    medicalSpecialty: "Oncologic",
-  };
-}
-
 export function clinicNode() {
   return {
     "@type": ["MedicalClinic", "LocalBusiness"],
     "@id": IDS.clinic,
     name: site.practiceName,
-    alternateName: [
-      "Dr Gaurav Jaswal Radiation Oncology",
-      `${site.hospital} Radiation Oncology OPD`,
-    ],
+    alternateName: "Dr Gaurav Jaswal Radiation Oncology",
     url: `${SITE_URL}/`,
     logo: LOGO,
     telephone: site.tel,
@@ -143,7 +128,6 @@ export function clinicNode() {
     ],
     isAcceptingNewPatients: true,
     employee: ref(IDS.physician),
-    parentOrganization: ref(IDS.hospital),
     areaServed: AREA_SERVED,
   };
 }
@@ -178,9 +162,9 @@ export function physicianNode() {
     name: site.name,
     honorificPrefix: "Dr.",
     honorificSuffix: "MBBS, MD (Radiation Oncology)",
-    jobTitle: "Director, Radiation Oncology",
+    jobTitle: "Radiation Oncologist",
     description:
-      "Dr Gaurav Jaswal is a radiation oncologist and Director of Radiation Oncology at TGH Onco-Life Cancer Centre, Talegaon Dabhade, Pune. He trained in Punjab, worked across Maharashtra, Gujarat and Haryana, and plans and supervises modern radiation treatment for cancer patients.",
+      "Dr Gaurav Jaswal is a radiation oncologist in Talegaon Dabhade and Wagholi, Pune. He trained in Punjab, worked across Maharashtra, Gujarat and Haryana, and plans and supervises modern radiation treatment for cancer patients.",
     identifier: {
       "@type": "PropertyValue",
       propertyID: `${site.registration.council} registration`,
@@ -250,7 +234,6 @@ export function physicianNode() {
       },
     ],
     award: "First prize, best proffered paper, NZAROI-CON 2018",
-    hospitalAffiliation: ref(IDS.hospital),
     worksFor: ref(IDS.clinic),
     areaServed: AREA_SERVED,
     address: ADDRESS,
@@ -270,7 +253,6 @@ export function entityStubs() {
       telephone: site.tel,
       address: ADDRESS,
       worksFor: ref(IDS.clinic),
-      hospitalAffiliation: ref(IDS.hospital),
     },
     {
       "@type": ["MedicalClinic", "LocalBusiness"],
@@ -281,12 +263,6 @@ export function entityStubs() {
       address: ADDRESS,
       geo: GEO,
       openingHoursSpecification: OPENING_HOURS,
-    },
-    {
-      "@type": "Hospital",
-      "@id": IDS.hospital,
-      name: site.hospital,
-      address: ADDRESS,
     },
   ];
 }
@@ -435,7 +411,7 @@ export function schemaForPage(page: SeoPage) {
   return graph(
     websiteNode(),
     orgNode(),
-    ...(useFullEntities(page) ? [hospitalNode(), clinicNode(), physicianNode()] : entityStubs()),
+    ...(useFullEntities(page) ? [clinicNode(), physicianNode()] : entityStubs()),
     medicalAboutNode(page),
     pageSpecificNode(page),
     breadcrumbsFor(page),

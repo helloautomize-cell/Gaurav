@@ -13,7 +13,7 @@ const privacy: LegalContent = {
   summary: [
     { title: "Used for your care", text: "Information is used to answer you, book visits, plan treatment, maintain records and meet legal duties. It is never sold." },
     { title: "Health details are sensitive", text: "Reports, scans, treatment-planning images and messages about cancer care are handled as confidential health information." },
-    { title: "The hospital keeps records too", text: "Care is provided at TGH Onco-Life Cancer Centre, which maintains its own official medical records and privacy procedures." },
+    { title: "The hospital keeps records too", text: "Care is provided at the hospital or centre where you are treated, which maintains its own official medical records and privacy procedures." },
     { title: "You have choices", text: "You can ask what information is held, correct it, withdraw non-essential consent, or raise a concern." },
   ],
   sections: [
@@ -23,7 +23,7 @@ const privacy: LegalContent = {
       title: "Who we are",
       plain: "The clinic and website named here are responsible for the contact channels described on this page.",
       blocks: [
-        { type: "p", children: <>This policy applies to the website and patient contact channels operated for <strong>Dr Gaurav Jaswal</strong>, MBBS, MD (Radiation Oncology), Punjab Medical Council registration 39158. Dr Jaswal consults at <strong>TGH Onco-Life Cancer Centre</strong>, Gate No. 1, Talegaon Chakan Road, Talegaon Dabhade, Maval, Pune 410507, and at a Tuesday OPD in Wagholi, Pune.</> },
+        { type: "p", children: <>This policy applies to the website and patient contact channels operated for <strong>Dr Gaurav Jaswal</strong>, MBBS, MD (Radiation Oncology), Punjab Medical Council registration 39158. Dr Jaswal consults at <strong>Talegaon Dabhade</strong>, Gate No. 1, Talegaon Chakan Road, Talegaon Dabhade, Maval, Pune 410507, and at a Tuesday OPD in Wagholi, Pune.</> },
         { type: "p", children: <>For privacy questions about this website, appointment messages or reports sent to the clinic line, contact the clinic on <a href="tel:+917009521950">+91 70095 21950</a> or <a href="https://wa.me/917009521950" target="_blank" rel="noopener">WhatsApp</a>. The hospital may separately be responsible for records created as part of your registered hospital care.</> },
       ],
     },
@@ -138,7 +138,7 @@ const privacy: LegalContent = {
       blocks: [
         { type: "ul", items: [
           <><strong>The treating team:</strong> doctors, radiation therapists, nurses, medical physicists, dietitians and other staff involved in your care.</>,
-          <><strong>The hospital or centre:</strong> registration, billing, medical-records, imaging, laboratory and treatment teams at TGH Onco-Life Cancer Centre or another treating centre you choose.</>,
+          <><strong>The hospital or centre:</strong> registration, billing, medical-records, imaging, laboratory and treatment teams at the hospital or centre where you are treated or another treating centre you choose.</>,
           <><strong>Your other doctors:</strong> surgeons, medical oncologists, pathologists, radiologists or referring doctors, when coordination is needed and you have not objected.</>,
           <><strong>Service providers:</strong> secure record, messaging, payment, hosting or technical providers, limited to what is needed for their service.</>,
           <><strong>Insurers or third-party administrators:</strong> only for documents or approvals you request or authorise.</>,

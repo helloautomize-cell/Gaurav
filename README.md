@@ -18,6 +18,10 @@ npm run build
 npm start
 ```
 
+## Routes
+
+Public routes include `/`, `/about/`, `/treatments/`, condition and technique guides, `/your-treatment/`, `/plan-your-visit/`, `/second-opinion/`, `/talks/`, `/contact/` and the legal-policy pages.
+
 ## Structure
 
 - `app/` — routes, layouts, metadata endpoints, page styles and client-side page behaviour
