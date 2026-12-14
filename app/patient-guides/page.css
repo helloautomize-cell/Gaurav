@@ -536,9 +536,9 @@ div.pg-patient-guides{padding-bottom:86px}
 .pg-patient-guides .article-body strong{color:var(--ink)}
 .pg-patient-guides .references{margin-top:54px;padding-top:34px;border-top:1px solid var(--line)}
 .pg-patient-guides .references h2{font-size:clamp(28px,2.5vw,38px)!important;margin-top:0!important}
-.pg-patient-guides .references ol{padding-left:22px!important;list-style:decimal!important;gap:8px!important}
-.pg-patient-guides .references li{padding-left:6px!important;font-size:14.5px!important;color:var(--ink-2)}
-.pg-patient-guides .references li::before{display:none}
+.pg-patient-guides .article-body .references ol{padding-left:24px!important;list-style:decimal!important;display:block!important;gap:0!important}
+.pg-patient-guides .article-body .references li{padding-left:6px!important;font-size:14.5px!important;color:var(--ink-2);margin-bottom:8px}
+.pg-patient-guides .article-body .references li::before{display:none!important}
 .pg-patient-guides .references a{font-weight:500!important;text-decoration:none}
 .pg-patient-guides .references a:hover{text-decoration:underline}
 .pg-patient-guides .article-disclaimer{margin-top:42px;background:#FFF8E8;border:1px solid #EBD99B;border-radius:24px;padding:22px 24px}
