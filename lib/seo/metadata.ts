@@ -77,7 +77,7 @@ export function metadataForPage(page: SeoPage): Metadata {
       description,
       ...(type === "article"
         ? {
-            publishedTime: page.dateModified,
+            publishedTime: page.datePublished ?? page.dateModified,
             modifiedTime: page.dateModified,
             authors: [abs("/about/")],
             section: page.kind === "condition" ? "Cancer treatment" : "Radiation oncology",

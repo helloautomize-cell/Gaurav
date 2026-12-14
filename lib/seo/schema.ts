@@ -6,6 +6,7 @@ import { site } from "../site";
 import { AREA_SERVED } from "./areas";
 import { abs, SITE_URL } from "./url";
 import { seoPages, type SeoPage } from "./pages";
+import { patientGuides, patientGuidePath } from "../patient-guides";
 
 export const IDS = {
   website: `${SITE_URL}/#website`,
@@ -307,6 +308,7 @@ function baseWebpageNode(page: SeoPage, type = "WebPage") {
     publisher: ref(IDS.org),
     ...(page.kind === "home" ? {} : { breadcrumb: ref(`${url}#breadcrumb`) }),
     dateModified: page.dateModified,
+    ...(page.datePublished ? { datePublished: page.datePublished } : {}),
     ...(page.keywords?.length ? { keywords: page.keywords.join(", ") } : {}),
   };
 }
@@ -345,14 +347,21 @@ export function medicalWebpageNode(page: SeoPage) {
 }
 
 export function collectionNode(page: SeoPage) {
-  const items = seoPages
-    .filter((child) => child.kind === "condition" || child.kind === "technique")
-    .map((child, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: child.medicalAbout ?? child.title,
-      url: abs(child.path),
-    }));
+  const items = page.slug === "patient-guides"
+    ? patientGuides.map((guide, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: guide.title,
+        url: abs(patientGuidePath(guide.slug)),
+      }))
+    : seoPages
+        .filter((child) => child.kind === "condition" || child.kind === "technique")
+        .map((child, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: child.medicalAbout ?? child.title,
+          url: abs(child.path),
+        }));
   return {
     ...baseWebpageNode(page, "CollectionPage"),
     mainEntity: {
@@ -364,6 +373,7 @@ export function collectionNode(page: SeoPage) {
 
 function pageSpecificNode(page: SeoPage) {
   if (page.kind === "collection") return collectionNode(page);
+  if (page.kind === "guide" && page.breadcrumb === "Patient Guides") return medicalWebpageNode(page);
   if ((page.kind === "condition" || page.kind === "technique" || page.kind === "guide" || page.kind === "service") && page.medicalAbout) {
     return medicalWebpageNode(page);
   }
@@ -396,7 +406,9 @@ function breadcrumbsFor(page: SeoPage) {
     { name: "Home", url: abs("/") },
     ...(page.breadcrumb === "Treatments"
       ? [{ name: "Treatments", url: abs("/treatments/") }]
-      : []),
+      : page.breadcrumb === "Patient Guides"
+        ? [{ name: "Patient Guides", url: abs("/patient-guides/") }]
+        : []),
     { name: page.title.split("|")[0].trim() },
   ];
   return breadcrumbNode(url, items);

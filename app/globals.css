@@ -7,7 +7,7 @@ svg text[font-family^="JetBrains Mono"], svg [font-family^="JetBrains Mono"] { f
 svg text[font-family^="Instrument Serif"] { font-family: var(--font-is), serif; }
 svg text[font-family^="Instrument Sans"] { font-family: var(--font-isans), sans-serif; }
 
-/* Main nav: keep every label on one line (7 items: incl. Second opinion and Talks) */
+/* Main nav: keep every label on one line (8 items: incl. Second opinion, Guides and Talks) */
 header nav.m.m a, header nav.m.m .ddb, header .hb.hb, header .brand.brand small { white-space: nowrap; }
 @media (min-width: 1181px) and (max-width: 1500px) {
   header nav.m.m { gap: 0; }

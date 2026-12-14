@@ -2,6 +2,8 @@
  * Central SEO/AEO route catalogue. Titles, descriptions, FAQs, schema entities,
  * sitemap priorities and OG copy all come from this one file.
  */
+import { patientGuides, patientGuidePath } from "../patient-guides";
+
 export type SeoKind = "home" | "about" | "contact" | "collection" | "condition" | "technique" | "guide" | "service" | "legal";
 
 export type SeoFaq = { q: string; a: string };
@@ -19,6 +21,7 @@ export type SeoPage = {
   priority: number;
   changeFrequency: "weekly" | "monthly" | "yearly";
   dateModified: string;
+  datePublished?: string;
   lastReviewed?: string;
   breadcrumb?: string;
   og?: [string, string, string];
@@ -1218,7 +1221,44 @@ export const seoPages: SeoPage[] = [
       "Accessibility",
       "Accessibility information for the website and clinics, including text size, keyboard use, screen readers, reduced motion and reporting barriers."
     ]
-  }
+  },
+  {
+    "path": "/patient-guides/",
+    "title": "Patient Guides on Radiation Treatment Decisions | Dr Gaurav Jaswal",
+    "description": "Plain-language patient guides on choosing a radiation oncologist, understanding specialist roles, second opinions, plan reviews and radiation hospitals in Pune.",
+    "kind": "collection",
+    "slug": "patient-guides",
+    "keywords": [
+      "patient guides radiation therapy",
+      "radiation oncologist Pune questions",
+      "radiotherapy patient guide Pune"
+    ],
+    "priority": 0.85,
+    "changeFrequency": "monthly",
+    "dateModified": "2026-12-05",
+    "datePublished": "2026-12-01",
+    "og": [
+      "Patient guides",
+      "Questions worth asking before radiation.",
+      "Clear answers on doctors, hospitals, treatment plans and second opinions in Pune."
+    ]
+  },
+  ...patientGuides.map((guide) => ({
+    path: patientGuidePath(guide.slug),
+    title: guide.seoTitle,
+    description: guide.description,
+    kind: "guide" as const,
+    slug: guide.slug,
+    keywords: guide.keywords,
+    faqs: guide.faqs,
+    priority: 0.8,
+    changeFrequency: "monthly" as const,
+    dateModified: guide.published,
+    datePublished: guide.published,
+    lastReviewed: guide.published,
+    breadcrumb: "Patient Guides",
+    og: [guide.category, guide.seoTitle, guide.description] as [string, string, string],
+  }))
 ];
 
 export const seoPageByPath = new Map(seoPages.map((page) => [page.path, page]));
