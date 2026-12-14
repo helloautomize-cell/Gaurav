@@ -8,14 +8,24 @@ svg text[font-family^="Instrument Serif"] { font-family: var(--font-is), serif; 
 svg text[font-family^="Instrument Sans"] { font-family: var(--font-isans), sans-serif; }
 
 /* Main nav: keep every label on one line (8 items: incl. Second opinion, Guides and Talks) */
-header nav.m.m a, header nav.m.m .ddb, header .hb.hb, header .brand.brand small { white-space: nowrap; }
+header nav.m.m > a, header nav.m.m .ddb, header .hb.hb, header .brand.brand small { white-space: nowrap; }
 @media (min-width: 1181px) and (max-width: 1500px) {
   header nav.m.m { gap: 0; }
-  header nav.m.m a, header nav.m.m .ddb { padding-left: 11px; padding-right: 11px; font-size: 15px; }
+  header nav.m.m > a, header nav.m.m .ddb { padding-left: 11px; padding-right: 11px; font-size: 15px; }
 }
 @media (min-width: 1181px) and (max-width: 1380px) {
-  header nav.m.m a, header nav.m.m .ddb { padding-left: 8px; padding-right: 8px; font-size: 14px; }
+  header nav.m.m > a, header nav.m.m .ddb { padding-left: 8px; padding-right: 8px; font-size: 14px; }
   header .hb.hb { font-size: 14px; padding-left: 16px; gap: 8px; }
   header .brand.brand { gap: 10px; }
   header .brand.brand small { letter-spacing: .1em; }
+}
+
+/* Keep the wide Treatments menu within the viewport on desktop. */
+@media (min-width: 1181px) {
+  header .dd .ddp {
+    transform: translate(calc(-50% + var(--dd-shift, 0px)), 10px) !important;
+  }
+  header .dd.open .ddp {
+    transform: translate(calc(-50% + var(--dd-shift, 0px)), 0) !important;
+  }
 }
