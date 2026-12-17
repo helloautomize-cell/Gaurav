@@ -8,7 +8,17 @@ export type PatientGuide = {
   keywords: string[];
   published: string;
   category: string;
-  icon: "stethoscope" | "team" | "secondOpinion" | "planReview" | "hospital";
+  icon:
+    | "stethoscope"
+    | "team"
+    | "secondOpinion"
+    | "planReview"
+    | "hospital"
+    | "eligibility"
+    | "withoutSurgery"
+    | "treatmentRoom"
+    | "sideEffects"
+    | "decision";
   excerpt: string;
   readingTime: number;
   content: string;

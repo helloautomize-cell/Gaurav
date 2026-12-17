@@ -66,6 +66,71 @@ export default function GuideIcon({ icon, className }: Props) {
     );
   }
 
+  if (icon === "eligibility") {
+    return (
+      <svg {...common}>
+        <path d="M17 9h-5a2 2 0 0 0-2 2v31a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2V11a2 2 0 0 0-2-2h-5" />
+        <path d="M17 6h14v7H17z" />
+        <path d="m16 23 2.5 2.5L23 21" />
+        <path d="M27 23h7" />
+        <path d="m16 34 2.5 2.5L23 32" />
+        <path d="M27 34h7" />
+      </svg>
+    );
+  }
+
+  if (icon === "withoutSurgery") {
+    return (
+      <svg {...common}>
+        <circle cx="31" cy="24" r="12" />
+        <circle cx="31" cy="24" r="6" />
+        <circle cx="31" cy="24" r="1.5" fill="currentColor" stroke="none" />
+        <path d="M4 24h14" />
+        <path d="M6 16l9 4" />
+        <path d="M6 32l9-4" />
+      </svg>
+    );
+  }
+
+  if (icon === "treatmentRoom") {
+    return (
+      <svg {...common}>
+        <path d="M13 5h22a2 2 0 0 1 2 2v7H11V7a2 2 0 0 1 2-2z" />
+        <path d="M24 17v8" />
+        <path d="M17 17l-3 8" />
+        <path d="M31 17l3 8" />
+        <path d="M13 36a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6" />
+        <path d="M5 36h38v6H5z" />
+      </svg>
+    );
+  }
+
+  if (icon === "sideEffects") {
+    return (
+      <svg {...common}>
+        <path d="M24 5l15 6v12c0 9-6.5 16-15 20-8.5-4-15-11-15-20V11z" />
+        <path d="M24 31s-7-4.5-7-9.5a4 4 0 0 1 7-2.5 4 4 0 0 1 7 2.5c0 5-7 9.5-7 9.5z" />
+      </svg>
+    );
+  }
+
+  if (icon === "decision") {
+    return (
+      <svg {...common}>
+        <circle cx="24" cy="8" r="2" />
+        <path d="M24 10v30" />
+        <path d="M14 41h20" />
+        <path d="M10 15h28" />
+        <path d="M10 15 4 28" />
+        <path d="M10 15l6 13" />
+        <path d="M4 28a6 6 0 0 0 12 0z" />
+        <path d="M38 15l-6 13" />
+        <path d="M38 15l6 13" />
+        <path d="M32 28a6 6 0 0 0 12 0z" />
+      </svg>
+    );
+  }
+
   return (
     <svg {...common}>
       <path d="M8 43V15l16-9 16 9v28" />
