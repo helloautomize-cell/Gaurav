@@ -34,7 +34,7 @@ export default function PatientGuidesPage() {
                 </div>
               </div>
               <div className="ghpanel ld d3" aria-label="Patient guide topics">
-                {patientGuides.map((guide, index) => (
+                {patientGuides.slice(0, 5).map((guide, index) => (
                   <Link href={patientGuidePath(guide.slug)} key={guide.slug} style={{ "--n": index } as CSSProperties}>
                     <span className="ghi"><GuideIcon icon={guide.icon} /></span>
                     <span><small>{guide.category}</small><b>{guide.title}</b></span>
@@ -48,7 +48,7 @@ export default function PatientGuidesPage() {
         <section className="guide-index" id="guides" aria-labelledby="guides-h">
           <div className="wrap">
             <div className="section-head rv">
-              <p className="eyebrow">Five answer pages</p>
+              <p className="eyebrow">Ten answer pages</p>
               <h2 id="guides-h">Start with the question <em>you are carrying.</em></h2>
             </div>
             <div className="guide-grid">
