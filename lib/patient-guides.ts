@@ -1,3 +1,9 @@
+import doINeedRadiationTherapy from "./patient-guide-pages/do-i-need-radiation-therapy";
+import radiationTherapyWithoutSurgery from "./patient-guide-pages/radiation-therapy-without-surgery";
+import isRadiationTherapyPainful from "./patient-guide-pages/is-radiation-therapy-painful";
+import radiationTherapySideEffects from "./patient-guide-pages/radiation-therapy-side-effects";
+import surgeryOrRadiotherapyForCancer from "./patient-guide-pages/surgery-or-radiotherapy-for-cancer";
+
 export type PatientGuideFaq = { q: string; a: string };
 
 export type PatientGuide = {
@@ -303,7 +309,12 @@ export const patientGuides: PatientGuide[] = [
       "Onco-Life Cancer Centre. Best Radiation Oncology Hospital in Pune. https://oncolifehospitals.com/our-services/radiation-oncology-in-pune/",
       "Onco-Life Cancer Centre. TomoTherapy Radiation in Pune. https://oncolifehospitals.com/our-services/radiation-oncology-tomotherapy/"
     ]
-  }
+  },
+  doINeedRadiationTherapy,
+  radiationTherapyWithoutSurgery,
+  isRadiationTherapyPainful,
+  radiationTherapySideEffects,
+  surgeryOrRadiotherapyForCancer,
 ];
 
 export const patientGuideBySlug = new Map(patientGuides.map((guide) => [guide.slug, guide]));
