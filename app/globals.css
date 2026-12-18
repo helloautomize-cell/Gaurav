@@ -29,3 +29,33 @@ header nav.m.m > a, header nav.m.m .ddb, header .hb.hb, header .brand.brand smal
     transform: translate(calc(-50% + var(--dd-shift, 0px)), 0) !important;
   }
 }
+
+/* ── Premium CTA kit (Dec 2026): Halo glow + arrow launch + light sweep, floating glass dock ── */
+@keyframes cta-launch {
+  0% { transform: translateX(0); opacity: 1; }
+  42% { transform: translateX(170%); opacity: 1; }
+  43% { transform: translateX(-170%); opacity: 0; }
+  44% { opacity: 1; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+body .btn.btn .ic { overflow: hidden; }
+body .btn.btn:hover .ic { transform: rotate(-45deg) scale(1.08); }
+body .btn.btn:hover .ic svg { animation: cta-launch .62s cubic-bezier(.65,0,.35,1); }
+body .btn.btn-p, body .btn.btn-wa { overflow: hidden; isolation: isolate; transition: background .3s, color .3s, box-shadow .35s, transform .35s cubic-bezier(.2,.8,.2,1); }
+body .btn.btn-p:hover { transform: translateY(-2px); box-shadow: 0 20px 40px -14px rgba(34,101,163,.85), 0 0 0 6px rgba(34,101,163,.12); }
+body .btn.btn-p:active, body .btn.btn-o:active, body .btn.btn-l:active, body .btn.btn-wa:active { transform: scale(.97); }
+body .btn.btn-p::after, body .btn.btn-wa::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%); transform: translateX(-120%); transition: transform .8s ease; }
+body .btn.btn-p:hover::after, body .btn.btn-wa:hover::after { transform: translateX(120%); }
+body .btn.btn-o, body .btn.btn-l { transition: background .3s, color .3s, box-shadow .3s, transform .3s; }
+body .btn.btn-l:hover { box-shadow: 0 16px 34px -16px rgba(13,18,54,.6); transform: translateY(-2px); }
+@media (max-width: 1023px) {
+  body .mbar.mbar { left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 6px; gap: 6px; border-radius: 24px; background: rgba(31,40,107,.82); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); box-shadow: 0 18px 40px -12px rgba(13,18,54,.55), inset 0 0 0 1px rgba(255,255,255,.08); grid-template-columns: 1.35fr 1fr 1fr; }
+  body .mbar.mbar a { border-radius: 18px; transition: transform .2s, background .2s; }
+  body .mbar.mbar a:active { transform: scale(.94); }
+  body .mbar.mbar a:first-child { box-shadow: 0 8px 20px -8px rgba(34,101,163,.9); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn.btn:hover .ic svg { animation: none; }
+  .btn.btn-p::after, body .btn.btn-wa::after { display: none; }
+  .btn.btn-p:hover, body .btn.btn-l:hover { transform: none; }
+}
