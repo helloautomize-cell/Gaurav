@@ -48,7 +48,7 @@ export default function PatientGuidesPage() {
         <section className="guide-index" id="guides" aria-labelledby="guides-h">
           <div className="wrap">
             <div className="section-head rv">
-              <p className="eyebrow">Ten answer pages</p>
+              <p className="eyebrow">Fifteen answer pages</p>
               <h2 id="guides-h">Start with the question <em>you are carrying.</em></h2>
             </div>
             <div className="guide-grid">
