@@ -24,7 +24,12 @@ export type PatientGuide = {
     | "withoutSurgery"
     | "treatmentRoom"
     | "sideEffects"
-    | "decision";
+    | "decision"
+    | "threeTechniques"
+    | "mapPin"
+    | "doseShape"
+    | "arcTherapy"
+    | "imageGuide";
   excerpt: string;
   readingTime: number;
   content: string;
