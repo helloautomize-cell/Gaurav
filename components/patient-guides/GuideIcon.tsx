@@ -131,6 +131,60 @@ export default function GuideIcon({ icon, className }: Props) {
     );
   }
 
+  if (icon === "threeTechniques") {
+    return (
+      <svg {...common}>
+        <circle cx="19" cy="19" r="11" />
+        <circle cx="29" cy="19" r="11" />
+        <circle cx="24" cy="29" r="11" />
+      </svg>
+    );
+  }
+
+  if (icon === "mapPin") {
+    return (
+      <svg {...common}>
+        <path d="M24 43s-13-11.5-13-22a13 13 0 0 1 26 0c0 10.5-13 22-13 22z" />
+        <circle cx="24" cy="21" r="5" />
+      </svg>
+    );
+  }
+
+  if (icon === "doseShape") {
+    return (
+      <svg {...common}>
+        <path d="M10 26c-2-9 6-17 15-16 10 1 16 9 13 18-3 8-13 12-21 8-4-2-6-5-7-10z" />
+        <path d="M18 25c-1-5 3-9 8-8 5 1 7 5 5 9-2 5-9 6-12 2-1-1-1-2-1-3z" />
+        <circle cx="25" cy="24" r="1.5" fill="currentColor" stroke="none" />
+      </svg>
+    );
+  }
+
+  if (icon === "arcTherapy") {
+    return (
+      <svg {...common}>
+        <path d="M6 32A18 18 0 0 1 42 32" />
+        <path d="M38 28l4 4 4-4" />
+        <path d="M24 14v7" />
+        <circle cx="24" cy="30" r="5" />
+        <path d="M10 41h28" />
+      </svg>
+    );
+  }
+
+  if (icon === "imageGuide") {
+    return (
+      <svg {...common}>
+        <path d="M6 16V8h8" />
+        <path d="M34 8h8v8" />
+        <path d="M42 32v8h-8" />
+        <path d="M14 40H6v-8" />
+        <circle cx="24" cy="24" r="7" />
+        <path d="M24 14v6M24 28v6M14 24h6M28 24h6" />
+      </svg>
+    );
+  }
+
   return (
     <svg {...common}>
       <path d="M8 43V15l16-9 16 9v28" />
