@@ -3,6 +3,11 @@ import radiationTherapyWithoutSurgery from "./patient-guide-pages/radiation-ther
 import isRadiationTherapyPainful from "./patient-guide-pages/is-radiation-therapy-painful";
 import radiationTherapySideEffects from "./patient-guide-pages/radiation-therapy-side-effects";
 import surgeryOrRadiotherapyForCancer from "./patient-guide-pages/surgery-or-radiotherapy-for-cancer";
+import imrtVsIgrtVsVmat from "./patient-guide-pages/imrt-vs-igrt-vs-vmat";
+import imrtTreatmentPune from "./patient-guide-pages/imrt-treatment-pune";
+import imrtVsConventionalRadiotherapy from "./patient-guide-pages/imrt-vs-conventional-radiotherapy";
+import vmatVsConventionalRadiotherapy from "./patient-guide-pages/vmat-vs-conventional-radiotherapy";
+import igrtRadiationAccuracy from "./patient-guide-pages/igrt-radiation-accuracy";
 
 export type PatientGuideFaq = { q: string; a: string };
 
@@ -320,6 +325,11 @@ export const patientGuides: PatientGuide[] = [
   isRadiationTherapyPainful,
   radiationTherapySideEffects,
   surgeryOrRadiotherapyForCancer,
+  imrtVsIgrtVsVmat,
+  imrtTreatmentPune,
+  imrtVsConventionalRadiotherapy,
+  vmatVsConventionalRadiotherapy,
+  igrtRadiationAccuracy,
 ];
 
 export const patientGuideBySlug = new Map(patientGuides.map((guide) => [guide.slug, guide]));
