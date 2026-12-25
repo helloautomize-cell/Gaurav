@@ -34,7 +34,12 @@ export type PatientGuide = {
     | "mapPin"
     | "doseShape"
     | "arcTherapy"
-    | "imageGuide";
+    | "imageGuide"
+    | "stereoCompare"
+    | "fewerSessions"
+    | "suitability"
+    | "internalExternal"
+    | "comfortStay";
   excerpt: string;
   readingTime: number;
   content: string;
