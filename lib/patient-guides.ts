@@ -8,6 +8,13 @@ import imrtTreatmentPune from "./patient-guide-pages/imrt-treatment-pune";
 import imrtVsConventionalRadiotherapy from "./patient-guide-pages/imrt-vs-conventional-radiotherapy";
 import vmatVsConventionalRadiotherapy from "./patient-guide-pages/vmat-vs-conventional-radiotherapy";
 import igrtRadiationAccuracy from "./patient-guide-pages/igrt-radiation-accuracy";
+import srsSrtSbrtDifference from "./patient-guide-pages/srs-srt-sbrt-difference";
+import sbrtFewerRadiationSessions from "./patient-guide-pages/sbrt-fewer-radiation-sessions";
+import whoIsSuitableForStereotacticRadiotherapy from "./patient-guide-pages/who-is-suitable-for-stereotactic-radiotherapy";
+import stereotacticRadiotherapyPune from "./patient-guide-pages/stereotactic-radiotherapy-pune";
+import srsSbrtSecondOpinionPune from "./patient-guide-pages/srs-sbrt-second-opinion-pune";
+import brachytherapyVsExternalRadiation from "./patient-guide-pages/brachytherapy-vs-external-radiation";
+import isBrachytherapyPainful from "./patient-guide-pages/is-brachytherapy-painful";
 
 export type PatientGuideFaq = { q: string; a: string };
 
@@ -47,7 +54,7 @@ export type PatientGuide = {
   sources: string[];
 };
 
-export const patientGuides: PatientGuide[] = [
+const allPatientGuides: PatientGuide[] = [
   {
     "slug": "choose-radiation-oncologist-pune",
     "title": "How do I choose the right radiation oncologist for my cancer treatment in Pune?",
@@ -335,7 +342,16 @@ export const patientGuides: PatientGuide[] = [
   imrtVsConventionalRadiotherapy,
   vmatVsConventionalRadiotherapy,
   igrtRadiationAccuracy,
+  srsSrtSbrtDifference,
+  sbrtFewerRadiationSessions,
+  whoIsSuitableForStereotacticRadiotherapy,
+  stereotacticRadiotherapyPune,
+  srsSbrtSecondOpinionPune,
+  brachytherapyVsExternalRadiation,
+  isBrachytherapyPainful,
 ];
+
+export const patientGuides: PatientGuide[] = [...allPatientGuides].sort((a, b) => a.published.localeCompare(b.published));
 
 export const patientGuideBySlug = new Map(patientGuides.map((guide) => [guide.slug, guide]));
 
