@@ -185,6 +185,61 @@ export default function GuideIcon({ icon, className }: Props) {
     );
   }
 
+  if (icon === "stereoCompare") {
+    return (
+      <svg {...common}>
+        <circle cx="24" cy="24" r="4" />
+        <path d="M24 20V9M20.8 26.4 10 33M27.2 26.4 38 33" />
+        <circle cx="24" cy="6" r="2.5" />
+        <circle cx="8" cy="34" r="2.5" />
+        <circle cx="40" cy="34" r="2.5" />
+      </svg>
+    );
+  }
+
+  if (icon === "fewerSessions") {
+    return (
+      <svg {...common}>
+        <rect x="7" y="10" width="34" height="31" rx="4" />
+        <path d="M7 19h34M15 6v8M33 6v8" />
+        <path d="M13 29l3 3 5-6M27 29l3 3 5-6" />
+      </svg>
+    );
+  }
+
+  if (icon === "suitability") {
+    return (
+      <svg {...common}>
+        <circle cx="20" cy="14" r="6" />
+        <path d="M8 40c1.2-7 5.5-11 12-11 2.6 0 4.8.6 6.6 1.8" />
+        <circle cx="35" cy="34" r="8" />
+        <path d="M31.5 34l2.5 2.5 4.5-5" />
+      </svg>
+    );
+  }
+
+  if (icon === "internalExternal") {
+    return (
+      <svg {...common}>
+        <circle cx="28" cy="24" r="13" />
+        <path d="M3 24h8M8 20l4 4-4 4" />
+        <path d="M28 24l14 14M38 44l6-6" />
+        <circle cx="28" cy="24" r="2.5" fill="currentColor" stroke="none" />
+      </svg>
+    );
+  }
+
+  if (icon === "comfortStay") {
+    return (
+      <svg {...common}>
+        <path d="M5 12v28M5 30h38v10" />
+        <circle cx="14" cy="23" r="3.5" />
+        <path d="M21 25h14a6 6 0 0 1 6 6v-1H21z" />
+        <path d="M30 9c0-2 3-3 4.5-1 1.5-2 4.5-1 4.5 1 0 3-4.5 5-4.5 5S30 12 30 9z" />
+      </svg>
+    );
+  }
+
   return (
     <svg {...common}>
       <path d="M8 43V15l16-9 16 9v28" />
