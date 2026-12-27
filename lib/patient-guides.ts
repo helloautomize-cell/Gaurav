@@ -15,6 +15,14 @@ import stereotacticRadiotherapyPune from "./patient-guide-pages/stereotactic-rad
 import srsSbrtSecondOpinionPune from "./patient-guide-pages/srs-sbrt-second-opinion-pune";
 import brachytherapyVsExternalRadiation from "./patient-guide-pages/brachytherapy-vs-external-radiation";
 import isBrachytherapyPainful from "./patient-guide-pages/is-brachytherapy-painful";
+import isBrachytherapyBetterThanRadiotherapy from "./patient-guide-pages/is-brachytherapy-better-than-radiotherapy";
+import whoNeedsBrachytherapy from "./patient-guide-pages/who-needs-brachytherapy";
+import brachytherapyTreatmentPune from "./patient-guide-pages/brachytherapy-treatment-pune";
+import whatIsTomotherapyRadixact from "./patient-guide-pages/what-is-tomotherapy-radixact";
+import tomotherapyVsImrt from "./patient-guide-pages/tomotherapy-vs-imrt";
+import isTomotherapyMorePrecise from "./patient-guide-pages/is-tomotherapy-more-precise";
+import tomotherapyTreatmentPune from "./patient-guide-pages/tomotherapy-treatment-pune";
+import questionsBeforeTomotherapy from "./patient-guide-pages/questions-before-tomotherapy";
 
 export type PatientGuideFaq = { q: string; a: string };
 
@@ -355,6 +363,14 @@ const allPatientGuides: PatientGuide[] = [
   srsSbrtSecondOpinionPune,
   brachytherapyVsExternalRadiation,
   isBrachytherapyPainful,
+  isBrachytherapyBetterThanRadiotherapy,
+  whoNeedsBrachytherapy,
+  brachytherapyTreatmentPune,
+  whatIsTomotherapyRadixact,
+  tomotherapyVsImrt,
+  isTomotherapyMorePrecise,
+  tomotherapyTreatmentPune,
+  questionsBeforeTomotherapy,
 ];
 
 export const patientGuides: PatientGuide[] = [...allPatientGuides].sort((a, b) => a.published.localeCompare(b.published));
