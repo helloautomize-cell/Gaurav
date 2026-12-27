@@ -240,6 +240,65 @@ export default function GuideIcon({ icon, className }: Props) {
     );
   }
 
+  if (icon === "balance") {
+    return (
+      <svg {...common}>
+        <path d="M24 8v32M14 40h20M10 14h28" />
+        <path d="M10 14 4 27h12zM38 14l-6 13h12z" />
+      </svg>
+    );
+  }
+
+  if (icon === "ringMachine") {
+    return (
+      <svg {...common}>
+        <rect x="9" y="5" width="22" height="34" rx="5" />
+        <circle cx="20" cy="21" r="8" />
+        <path d="M3 29h42M6 39h6M28 39h6" />
+      </svg>
+    );
+  }
+
+  if (icon === "versus") {
+    return (
+      <svg {...common}>
+        <circle cx="17" cy="24" r="12" />
+        <circle cx="31" cy="24" r="12" />
+      </svg>
+    );
+  }
+
+  if (icon === "precisionTarget") {
+    return (
+      <svg {...common}>
+        <circle cx="24" cy="24" r="15" />
+        <circle cx="24" cy="24" r="7" />
+        <circle cx="24" cy="24" r="1.8" fill="currentColor" stroke="none" />
+        <path d="M24 4v6M24 38v6M4 24h6M38 24h6" />
+      </svg>
+    );
+  }
+
+  if (icon === "travelRoute") {
+    return (
+      <svg {...common}>
+        <circle cx="10" cy="38" r="3.5" />
+        <path d="M13.5 38H26a7 7 0 0 0 0-14h-4a6 6 0 0 1 0-12" strokeDasharray="3 4" />
+        <path d="M36 6a7 7 0 0 1 7 7c0 6-7 13-7 13s-7-7-7-13a7 7 0 0 1 7-7z" />
+        <circle cx="36" cy="13" r="2.2" />
+      </svg>
+    );
+  }
+
+  if (icon === "questionList") {
+    return (
+      <svg {...common}>
+        <path d="M8 8h32a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H23l-9 8v-8H8a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3z" />
+        <path d="M19 17.5a5 5 0 1 1 7.2 4.5c-1.3.7-2.2 1.6-2.2 3.2M24 29v.5" />
+      </svg>
+    );
+  }
+
   return (
     <svg {...common}>
       <path d="M8 43V15l16-9 16 9v28" />
