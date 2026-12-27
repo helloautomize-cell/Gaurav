@@ -46,7 +46,13 @@ export type PatientGuide = {
     | "fewerSessions"
     | "suitability"
     | "internalExternal"
-    | "comfortStay";
+    | "comfortStay"
+    | "balance"
+    | "ringMachine"
+    | "versus"
+    | "precisionTarget"
+    | "travelRoute"
+    | "questionList";
   excerpt: string;
   readingTime: number;
   content: string;
