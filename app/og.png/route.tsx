@@ -104,7 +104,7 @@ export function GET(request: NextRequest) {
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <div style={{ fontSize: 21, fontWeight: 700, color: "#2265A3" }}>drgauravjaswal.com</div>
+          <div style={{ fontSize: 21, fontWeight: 700, color: "#2265A3" }}>Dr Gaurav Jaswal, Pune</div>
           <div style={{ fontSize: 18, color: "#3B4168", letterSpacing: 1.2 }}>
             MBBS · MD · REG. 39158 · PMC
           </div>

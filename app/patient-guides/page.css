@@ -577,3 +577,5 @@ div.pg-patient-guides{padding-bottom:86px}
 .pg-patient-guides .article-mark svg{width:76px;height:76px}
 .pg-patient-guides .article-mark span{left:18px;bottom:15px}
 }
+.guide-article-page .related-treatment{margin-top:34px;padding:18px 20px;border-left:3px solid var(--panel);background:rgba(43,181,225,.08)}
+.guide-article-page .related-treatment a{text-decoration:underline;text-underline-offset:3px}

@@ -56,7 +56,7 @@ const patientRights: LegalContent = {
       title: "Informed consent",
       plain: "You decide after you understand.",
       blocks: [
-        { type: "p", children: <>Before radiation therapy or a procedure, the treating team should explain the plan, expected benefit, material risks, alternatives and recovery in a way you understand. Written consent is taken according to the hospital or centre’s process.</> },
+        { type: "p", children: <>Before radiation therapy or a procedure, the treating team should explain the plan, expected benefit, material risks, alternatives and recovery in a way you understand. Written consent is taken according to the hospital or centre's process.</> },
         { type: "ul", items: [
           <>You may ask for time to think or speak with family.</>,
           <>You may seek another opinion before deciding.</>,
@@ -87,7 +87,7 @@ const patientRights: LegalContent = {
       title: "Your records and reports",
       plain: "You can ask for copies of your reports and treatment summary.",
       blocks: [
-        { type: "p", children: <>You have the right to access your medical records through the treating hospital or centre’s medical-records process. This may include consultation notes, test reports, radiation prescriptions, treatment summaries, discharge summaries and follow-up instructions.</> },
+        { type: "p", children: <>You have the right to access your medical records through the treating hospital or centre's medical-records process. This may include consultation notes, test reports, radiation prescriptions, treatment summaries, discharge summaries and follow-up instructions.</> },
         { type: "p", children: <>Copies may take reasonable processing time and may involve hospital administrative charges where applicable. Original records are generally retained by the hospital as required by law and medical-record policy.</> },
       ],
     },
@@ -167,7 +167,7 @@ const patientRights: LegalContent = {
         { type: "ol", items: [
           <><strong>Speak with the clinic team first.</strong> Many scheduling, communication and report issues can be corrected quickly.</>,
           <><strong>Ask for the treating doctor or hospital patient-care contact</strong> if the issue concerns clinical care, billing or records.</>,
-          <><strong>Use the hospital’s formal grievance process</strong> for care received within the hospital system.</>,
+          <><strong>Use the hospital's formal grievance process</strong> for care received within the hospital system.</>,
           <><strong>Escalate further when needed</strong> through the appropriate medical council, consumer forum, health authority or legal channel.</>,
         ] },
         { type: "p", children: <>For website or appointment-communication concerns, call or message <a href="tel:+917009521950">+91 70095 21950</a>. Raising a genuine concern should not affect the respect or care you receive.</> },

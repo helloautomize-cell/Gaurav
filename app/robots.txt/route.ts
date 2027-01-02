@@ -1,44 +1,42 @@
 import { SITE_URL } from "@/lib/seo/url";
 
-const agents = [
+const AGENTS = [
   "*",
   "Googlebot",
-  "Googlebot-Image",
-  "Bingbot",
-  "DuckDuckBot",
-  "Applebot",
-  "Applebot-Extended",
   "Google-Extended",
-  "GPTBot",
+  "Bingbot",
   "OAI-SearchBot",
   "ChatGPT-User",
+  "GPTBot",
   "ClaudeBot",
-  "Claude-User",
   "Claude-SearchBot",
+  "Claude-User",
   "PerplexityBot",
   "Perplexity-User",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckAssistBot",
   "Meta-ExternalAgent",
-  "Meta-ExternalFetcher",
-  "CCBot",
   "Amazonbot",
-  "Bytespider",
-  "AI2Bot",
-  "Diffbot",
-  "FacebookBot",
-  "YouBot",
   "MistralAI-User",
-  "Cohere-ai",
+  "CCBot",
 ];
 
+// Crawl waste only. Pages are removed from search with noindex, never here.
+const DISALLOW = ["/api/", "/admin/", "/drafts/", "/thank-you/", "/*?s=", "/*?q=", "/*?filter="];
+
+export const dynamic = "force-static";
+
 export function GET() {
-  const body = `${agents.map((agent) => `User-agent: ${agent}\nAllow: /`).join("\n\n")}
-
-Sitemap: ${SITE_URL}/sitemap.xml
-
-# Machine-readable site guides for AI crawlers and answer engines
-# ${SITE_URL}/llms.txt
-# ${SITE_URL}/llms-full.txt
-`;
+  // One group for every agent, so a named bot always gets the same rules as "*".
+  const body = [
+    ...AGENTS.map((agent) => `User-agent: ${agent}`),
+    "Allow: /",
+    ...DISALLOW.map((path) => `Disallow: ${path}`),
+    "",
+    `Sitemap: ${SITE_URL}/sitemap.xml`,
+    "",
+  ].join("\n");
   return new Response(body, {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",

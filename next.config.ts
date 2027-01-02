@@ -5,6 +5,15 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
   images: { formats: ["image/avif", "image/webp"] },
+  async redirects() {
+    return [
+      {
+        source: "/img/dr-jaswal.jpg",
+        destination: "/img/dr-gaurav-jaswal-radiation-oncologist-pune.webp",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

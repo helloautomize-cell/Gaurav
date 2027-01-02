@@ -59,3 +59,19 @@ body .btn.btn-l:hover { box-shadow: 0 16px 34px -16px rgba(13,18,54,.6); transfo
   .btn.btn-p::after, body .btn.btn-wa::after { display: none; }
   .btn.btn-p:hover, body .btn.btn-l:hover { transform: none; }
 }
+
+/* who treats you and where, under the first button row */
+main .herowho.herowho{margin:18px 0 0;font-size:16px;line-height:1.5;opacity:.85;max-width:52ch}
+
+/* phone: tap targets of at least 44px and small print at 16px */
+@media (max-width:760px){
+ footer .fcols li a{display:inline-flex;align-items:center;min-height:44px}
+ footer .fcols li{margin:0}
+ #tA,#tB{min-width:44px;min-height:44px}
+ header.top .brand{min-height:44px}
+ .otp-in a{min-height:44px;display:inline-flex;align-items:center}
+ .tlink{display:inline-flex;align-items:center;min-height:44px}
+ .ck{min-height:44px;align-items:center}
+ .seg2 button{min-height:44px}
+ main p.fine,main p.fnote,main p.srcs,main p.srcs2,main span.fine,main p.rv-box{font-size:16px}
+}

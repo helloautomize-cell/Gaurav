@@ -7,7 +7,7 @@ const privacy: LegalContent = {
   eyebrow: "Privacy",
   title: "Privacy Policy",
   heroTitle: <>Your privacy, <em>in plain words.</em></>,
-  heroText: "How Dr Gaurav Jaswal’s clinic collects, uses, shares and protects personal and health information when you use this website, send a message, or come for a consultation in Pune.",
+  heroText: "How Dr Gaurav Jaswal's clinic collects, uses, shares and protects personal and health information when you use this website, send a message, or come for a consultation in Pune.",
   updated: "8 December 2026",
   readingTime: "About 11 minutes",
   summary: [
@@ -89,7 +89,7 @@ const privacy: LegalContent = {
       title: "Consent",
       plain: "You choose what to share, with some information needed for safe care or required by law.",
       blocks: [
-        { type: "p", children: <>When you contact the clinic or submit details through a form that opens WhatsApp, you choose to share those details with the clinic. Before treatment, the consent process is more formal: the doctor explains the proposed treatment, likely benefits, risks, alternatives and the option of no treatment, and written consent is taken according to the hospital’s process.</> },
+        { type: "p", children: <>When you contact the clinic or submit details through a form that opens WhatsApp, you choose to share those details with the clinic. Before treatment, the consent process is more formal: the doctor explains the proposed treatment, likely benefits, risks, alternatives and the option of no treatment, and written consent is taken according to the hospital's process.</> },
         { type: "p", children: <>You may withdraw consent for optional communication or non-essential use at any time. Withdrawal does not undo use that has already happened, and it does not remove records that must be kept for medical or legal reasons. If essential information is withheld, the doctor will explain how that may affect safe advice or treatment.</> },
       ],
     },
@@ -99,7 +99,7 @@ const privacy: LegalContent = {
       title: "Children, guardians and caregivers",
       plain: "For a child or someone unable to decide, a parent, guardian or authorised caregiver is involved.",
       blocks: [
-        { type: "p", children: <>If the patient is under 18, appointment and medical information is normally shared with a parent or lawful guardian. For an adult who cannot make decisions independently, information may be shared with an authorised caregiver or representative as permitted by law and the hospital’s policy.</> },
+        { type: "p", children: <>If the patient is under 18, appointment and medical information is normally shared with a parent or lawful guardian. For an adult who cannot make decisions independently, information may be shared with an authorised caregiver or representative as permitted by law and the hospital's policy.</> },
         { type: "p", children: <>Please tell the clinic who is allowed to receive updates, collect reports or speak with the team. Without clear permission, family members are not automatically given detailed medical information.</> },
       ],
     },
@@ -113,8 +113,8 @@ const privacy: LegalContent = {
         { type: "ul", items: [
           <>You do not need to describe detailed symptoms just to request an appointment.</>,
           <>Send clear photos or PDFs of reports only when they are needed for review.</>,
-          <>Do not send another person’s reports unless you are authorised to share them.</>,
-          <>If you use a shared phone, consider WhatsApp’s privacy lock and remember that the chat remains in your WhatsApp app.</>,
+          <>Do not send another person's reports unless you are authorised to share them.</>,
+          <>If you use a shared phone, consider WhatsApp's privacy lock and remember that the chat remains in your WhatsApp app.</>,
         ] },
         { type: "p", children: <>Phone calls are answered during clinic working hours. The clinic line is not an emergency service.</> },
       ],
@@ -175,7 +175,7 @@ const privacy: LegalContent = {
       blocks: [
         { type: "ul", items: [
           <>Access to medical and planning records is limited to people who need it for care, treatment verification, billing or legal record keeping.</>,
-          <>Paper files, consent forms and reports are handled through the hospital’s record processes.</>,
+          <>Paper files, consent forms and reports are handled through the hospital's record processes.</>,
           <>Digital systems are protected by passwords, role-based access and institutional safeguards where available.</>,
           <>Reports are shared only through the contact details you provide or approve.</>,
         ] },
@@ -191,7 +191,7 @@ const privacy: LegalContent = {
         { type: "ul", items: [
           <>Ask what personal information is held about you and how it is used.</>,
           <>Ask for factual details such as your phone number or address to be corrected.</>,
-          <>Request copies of reports or records through the hospital’s medical-records process.</>,
+          <>Request copies of reports or records through the hospital's medical-records process.</>,
           <>Withdraw consent for optional communication or non-essential use.</>,
           <>Ask that unnecessary messages or copies be deleted when there is no legal or medical need to retain them.</>,
           <>Raise a concern if you believe your information has been mishandled.</>,
@@ -203,9 +203,9 @@ const privacy: LegalContent = {
       id: "grievance",
       num: "14",
       title: "Questions and complaints",
-      plain: "Contact the clinic first. Hospital record concerns may also need the hospital’s medical-records or grievance process.",
+      plain: "Contact the clinic first. Hospital record concerns may also need the hospital's medical-records or grievance process.",
       blocks: [
-        { type: "p", children: <>For a privacy question or complaint about this website, WhatsApp communication or clinic appointment coordination, contact Dr Gaurav Jaswal’s clinic at <a href="tel:+917009521950">+91 70095 21950</a> or through <a href="https://wa.me/917009521950" target="_blank" rel="noopener">WhatsApp</a>. For hospital medical records, billing records or hospital systems, the team can direct you to the appropriate hospital contact.</> },
+        { type: "p", children: <>For a privacy question or complaint about this website, WhatsApp communication or clinic appointment coordination, contact Dr Gaurav Jaswal's clinic at <a href="tel:+917009521950">+91 70095 21950</a> or through <a href="https://wa.me/917009521950" target="_blank" rel="noopener">WhatsApp</a>. For hospital medical records, billing records or hospital systems, the team can direct you to the appropriate hospital contact.</> },
         { type: "p", children: <>Please include your name, phone number, the date relevant to your concern and what you would like corrected or explained. Do not include unnecessary medical details in the first message.</> },
       ],
     },

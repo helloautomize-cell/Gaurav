@@ -16,9 +16,22 @@ export const IDS = {
 } as const;
 
 const LOGO = abs("/img/logo.png");
-const PORTRAIT = abs("/img/dr-jaswal.jpg");
+const PORTRAIT_ID = `${SITE_URL}/#dr-gaurav-jaswal-photo`;
 
 const ref = (id: string) => ({ "@id": id });
+
+/** The one official doctor photo, shared by every node that needs it. */
+export function portraitNode() {
+  return {
+    "@type": "ImageObject",
+    "@id": PORTRAIT_ID,
+    url: abs(site.portrait.path),
+    contentUrl: abs(site.portrait.path),
+    width: site.portrait.width,
+    height: site.portrait.height,
+    caption: site.portrait.caption,
+  };
+}
 
 export function graph(...nodes: unknown[]) {
   return {
@@ -86,9 +99,9 @@ export function orgNode() {
     name: site.brand,
     url: `${SITE_URL}/`,
     description:
-      "Radiation oncology practice of Dr Gaurav Jaswal in Pune, Maharashtra, India, providing consultation, radiation treatment planning, second opinions and follow-up care.",
+      "Radiation oncology practice of Dr Gaurav Jaswal in Talegaon Dabhade and Wagholi, Pune, Maharashtra, India.",
     logo: { "@type": "ImageObject", url: LOGO },
-    image: PORTRAIT,
+    image: ref(PORTRAIT_ID),
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "appointments",
@@ -97,6 +110,7 @@ export function orgNode() {
       areaServed: AREA_SERVED,
     },
     founder: ref(IDS.physician),
+    subOrganization: ref(IDS.clinic),
   };
 }
 
@@ -105,7 +119,7 @@ export function clinicNode() {
     "@type": ["MedicalClinic", "LocalBusiness"],
     "@id": IDS.clinic,
     name: site.practiceName,
-    alternateName: "Dr Gaurav Jaswal Radiation Oncology",
+    image: ref(PORTRAIT_ID),
     url: `${SITE_URL}/`,
     logo: LOGO,
     telephone: site.tel,
@@ -162,17 +176,17 @@ export function physicianNode() {
     "@id": IDS.physician,
     name: site.name,
     honorificPrefix: "Dr.",
-    honorificSuffix: "MBBS, MD (Radiation Oncology)",
-    jobTitle: "Radiation Oncologist",
+    honorificSuffix: site.degrees,
+    jobTitle: site.jobTitle,
     description:
-      "Dr Gaurav Jaswal is a radiation oncologist in Talegaon Dabhade and Wagholi, Pune. He trained in Punjab, worked across Maharashtra, Gujarat and Haryana, and plans and supervises modern radiation treatment for cancer patients.",
+      "Dr Gaurav Jaswal is a radiation oncologist in Talegaon Dabhade and Wagholi, Pune. He trained in Punjab and set up and led radiation oncology services in Maharashtra, Gujarat and Haryana.",
     identifier: {
       "@type": "PropertyValue",
       propertyID: `${site.registration.council} registration`,
       value: site.registration.number,
       url: site.registration.verificationUrl,
     },
-    image: PORTRAIT,
+    image: portraitNode(),
     url: abs("/about/"),
     medicalSpecialty: "Oncologic",
     knowsAbout: KNOWS_ABOUT,
@@ -236,6 +250,7 @@ export function physicianNode() {
     ],
     award: "First prize, best proffered paper, NZAROI-CON 2018",
     worksFor: ref(IDS.clinic),
+    sameAs: [site.mapUrl],
     areaServed: AREA_SERVED,
     address: ADDRESS,
     telephone: site.tel,
@@ -250,7 +265,13 @@ export function entityStubs() {
       "@id": IDS.physician,
       name: site.name,
       url: abs("/about/"),
-      image: PORTRAIT,
+      image: portraitNode(),
+      medicalSpecialty: "Oncologic",
+      identifier: {
+        "@type": "PropertyValue",
+        propertyID: `${site.registration.council} registration`,
+        value: site.registration.number,
+      },
       telephone: site.tel,
       address: ADDRESS,
       worksFor: ref(IDS.clinic),
@@ -260,7 +281,9 @@ export function entityStubs() {
       "@id": IDS.clinic,
       name: site.practiceName,
       url: `${SITE_URL}/`,
-        telephone: site.tel,
+      medicalSpecialty: "Oncologic",
+      hasMap: site.mapUrl,
+      telephone: site.tel,
       address: ADDRESS,
       geo: GEO,
       openingHoursSpecification: OPENING_HOURS,
@@ -302,7 +325,7 @@ function baseWebpageNode(page: SeoPage, type = "WebPage") {
     name: page.title,
     headline: page.title,
     description: page.description,
-    image: PORTRAIT,
+    image: ref(PORTRAIT_ID),
     inLanguage: "en-IN",
     isPartOf: ref(IDS.website),
     publisher: ref(IDS.org),
@@ -329,7 +352,34 @@ function medicalAboutNode(page: SeoPage) {
     ...(page.alternateNames?.length ? { alternateName: page.alternateNames } : {}),
     url: abs(page.path),
     mainEntityOfPage: ref(`${abs(page.path)}#webpage`),
+    ...therapyFor(page),
+    ...(page.kind === "service" ? { provider: ref(IDS.clinic), serviceType: page.medicalAbout } : {}),
   };
+}
+
+/** Video shown on the talks page. uploadDate is the day it was added to this site. */
+function talkVideoNode() {
+  return {
+    "@type": "VideoObject",
+    "@id": `${abs("/talks/")}#rectal-cancer-video`,
+    name: "Does rectal cancer always mean a bag for life?",
+    description:
+      "In this short video in Hindi, Dr Jaswal explains why rectal cancer does not always mean a lifelong stoma bag.",
+    thumbnailUrl: abs("/img/talks/rectal-cancer-poster.jpg"),
+    contentUrl: abs("/img/talks/rectal-cancer-explained.mp4"),
+    uploadDate: "2026-12-10T00:00:00+05:30",
+    duration: "PT2M18S",
+    inLanguage: "hi",
+    isPartOf: ref(`${abs("/talks/")}#webpage`),
+  };
+}
+
+/** The IMRT, IGRT, SRS and brachytherapy pages describe a therapy given for cancer. */
+function therapyFor(page: SeoPage) {
+  if (page.kind === "condition") {
+    return { possibleTreatment: { "@type": "MedicalTherapy", name: "Radiation therapy", url: abs("/treatments/") } };
+  }
+  return page.kind === "technique" ? { relevantSpecialty: "Oncologic" } : {};
 }
 
 export function medicalWebpageNode(page: SeoPage) {
@@ -340,9 +390,9 @@ export function medicalWebpageNode(page: SeoPage) {
     ...(aboutId ? { about: ref(aboutId), mainEntity: ref(aboutId) } : {}),
     audience: { "@type": "Patient" },
     specialty: "Oncologic",
-    author: ref(IDS.physician),
-    reviewedBy: ref(IDS.physician),
-    ...(page.lastReviewed ? { lastReviewed: page.lastReviewed } : {}),
+    ...(page.lastReviewed
+      ? { author: ref(IDS.physician), reviewedBy: ref(IDS.physician), lastReviewed: page.lastReviewed }
+      : {}),
   };
 }
 
@@ -368,6 +418,24 @@ export function collectionNode(page: SeoPage) {
       "@type": "ItemList",
       itemListElement: items,
     },
+  };
+}
+
+/** The hospital inauguration listed on the talks page. */
+function talkEventNode() {
+  return {
+    "@type": "Event",
+    "@id": `${abs("/talks/")}#nageshwar`,
+    name: "Inauguration of Nageshwar Hospital, Pabal",
+    startDate: "2026-12-13T16:05:00+05:30",
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    eventStatus: "https://schema.org/EventScheduled",
+    location: {
+      "@type": "Place",
+      name: "Nageshwar Hospital",
+      address: { "@type": "PostalAddress", addressLocality: "Pabal", addressRegion: "Maharashtra", addressCountry: "IN" },
+    },
+    performer: ref(IDS.physician),
   };
 }
 
@@ -426,6 +494,7 @@ export function schemaForPage(page: SeoPage) {
     ...(useFullEntities(page) ? [clinicNode(), physicianNode()] : entityStubs()),
     medicalAboutNode(page),
     pageSpecificNode(page),
+    ...(page.path === "/talks/" ? [talkVideoNode(), talkEventNode()] : []),
     breadcrumbsFor(page),
     ...(page.faqs?.length ? [faqNode(url, page.faqs)] : []),
   );

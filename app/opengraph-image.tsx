@@ -61,7 +61,7 @@ export default function OgImage() {
           </div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 22 }}>
-          <div style={{ fontWeight: 700, color: "#2265A3" }}>drgauravjaswal.com</div>
+          <div style={{ fontWeight: 700, color: "#2265A3" }}>Dr Gaurav Jaswal, Pune</div>
           <div>REG. 39158 · PUNJAB MEDICAL COUNCIL</div>
         </div>
       </div>

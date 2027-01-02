@@ -1,11 +1,8 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
-import JsonLd from "@/components/JsonLd";
 import PageScript from "./NotFoundScript";
 import "./not-found.css";
-
-
 
 export default function NotFound() {
   return (

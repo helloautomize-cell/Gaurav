@@ -7,6 +7,9 @@ import PageSchema from "@/components/seo/PageSchema";
 import GuideIcon from "@/components/patient-guides/GuideIcon";
 import GuideMarkdown, { markdownH2s } from "@/components/patient-guides/GuideMarkdown";
 import { formatGuideDate, patientGuides, patientGuidePath } from "@/lib/patient-guides";
+import { relatedTreatment } from "@/lib/related-treatment";
+import { SITE_URL } from "@/lib/seo/url";
+import { site } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo/metadata";
 import PageScript from "../Script";
 import "../page.css";
@@ -25,8 +28,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 function SourceItem({ source }: { source: string }) {
   const match = source.match(/https?:\/\/\S+/);
   if (!match) return <li>{source}</li>;
-  const url = match[0];
-  const label = source.replace(url, "").replace(/\s+/g, " ").trim().replace(/[.\s]+$/, "");
+  const url = match[0].replace("https://gaurav-topaz-three.vercel.app", SITE_URL);
+  const label = source.replace(match[0], "").replace(/\s+/g, " ").trim().replace(/[.\s]+$/, "");
   return <li><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>;
 }
 
@@ -37,7 +40,12 @@ export default async function PatientGuideArticlePage({ params }: Props) {
 
   const path = patientGuidePath(guide.slug);
   const headings = markdownH2s(guide.content);
-  const related = patientGuides.filter((item) => item.slug !== guide.slug).slice(0, 2);
+  const others = patientGuides.filter((item) => item.slug !== guide.slug);
+  const related = [
+    ...others.filter((item) => item.category === guide.category),
+    ...others.filter((item) => item.category !== guide.category),
+  ].slice(0, 2);
+  const treatment = relatedTreatment(guide.slug);
 
   return (
     <div className="pg-patient-guides guide-article-page">
@@ -54,7 +62,7 @@ export default async function PatientGuideArticlePage({ params }: Props) {
                 <h1 id="h1" className="ld d2">{guide.title}</h1>
                 <p className="lede ld d3">{guide.excerpt}</p>
                 <div className="article-meta ld d4">
-                  <span>Written and medically reviewed by <Link href="/about/">Dr Gaurav Jaswal</Link></span>
+                  <span>Medically reviewed by <Link href="/about/">{site.name}</Link>, {site.degrees}, Reg. No. {site.registration.number}, on <time dateTime={guide.published}>{formatGuideDate(guide.published)}</time></span>
                   <span>{guide.readingTime} minute read</span>
                 </div>
               </div>
@@ -81,6 +89,10 @@ export default async function PatientGuideArticlePage({ params }: Props) {
 
           <article className="article-body" aria-labelledby="h1">
             <GuideMarkdown markdown={guide.content} />
+
+            {treatment ? (
+              <p className="related-treatment"><b>Related treatment:</b> <Link href={treatment.path}>{treatment.label}</Link></p>
+            ) : null}
 
             <section className="references" aria-labelledby="references-h">
               <h2 id="references-h">References</h2>

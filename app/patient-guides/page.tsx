@@ -26,7 +26,7 @@ export default function PatientGuidesPage() {
             <div className="ghgrid">
               <div>
                 <p className="kick ld d1"><span>Patient Guides</span>Clear answers before you decide</p>
-                <h1 id="h1" className="ld d2">Questions worth asking <em>before radiation.</em></h1>
+                <h1 id="h1" className="ld d2">Patient guides: questions to ask <em>before radiation</em></h1>
                 <p className="lede ld d3">Plain-language answer pages by Dr Gaurav Jaswal for patients and families comparing doctors, hospitals, treatment plans and second opinions in Pune.</p>
                 <div className="row ld d4" style={{ marginTop: "30px" }}>
                   <a className="btn btn-p mag" href="#guides">Read the guides <span className="ic"><svg className="i" style={{ width: "16px", height: "16px" }}><use href="#i-arrow"/></svg></span></a>

@@ -37,7 +37,7 @@ export function metadataForPage(page: SeoPage): Metadata {
   const articleTypes = new Set(["condition", "technique", "guide", "service"]);
   const type = articleTypes.has(page.kind) ? "article" : "website";
   const [ogKicker, ogTitle, ogSubtitle] = page.og ?? [
-    "Radiation oncology · Pune",
+    "Radiation oncology, Pune",
     page.title.split("|")[0].trim(),
     description,
   ];
@@ -46,7 +46,12 @@ export function metadataForPage(page: SeoPage): Metadata {
     title: ogTitle,
     subtitle: ogSubtitle,
   }).toString();
-  const ogImage = {
+  const ogImage = page.kind === "about" ? {
+    url: abs(site.portrait.path),
+    width: site.portrait.width,
+    height: site.portrait.height,
+    alt: site.portrait.alt,
+  } : {
     url: `/og.png?${ogQuery}`,
     width: 1200,
     height: 630,

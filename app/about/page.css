@@ -201,7 +201,6 @@ div.pg-about{padding-bottom:86px}
 .pg-about .pf .cap small{font:500 11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky-2)}
 .pg-about .pf .cap .r{text-align:right}
 .pg-about .pf .slab{position:absolute;inset:28px -28px -28px 28px;border-radius:36px;background:linear-gradient(155deg,#2BB5E1,#2265A3 40%,#1F286B);z-index:-1;transform:translate(calc(var(--px)*12px),calc(var(--py)*12px));transition:transform .8s var(--ease)}
-.pg-about .sign{font:400 clamp(54px,5vw,84px)/1 var(--font-msd),"Mrs Saint Delafield",cursive;color:var(--panel);margin:34px 0 0 6px;clip-path:inset(0 100% 0 0);animation:sign-about 2.2s 1s var(--ease) forwards}
 @keyframes sign-about{to{clip-path:inset(0 0 0 0)}}
 .pg-about .kstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(60px,7vw,110px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .pg-about .kstats div{padding:28px 24px 28px 0;display:flex;gap:18px;align-items:center}
@@ -365,7 +364,6 @@ div.pg-about{padding-bottom:86px}
 .pg-about .pf .cap .r{display:none}
 .pg-about .pf .cap b{font-size:28px;margin-bottom:6px}}
 @media(prefers-reduced-motion:reduce){.pg-about .ahero h1 .ln>span{transform:none}
-.pg-about .sign{clip-path:none}
 .pg-about .aq .w{color:var(--ink)}
 .pg-about .aq .w.em{color:var(--accent)}
 .pg-about .rch{opacity:1}

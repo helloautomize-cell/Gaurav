@@ -35,3 +35,5 @@ Public routes include `/`, `/about/`, `/treatments/`, condition and technique gu
 npm run typecheck
 npm run build
 ```
+
+The build runs `scripts/seo-guard.mjs`. After changing page copy, run `npm run content` and build again so llms-full.txt matches the pages.

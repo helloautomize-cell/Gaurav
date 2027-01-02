@@ -290,7 +290,6 @@ div.pg-home{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.62
 .pg-home .letter{background:#FFFDF8;color:var(--ink);border-radius:28px;padding:clamp(26px,3vw,44px);margin:34px 0 0;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);transform:rotate(-.6deg)}
 .pg-home .letter .note{color:var(--accent)}
 .pg-home .letter p{color:var(--ink);font:400 clamp(21px,1.8vw,26px)/1.4 var(--serif);margin:14px 0}
-.pg-home .letter .sig{font:400 clamp(48px,4vw,64px)/1 var(--font-msd),"Mrs Saint Delafield",cursive;color:var(--panel);margin-top:10px}
 .pg-home .letter .draft{position:absolute;right:20px;top:18px;font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--paper-2);color:var(--ink-2);padding:5px 10px;border-radius:999px}
 .pg-home .cred{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid rgba(255,255,255,.16);border-radius:24px;overflow:hidden;margin:30px 0}
 .pg-home .cred div{padding:17px 20px;border-right:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}

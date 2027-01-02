@@ -7,7 +7,7 @@ const terms: LegalContent = {
   eyebrow: "Terms",
   title: "Terms of Use",
   heroTitle: <>Terms of use, <em>without the fog.</em></>,
-  heroText: "What this website is for, what it is not, how appointments and content should be used, and the professional boundaries that apply to a radiation oncologist’s website in India.",
+  heroText: "What this website is for, what it is not, how appointments and content should be used, and the professional boundaries that apply to a radiation oncologist's website in India.",
   updated: "8 December 2026",
   readingTime: "About 9 minutes",
   summary: [
@@ -40,10 +40,10 @@ const terms: LegalContent = {
     {
       id: "no-doctor-patient-relationship",
       num: "03",
-      title: "No doctor–patient relationship through the website",
+      title: "No doctor-patient relationship through the website",
       plain: "Reading, messaging or booking online does not make you a patient yet.",
       blocks: [
-        { type: "p", children: <>A doctor–patient relationship begins only after a consultation and acceptance of care through the clinic or hospital. Sending a WhatsApp message, reports or an appointment request does not by itself create that relationship.</> },
+        { type: "p", children: <>A doctor-patient relationship begins only after a consultation and acceptance of care through the clinic or hospital. Sending a WhatsApp message, reports or an appointment request does not by itself create that relationship.</> },
         { type: "p", children: <>The clinic team may answer administrative questions and Dr Jaswal may indicate whether a consultation or second opinion is appropriate. Personal medical advice, a radiation recommendation, a prescription or a treatment decision requires proper review of reports, examination and often discussion with other specialists.</> },
       ],
     },
@@ -73,7 +73,7 @@ const terms: LegalContent = {
       title: "Illustrations, tools and example dose maps",
       plain: "Educational pictures are not your scan, and interactive tools are not planning systems.",
       blocks: [
-        { type: "p", children: <>Dose maps, anatomy diagrams, treatment timelines, checklists and interactive illustrations are simplified teaching aids. They are examples only and do not show a real patient’s tumour, organs, radiation dose or treatment plan unless clearly stated and properly consented.</> },
+        { type: "p", children: <>Dose maps, anatomy diagrams, treatment timelines, checklists and interactive illustrations are simplified teaching aids. They are examples only and do not show a real patient's tumour, organs, radiation dose or treatment plan unless clearly stated and properly consented.</> },
         { type: "p", children: <>A real radiation plan is created by trained professionals using licensed planning software, imaging, quality assurance and doctor approval. Never make a treatment decision from a website illustration.</> },
       ],
     },
@@ -81,7 +81,7 @@ const terms: LegalContent = {
       id: "appointments-and-fees",
       num: "07",
       title: "Appointments, fees and hospital rules",
-      plain: "The clinic confirms appointments; the treating centre’s registration, billing and consent processes apply.",
+      plain: "The clinic confirms appointments; the treating centre's registration, billing and consent processes apply.",
       blocks: [
         { type: "p", children: <>An appointment is confirmed only when the clinic team confirms a date, time and location by phone or WhatsApp. OPD timing and location can change because of hospital duties, emergencies, machine schedules or leave.</> },
         { type: "p", children: <>Consultation, imaging, planning, radiation treatment, medicines and admission charges may be billed by the hospital or treating centre according to its own rates and policies. A written estimate should be requested before planned treatment. Details are explained on the <Link href="/appointments-and-refunds/">Appointments and Refunds</Link> page.</> },

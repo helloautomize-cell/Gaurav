@@ -75,7 +75,7 @@ const accessibility: LegalContent = {
       plain: "Movement should support understanding, not dominate it.",
       blocks: [
         { type: "p", children: <>Pages may include gentle reveal animations, diagrams or interactive treatment illustrations. These are not essential for completing a task. Where your device is set to reduce motion, major motion effects should be reduced or disabled.</> },
-        { type: "p", children: <>If you feel cognitively overloaded, start with the “short version” summary near the top of each policy page. You can also print the page or ask the clinic to explain the practical part during the visit.</> },
+        { type: "p", children: <>If you feel cognitively overloaded, start with the "short version" summary near the top of each policy page. You can also print the page or ask the clinic to explain the practical part during the visit.</> },
       ],
     },
     {

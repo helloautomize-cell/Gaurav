@@ -50,7 +50,7 @@ const editorialPolicy: LegalContent = {
           <><strong>Plain language:</strong> technical terms are explained and alarmist or promotional wording is removed.</>,
           <><strong>Local relevance:</strong> practical details are checked for the Pune clinics and the treatment pathway described.</>,
         ] },
-        { type: "p", children: <>A page marked draft, pending confirmation or awaiting clinic confirmation should not be treated as final medical or operational information.</> },
+        { type: "p", children: <>A page that has completed medical review shows &quot;Medically reviewed by&quot; with the doctor's name and the review date. A page without that line has not yet completed this step, so please confirm its details with the clinic.</> },
       ],
     },
     {
@@ -106,7 +106,7 @@ const editorialPolicy: LegalContent = {
       title: "Review dates and corrections",
       plain: "Dates matter because oncology changes.",
       blocks: [
-        { type: "p", children: <>Pages should show when they were last reviewed or updated. Content is rechecked when guidelines change, when the clinic’s process changes, or when a reader reports a problem. Time-sensitive operational details such as OPD days, addresses and contact methods are corrected as soon as they are confirmed.</> },
+        { type: "p", children: <>Pages should show when they were last reviewed or updated. Content is rechecked when guidelines change, when the clinic's process changes, or when a reader reports a problem. Time-sensitive operational details such as OPD days, addresses and contact methods are corrected as soon as they are confirmed.</> },
         { type: "p", children: <>To report a correction, send the page link and a short note through <a href="https://wa.me/917009521950" target="_blank" rel="noopener">WhatsApp</a> or call <a href="tel:+917009521950">+91 70095 21950</a>. If the issue is medical and urgent, do not wait for a website correction; speak to a doctor.</> },
       ],
     },
@@ -118,10 +118,10 @@ const editorialPolicy: LegalContent = {
       blocks: [
         { type: "p", children: <>The writing style is direct and human. Technical terms are explained because patients and families should not need a medical degree to follow the conversation. At the same time, important nuance is not removed just to make a page sound simple.</> },
         { type: "ul", items: [
-          <>Use “radiation therapy” and explain “radiotherapy” when needed.</>,
+          <>Use "radiation therapy" and explain "radiotherapy" when needed.</>,
           <>Say what is known, what is uncertain and what depends on the scan.</>,
           <>Avoid fear words unless the clinical risk genuinely requires urgency.</>,
-          <>Write for families as well as patients, while keeping the patient’s autonomy central.</>,
+          <>Write for families as well as patients, while keeping the patient's autonomy central.</>,
         ] },
       ],
     },
@@ -142,8 +142,8 @@ const editorialPolicy: LegalContent = {
       plain: "Common questions about how content is made.",
       blocks: [
         { type: "details", items: [
-          { q: "Is this website written by the doctor?", a: <p>Health pages are clinically reviewed by Dr Gaurav Jaswal. Editorial help may be used to structure and simplify the writing, but medical content is checked before publication.</p> },
-          { q: "Why do some pages say draft or confirm?", a: <p>That means a medical or operational detail still needs confirmation. Treat those details as provisional until the label is removed.</p> },
+          { q: "Is this website written by the doctor?", a: <p>Dr Gaurav Jaswal is the named medical reviewer. Pages that have completed review show the review date. Editorial help may be used to structure and simplify the writing, but medical content is checked before publication.</p> },
+          { q: "Why do some pages not show a review date?", a: <p>It means the doctor's review of that page is not yet recorded. Use the page as general information and confirm the details at your consultation.</p> },
           { q: "Can I rely on a review date?", a: <p>The date tells you when the page was last reviewed, but medicine can change after that. Personal advice should always come from your treating doctor.</p> },
           { q: "How do I report an error?", a: <p>Send the page link and what seems wrong by WhatsApp or phone. Clear corrections are welcomed.</p> },
         ] },

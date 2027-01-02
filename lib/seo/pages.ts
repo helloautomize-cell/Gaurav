@@ -30,8 +30,8 @@ export type SeoPage = {
 export const seoPages: SeoPage[] = [
   {
     "path": "/",
-    "title": "Dr Gaurav Jaswal, Radiation Oncologist in Pune",
-    "description": "Radiation therapy explained in plain words by Dr Gaurav Jaswal, MD Radiation Oncology, in Talegaon Dabhade and Wagholi, Pune.",
+    "title": "Dr Gaurav Jaswal, Radiation Oncologist in Talegaon, Pune",
+    "description": "Dr Gaurav Jaswal, MD, is a radiation oncologist in Pune with 10+ years in the field. See how treatment works, OPD days in Talegaon and Wagholi, and book.",
     "kind": "home",
     "slug": "home",
     "keywords": [
@@ -42,7 +42,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 1.0,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "Radiation oncologist · Pune",
       "Radiation therapy, precisely explained.",
@@ -51,11 +51,11 @@ export const seoPages: SeoPage[] = [
     "faqs": [
       {
         "q": "I am scared of the machine.",
-        "a": "The machine is large, but it never touches you. You lie on a padded couch, the team watches you on camera the whole time, and you can raise a hand to stop at any moment."
+        "a": "It is large, but it never touches you. You lie on a padded couch. The team watches you on camera the whole time. You can raise a hand to stop at any moment."
       },
       {
         "q": "Will it hurt?",
-        "a": "You will not feel the radiation beam. Some effects, such as tiredness or redness of the skin in the treated area, can build up over the weeks. Dr Jaswal checks for them every week."
+        "a": "You will not feel the beam. Some effects, such as tiredness or redness of the skin in the treated area, can build up over the weeks. Dr Jaswal checks for them every week."
       },
       {
         "q": "Will I lose my hair?",
@@ -63,11 +63,11 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Can my family stay with me?",
-        "a": "Yes, in the consultation and in the waiting area. For the few minutes of treatment you are alone in the room, but you are seen on camera and heard on the intercom."
+        "a": "Yes, in the consultation and in the waiting area. You are alone in the room only for the few minutes of treatment. Even then, the team sees you on camera and hears you on the intercom."
       },
       {
         "q": "I do not understand my reports.",
-        "a": "Yes. Dr Jaswal goes through each report with you in plain words and answers the questions your family brings."
+        "a": "That is what the first visit is for. Dr Jaswal goes through each report with you, in plain words, and answers every question your family brings."
       },
       {
         "q": "Will I be radioactive at home?",
@@ -77,8 +77,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/about/",
-    "title": "About Dr Gaurav Jaswal, Radiation Oncologist in Pune",
-    "description": "Training, registration, career journey, expertise, research and patient-care approach of Dr Gaurav Jaswal, radiation oncologist in Pune.",
+    "title": "About Dr Gaurav Jaswal, MD, Radiation Oncologist in Pune",
+    "description": "Dr Gaurav Jaswal, MBBS, MD (Radiation Oncology), Reg. No. 39158. Read about the doctor's training, hospitals, research, memberships and OPD days in Pune.",
     "kind": "about",
     "slug": "about",
     "keywords": [
@@ -88,7 +88,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.8,
     "changeFrequency": "yearly",
-    "dateModified": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "About the doctor",
       "Precise with the tumour. Patient with the person.",
@@ -98,7 +98,7 @@ export const seoPages: SeoPage[] = [
   {
     "path": "/treatments/",
     "title": "Radiation Therapy Treatments in Pune | Dr Gaurav Jaswal",
-    "description": "Plain-language guides to radiation therapy for major cancers and modern techniques including IMRT, VMAT, IGRT, SRS, SBRT and brachytherapy.",
+    "description": "Radiation therapy in Pune in plain words. See which cancers it treats, how IMRT, VMAT, IGRT, SRS, SBRT and brachytherapy work, and how to care for yourself.",
     "kind": "collection",
     "slug": "treatments",
     "keywords": [
@@ -108,7 +108,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "Treatment guides",
       "Radiation therapy treatments, explained.",
@@ -117,8 +117,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/head-and-neck-cancer/",
-    "title": "Head & Neck Cancer Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Radiation for mouth, tongue, throat and voice-box cancers, with modern planning to protect speech, swallowing, taste and daily life.",
+    "title": "Head and Neck Cancer Radiation, Pune | Dr Gaurav Jaswal",
+    "description": "Radiation for mouth, tongue, throat and voice box cancer with Dr Gaurav Jaswal in Pune. Learn about sessions, the mask, side effects and eating well.",
     "kind": "condition",
     "slug": "head-and-neck-cancer",
     "medicalAbout": "Head and neck cancer",
@@ -136,13 +136,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Head and neck cancer",
-      "Head & Neck Cancer Radiation in Pune",
-      "Radiation for mouth, tongue, throat and voice-box cancers, with modern planning to protect speech, swallowing, taste and daily life."
+      "Head and Neck Cancer Radiation in Pune",
+      "Radiation for mouth, tongue, throat and voice box cancer with Dr Gaurav Jaswal in Pune. Learn about sessions, the mask, side effects and eating well."
     ],
     "faqs": [
       {
@@ -167,14 +166,14 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "How soon can I eat normally again?",
-        "a": "Most people can eat soft food throughout treatment with medicine for pain. Swallowing usually improves over four to eight weeks after the last session, and most people return to a near normal diet over the following months, helped by swallowing exercises."
+        "a": "Most people can eat soft food throughout treatment with medicine for pain. Swallowing usually improves over four to eight weeks after the last session. Most people return to a near normal diet over the following months. Swallowing exercises help."
       }
     ]
   },
   {
     "path": "/breast-cancer/",
-    "title": "Breast Cancer Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Breast cancer radiation after surgery explained, including one-to-three-week courses, heart-sparing planning, side effects and self-care.",
+    "title": "Breast Cancer Radiation Therapy in Pune | Dr Gaurav Jaswal",
+    "description": "Radiation after breast cancer surgery with Dr Gaurav Jaswal in Pune. Learn about one to three week courses, heart protection, side effects and skin care.",
     "kind": "condition",
     "slug": "breast-cancer",
     "medicalAbout": "Breast cancer",
@@ -190,13 +189,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Breast cancer",
       "Breast Cancer Radiation in Pune",
-      "Breast cancer radiation after surgery explained, including one-to-three-week courses, heart-sparing planning, side effects and self-care."
+      "Radiation after breast cancer surgery with Dr Gaurav Jaswal in Pune. Learn about one to three week courses, heart protection, side effects and skin care."
     ],
     "faqs": [
       {
@@ -205,7 +203,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Why only one to three weeks when others had six?",
-        "a": "Large studies have shown that fewer, slightly larger doses work as well as the older six-week schedules for many women, with similar side effects. Your schedule depends on your surgery and pathology report."
+        "a": "Large studies show that for many women, fewer and slightly larger doses work as well as the older six-week schedules. Side effects are similar. Your schedule depends on your surgery and pathology report."
       },
       {
         "q": "Can I breastfeed after treatment?",
@@ -227,8 +225,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/cervical-cancer/",
-    "title": "Cervical Cancer Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Cervical cancer treatment with external radiation, chemotherapy and essential HDR brachytherapy, explained clearly by Dr Gaurav Jaswal.",
+    "title": "Cervical Cancer Radiation in Pune | Dr Gaurav Jaswal, MD",
+    "description": "Cervical cancer radiation and brachytherapy with Dr Gaurav Jaswal in Pune. See each step, how long treatment takes, side effects and what follow-up is like.",
     "kind": "condition",
     "slug": "cervical-cancer",
     "medicalAbout": "Cervical cancer",
@@ -244,13 +242,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Cervical cancer",
       "Cervical Cancer Radiation in Pune",
-      "Cervical cancer treatment with external radiation, chemotherapy and essential HDR brachytherapy, explained clearly by Dr Gaurav Jaswal."
+      "Cervical cancer radiation and brachytherapy with Dr Gaurav Jaswal in Pune. See each step, how long treatment takes, side effects and what follow-up is like."
     ],
     "faqs": [
       {
@@ -275,14 +272,14 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "How long is the whole treatment?",
-        "a": "External beam and chemotherapy take about five weeks, and brachytherapy is usually completed within one to two weeks after that. Most women finish all treatment within about eight weeks, which matters because delays can make treatment less effective."
+        "a": "External beam and chemotherapy take about five weeks. Brachytherapy is usually finished within one to two weeks after that. Most women finish all treatment within about eight weeks. This matters because delays can make treatment less effective."
       }
     ]
   },
   {
     "path": "/lung-cancer/",
-    "title": "Lung Cancer Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Radiation for lung cancer at every stage, including precise SBRT for small cancers, chemoradiation and treatment to ease breathlessness or pain.",
+    "title": "Lung Cancer Radiation Therapy in Pune | Dr Gaurav Jaswal",
+    "description": "Lung cancer radiation with Dr Gaurav Jaswal in Pune: SBRT for small tumours, radiation with chemotherapy, and short courses to ease cough, pain or bleeding.",
     "kind": "condition",
     "slug": "lung-cancer",
     "medicalAbout": "Lung cancer",
@@ -298,13 +295,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Lung cancer",
       "Lung Cancer Radiation in Pune",
-      "Radiation for lung cancer at every stage, including precise SBRT for small cancers, chemoradiation and treatment to ease breathlessness or pain."
+      "Lung cancer radiation with Dr Gaurav Jaswal in Pune: SBRT for small tumours, radiation with chemotherapy, and short courses to ease cough, pain or bleeding."
     ],
     "faqs": [
       {
@@ -339,8 +335,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/prostate-cancer/",
-    "title": "Prostate Cancer Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Image-guided prostate cancer radiation explained, including bladder preparation, hormone therapy, side effects, PSA follow-up and SBRT for selected men.",
+    "title": "Prostate Cancer Radiation in Pune | Dr Gaurav Jaswal, MD",
+    "description": "Prostate cancer radiation with daily image guidance by Dr Gaurav Jaswal in Pune. Learn about sessions, bladder filling, hormone therapy and PSA follow-up.",
     "kind": "condition",
     "slug": "prostate-cancer",
     "medicalAbout": "Prostate cancer",
@@ -356,13 +352,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Prostate cancer",
       "Prostate Cancer Radiation in Pune",
-      "Image-guided prostate cancer radiation explained, including bladder preparation, hormone therapy, side effects, PSA follow-up and SBRT for selected men."
+      "Prostate cancer radiation with daily image guidance by Dr Gaurav Jaswal in Pune. Learn about sessions, bladder filling, hormone therapy and PSA follow-up."
     ],
     "faqs": [
       {
@@ -371,7 +366,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Why must my bladder be full?",
-        "a": "A comfortably full bladder lifts part of it and the bowel away from the high dose area and keeps the prostate position steady."
+        "a": "A comfortably full bladder moves the bowel and part of the bladder away from the high dose area. It also keeps the prostate steady."
       },
       {
         "q": "Will I be incontinent?",
@@ -387,7 +382,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Can I have radiation if I already have urinary problems?",
-        "a": "Often yes, but significant blockage may need treatment first, because radiation can make symptoms worse for a few weeks. We assess your urinary symptoms before planning."
+        "a": "Often yes. But a serious blockage may need treatment first, because radiation can make symptoms worse for a few weeks. We check your urinary symptoms before planning."
       },
       {
         "q": "Will I need to avoid my family during treatment?",
@@ -397,8 +392,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/brain-tumours/",
-    "title": "Brain Tumour Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Radiation for brain tumours and brain metastases, including stereotactic radiosurgery, memory-sparing approaches, steroids, recovery and follow-up MRI.",
+    "title": "Brain Tumour Radiation and SRS in Pune | Dr Gaurav Jaswal",
+    "description": "Radiation for brain tumours and cancer spread to the brain with Dr Gaurav Jaswal in Pune. Learn about SRS, the mask, memory care and follow-up MRI scans.",
     "kind": "condition",
     "slug": "brain-tumours",
     "medicalAbout": "Brain tumours",
@@ -415,13 +410,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Brain tumours",
       "Brain Tumour Radiation in Pune",
-      "Radiation for brain tumours and brain metastases, including stereotactic radiosurgery, memory-sparing approaches, steroids, recovery and follow-up MRI."
+      "Radiation for brain tumours and cancer spread to the brain with Dr Gaurav Jaswal in Pune. Learn about SRS, the mask, memory care and follow-up MRI scans."
     ],
     "faqs": [
       {
@@ -464,8 +458,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/gi-cancers/",
-    "title": "GI Cancer Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Radiation with chemotherapy for food pipe, rectum, anus, stomach and pancreas cancers, including treatment before surgery and watch-and-wait pathways.",
+    "title": "Rectal and GI Cancer Radiation in Pune | Dr Gaurav Jaswal",
+    "description": "Radiation for food pipe, stomach, pancreas, rectal and anal cancers with Dr Gaurav Jaswal in Pune. See how it works with surgery, chemotherapy and diet.",
     "kind": "condition",
     "slug": "gi-cancers",
     "medicalAbout": "Gastrointestinal cancers",
@@ -482,13 +476,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Gastrointestinal cancers",
       "GI Cancer Radiation in Pune",
-      "Radiation with chemotherapy for food pipe, rectum, anus, stomach and pancreas cancers, including treatment before surgery and watch-and-wait pathways."
+      "Radiation for food pipe, stomach, pancreas, rectal and anal cancers with Dr Gaurav Jaswal in Pune. See how it works with surgery, chemotherapy and diet."
     ],
     "faqs": [
       {
@@ -523,8 +516,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/lymphoma-blood-cancers/",
-    "title": "Lymphoma Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Lower-dose radiation for lymphoma and selected blood cancers, often after chemotherapy, with clear guidance on side effects, fertility and follow-up.",
+    "title": "Lymphoma Radiation Therapy in Pune | Dr Gaurav Jaswal",
+    "description": "Low dose radiation for lymphoma and some blood cancers with Dr Gaurav Jaswal in Pune. Learn when it helps, how short courses are, and about side effects.",
     "kind": "condition",
     "slug": "lymphoma-blood-cancers",
     "medicalAbout": "Lymphoma and blood cancers",
@@ -540,13 +533,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Lymphoma and blood cancers",
       "Lymphoma Radiation in Pune",
-      "Lower-dose radiation for lymphoma and selected blood cancers, often after chemotherapy, with clear guidance on side effects, fertility and follow-up."
+      "Low dose radiation for lymphoma and some blood cancers with Dr Gaurav Jaswal in Pune. Learn when it helps, how short courses are, and about side effects."
     ],
     "faqs": [
       {
@@ -579,18 +571,18 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Does radiation weaken my immune system?",
-        "a": "Radiation to a small area has only a small effect on blood counts. Your counts may already be low after chemotherapy, so we check them and advise you on avoiding infection during treatment."
+        "a": "Radiation to a small area has only a small effect on blood counts. Your counts may already be low after chemotherapy. We check them and tell you how to avoid infection during treatment."
       },
       {
         "q": "Can lymphoma come back after radiation?",
-        "a": "Radiation lowers the chance of lymphoma returning in the treated area. If it comes back elsewhere, other treatments are available, and your team will follow you closely with scans and check-ups."
+        "a": "Radiation lowers the chance of lymphoma returning in the treated area. If it comes back elsewhere, other treatments are available. Your team will follow you closely with scans and check-ups."
       }
     ]
   },
   {
     "path": "/bone-palliative-radiation/",
-    "title": "Palliative Radiation in Pune | Dr Gaurav Jaswal",
-    "description": "Short-course radiation for bone pain, bleeding, pressure symptoms and spinal cord compression, focused on comfort and urgent relief.",
+    "title": "Palliative Radiation for Bone Pain, Pune | Dr Gaurav Jaswal",
+    "description": "Short radiation courses for bone pain, bleeding and pressure from cancer with Dr Gaurav Jaswal in Pune. See how soon it can start and what relief to expect.",
     "kind": "condition",
     "slug": "bone-palliative-radiation",
     "medicalAbout": "Bone metastases and palliative radiation",
@@ -607,13 +599,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Bone metastases and palliative radiation",
       "Palliative Radiation in Pune",
-      "Short-course radiation for bone pain, bleeding, pressure symptoms and spinal cord compression, focused on comfort and urgent relief."
+      "Short radiation courses for bone pain, bleeding and pressure from cancer with Dr Gaurav Jaswal in Pune. See how soon it can start and what relief to expect."
     ],
     "faqs": [
       {
@@ -656,8 +647,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/imrt-vmat/",
-    "title": "IMRT & VMAT Radiotherapy in Pune | Dr Gaurav Jaswal",
-    "description": "IMRT and VMAT explained: how shaped beams and rotating treatment protect healthy organs while covering the tumour accurately.",
+    "title": "IMRT and VMAT Radiotherapy in Pune | Dr Gaurav Jaswal",
+    "description": "IMRT and VMAT shape the radiation dose to your tumour and protect nearby organs. Dr Gaurav Jaswal explains planning, sessions and side effects in Pune.",
     "kind": "technique",
     "slug": "imrt-vmat",
     "medicalAbout": "Intensity-modulated radiotherapy and volumetric modulated arc therapy",
@@ -674,13 +665,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Intensity-modulated radiotherapy and volumetric modulated arc therapy",
-      "IMRT & VMAT Radiotherapy in Pune",
-      "IMRT and VMAT explained: how shaped beams and rotating treatment protect healthy organs while covering the tumour accurately."
+      "IMRT and VMAT Radiotherapy in Pune",
+      "IMRT and VMAT shape the radiation dose to your tumour and protect nearby organs. Dr Gaurav Jaswal explains planning, sessions and side effects in Pune."
     ],
     "faqs": [
       {
@@ -719,8 +709,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/igrt/",
-    "title": "IGRT Radiotherapy in Pune | Dr Gaurav Jaswal",
-    "description": "Image-guided radiotherapy explained: daily scans, position correction, bladder preparation and why small movements matter during radiation.",
+    "title": "IGRT Image-Guided Radiotherapy in Pune | Dr Gaurav Jaswal",
+    "description": "IGRT uses a quick scan to check your position before the radiation beam starts. See how it works, why bladder filling matters, and how to book in Pune.",
     "kind": "technique",
     "slug": "igrt",
     "medicalAbout": "Image-guided radiotherapy",
@@ -736,13 +726,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Image-guided radiotherapy",
       "IGRT Radiotherapy in Pune",
-      "Image-guided radiotherapy explained: daily scans, position correction, bladder preparation and why small movements matter during radiation."
+      "IGRT uses a quick scan to check your position before the radiation beam starts. See how it works, why bladder filling matters, and how to book in Pune."
     ],
     "faqs": [
       {
@@ -751,7 +740,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Why do I need a full bladder every day?",
-        "a": "A consistent bladder helps keep the prostate or cervix in the same place, so less correction is needed and nearby organs are spared."
+        "a": "Filling the bladder the same way each day helps keep the prostate or cervix in the same place. So less correction is needed and nearby organs are spared."
       },
       {
         "q": "What if my weight changes?",
@@ -781,8 +770,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/srs-sbrt/",
-    "title": "SRS & SBRT Radiotherapy in Pune | Dr Gaurav Jaswal",
-    "description": "Stereotactic radiosurgery and stereotactic body radiation therapy explained, including one-to-five-session treatment, preparation and safety.",
+    "title": "SRS and SBRT Radiotherapy in Pune | Dr Gaurav Jaswal",
+    "description": "SRS and SBRT treat small tumours in one to five sessions, with no cut. Dr Gaurav Jaswal explains who it suits, how to prepare and the safety checks in Pune.",
     "kind": "technique",
     "slug": "srs-sbrt",
     "medicalAbout": "Stereotactic radiosurgery and stereotactic body radiation therapy",
@@ -799,13 +788,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "Stereotactic radiosurgery and stereotactic body radiation therapy",
-      "SRS & SBRT Radiotherapy in Pune",
-      "Stereotactic radiosurgery and stereotactic body radiation therapy explained, including one-to-five-session treatment, preparation and safety."
+      "SRS and SBRT Radiotherapy in Pune",
+      "SRS and SBRT treat small tumours in one to five sessions, with no cut. Dr Gaurav Jaswal explains who it suits, how to prepare and the safety checks in Pune."
     ],
     "faqs": [
       {
@@ -844,8 +832,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/brachytherapy/",
-    "title": "Brachytherapy in Pune | Dr Gaurav Jaswal",
-    "description": "High-dose-rate brachytherapy explained: internal radiation through an applicator, especially for cervical cancer, with safety and session details.",
+    "title": "HDR Brachytherapy in Pune | Dr Gaurav Jaswal, Oncologist",
+    "description": "HDR brachytherapy treats cancer from inside, often cervical cancer. Dr Gaurav Jaswal explains the steps, pain relief, session time and safety at home.",
     "kind": "technique",
     "slug": "brachytherapy",
     "medicalAbout": "High-dose-rate brachytherapy",
@@ -861,13 +849,12 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.9,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "breadcrumb": "Treatments",
     "og": [
       "High-dose-rate brachytherapy",
       "Brachytherapy in Pune",
-      "High-dose-rate brachytherapy explained: internal radiation through an applicator, especially for cervical cancer, with safety and session details."
+      "HDR brachytherapy treats cancer from inside, often cervical cancer. Dr Gaurav Jaswal explains the steps, pain relief, session time and safety at home."
     ],
     "faqs": [
       {
@@ -880,7 +867,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Why several sessions?",
-        "a": "Splitting the dose into a few sessions lets healthy tissue recover between them. Dr Jaswal’s own research compared two brachytherapy schedules for cervical cancer."
+        "a": "Splitting the dose into a few sessions lets healthy tissue recover between them. Dr Jaswal's own research compared two brachytherapy schedules for cervical cancer."
       },
       {
         "q": "Do I stay in hospital?",
@@ -892,7 +879,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Can I eat before the procedure?",
-        "a": "If an anaesthetic is planned, you will be asked not to eat for some hours beforehand, usually from midnight for a morning procedure. Clear fluids may be allowed for a little longer. The team will give you exact written instructions, including which of your usual medicines to take."
+        "a": "If you will have an anaesthetic, the team will ask you not to eat for some hours before, usually from midnight for a morning procedure. Clear fluids may be allowed for a little longer. The team will give you exact written instructions, including which of your usual medicines to take."
       },
       {
         "q": "Can I go home the same day?",
@@ -902,8 +889,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/your-treatment/",
-    "title": "What to Expect from Radiation Treatment | Dr Gaurav Jaswal",
-    "description": "Every stage of radiation treatment explained, from first consultation and planning scan to daily sessions, weekly reviews and follow-up.",
+    "title": "Radiation Treatment Step by Step, Pune | Dr Gaurav Jaswal",
+    "description": "See every step of radiation treatment: first visit, planning scan, daily sessions, weekly checks and follow-up. Know how long each takes and what to bring.",
     "kind": "guide",
     "slug": "your-treatment",
     "medicalAbout": "Radiation therapy",
@@ -914,8 +901,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.85,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "Patient guide",
       "What to expect from radiation treatment.",
@@ -956,7 +942,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "When will I know if it has worked?",
-        "a": "Radiation keeps working after the last session, so the response is usually checked with an examination or a scan two to three months later."
+        "a": "Radiation keeps working after the last session. So the doctor usually checks the response with an examination or a scan two to three months later."
       },
       {
         "q": "Can I eat normally during treatment?",
@@ -974,8 +960,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/plan-your-visit/",
-    "title": "Plan Your Visit to Dr Gaurav Jaswal in Pune",
-    "description": "OPD days and hours, directions to the Talegaon Dabhade, routes from Pune and Maharashtra, what to bring and how to plan a longer stay.",
+    "title": "Plan Your Visit to Dr Gaurav Jaswal, Oncologist in Pune",
+    "description": "OPD days and hours in Talegaon Dabhade and Wagholi, routes from Pune and other towns, reports to carry, and help to plan a longer stay for treatment.",
     "kind": "guide",
     "slug": "plan-your-visit",
     "keywords": [
@@ -985,7 +971,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.8,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "Plan your visit",
       "Where to go, which day, what to bring.",
@@ -1002,7 +988,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Can I come straight from out of town for the first visit?",
-        "a": "Yes. Send your reports on WhatsApp first and the team will suggest the best day, so tests can be done on the same trip where possible."
+        "a": "Yes. Send your reports on WhatsApp first. The team will suggest the best day, so you can do tests on the same trip where possible."
       },
       {
         "q": "Do you see patients on Sundays?",
@@ -1018,7 +1004,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Can I get my reports reviewed before deciding to travel?",
-        "a": "Yes. Send them on WhatsApp. If a second opinion is all you need, it can often be given after reviewing the reports, and a visit planned only if it will help."
+        "a": "Yes. Send them on WhatsApp. If you only need a second opinion, Dr Jaswal can often give it after reading the reports. You plan a visit only if it will help."
       },
       {
         "q": "Can someone come with me?",
@@ -1028,8 +1014,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/second-opinion/",
-    "title": "Cancer Second Opinion in Pune | Dr Gaurav Jaswal",
-    "description": "Get a careful second opinion on a cancer diagnosis or radiation plan, with clear guidance on which reports to send and what the review covers.",
+    "title": "Cancer Second Opinion in Pune | Dr Gaurav Jaswal, MD",
+    "description": "Get a second opinion on your cancer diagnosis or radiation plan from Dr Gaurav Jaswal in Pune. See which reports to send on WhatsApp and what you get back.",
     "kind": "service",
     "slug": "second-opinion",
     "medicalAbout": "Radiation oncology second opinion",
@@ -1040,8 +1026,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.8,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
-    "lastReviewed": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "Second opinion",
       "A careful second look at your reports and plan.",
@@ -1050,8 +1035,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/talks/",
-    "title": "Talks and community | Dr Gaurav Jaswal, Radiation Oncologist, Pune",
-    "description": "Cancer awareness talks and community events with Dr Gaurav Jaswal: a men's health talk on prostate and testicular cancer in Pune, the Nageshwar Hospital inauguration in Pabal, and a Hindi video on rectal cancer.",
+    "title": "Cancer Awareness Talks in Pune | Dr Gaurav Jaswal, MD",
+    "description": "See cancer awareness talks and events by Dr Gaurav Jaswal in Pune: a men's health talk, the Pabal hospital inauguration and a Hindi rectal cancer video.",
     "kind": "guide",
     "slug": "talks",
     "keywords": [
@@ -1061,8 +1046,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.6,
     "changeFrequency": "weekly",
-    "dateModified": "2026-12-10",
-    "lastReviewed": "2026-12-10",
+    "dateModified": "2027-01-02",
     "og": [
       "Talks and community",
       "Cancer care starts before the clinic.",
@@ -1071,8 +1055,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/contact/",
-    "title": "Contact Dr Gaurav Jaswal, Radiation Oncologist in Pune",
-    "description": "Book a consultation with Dr Gaurav Jaswal by WhatsApp or phone. OPD in Talegaon Dabhade and Wagholi, Pune, 9:30 am to 6 pm.",
+    "title": "Contact and Book Dr Gaurav Jaswal, Oncologist in Pune",
+    "description": "Book a visit with Dr Gaurav Jaswal on WhatsApp or call +91 70095 21950. OPD in Talegaon Dabhade and Wagholi, Pune, Monday to Saturday, 9:30 am to 6 pm.",
     "kind": "contact",
     "slug": "contact",
     "keywords": [
@@ -1082,7 +1066,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.85,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-07",
+    "dateModified": "2027-01-02",
     "og": [
       "Contact and booking",
       "Book a consultation on WhatsApp.",
@@ -1224,8 +1208,8 @@ export const seoPages: SeoPage[] = [
   },
   {
     "path": "/patient-guides/",
-    "title": "Patient Guides on Radiation Treatment Decisions | Dr Gaurav Jaswal",
-    "description": "Plain-language patient guides on choosing a radiation oncologist, understanding specialist roles, second opinions, plan reviews and radiation hospitals in Pune.",
+    "title": "Patient Guides on Radiation Treatment | Dr Gaurav Jaswal",
+    "description": "Plain guides for patients on radiation therapy in Pune: choosing a doctor and centre, second opinions, IMRT, SBRT, brachytherapy, TomoTherapy and side effects.",
     "kind": "collection",
     "slug": "patient-guides",
     "keywords": [
@@ -1235,7 +1219,7 @@ export const seoPages: SeoPage[] = [
     ],
     "priority": 0.85,
     "changeFrequency": "monthly",
-    "dateModified": "2026-12-05",
+    "dateModified": "2027-01-02",
     "datePublished": "2026-12-01",
     "og": [
       "Patient guides",

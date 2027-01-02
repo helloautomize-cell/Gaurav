@@ -3,6 +3,7 @@
 // Page behaviour, animations, interactive tools and menus.
 import { useEffect } from "react";
 import { createRuntime } from "@/lib/runtime";
+import { trackEvent } from "@/lib/track";
 
 function run() {
   const __rt = createRuntime();
@@ -58,7 +59,7 @@ const cv=$('#dots2');if(cv){const cx=cv.getContext('2d');let pts=[],mouse={x:-99
 
 
 /* booking form: validation + WhatsApp hand-off (kit M6) */
-const WA_NUM='917009521950',DOC='Dr Gaurav Jaswal',DOMAIN='drgauravjaswal.com';
+const WA_NUM='917009521950',DOC='Dr Gaurav Jaswal',DOMAIN=location.host;
 const f=$('#bkf'),esum=$('#esum'),sent=$('#sent'),fact=$('#fact'),msgEl=$('#pmsg'),typ=$('#ptyp');
 const LOCN={tal:'Talegaon Dabhade',wag:'Wagholi (Tuesday OPD)'};
 const today0=()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}));n.setHours(0,0,0,0);return n};
@@ -69,25 +70,24 @@ const normPhone=v=>{let x=(v||'').replace(/[^\d]/g,'');if(x.startsWith('0091'))x
 const fmtDate=s=>{if(!s)return'Flexible';const[y,m,dd]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})};
 const vals=()=>{const e=f.elements;return{name:clean(e.name.value),phone:e.phone.value,age:e.age.value.trim(),unit:(f.querySelector('[name=unit]:checked')||{}).value||'Years',reason:e.reason.value,loc:e.loc.value,date:e.date.value,tod:(f.querySelector('[name=tod]:checked')||{}).value||'',city:clean(e.city.value),minor:e.minor.checked,guardian:clean(e.guardian.value),consent:e.consent.checked,hp:e.company.value}};
 const validate=v=>{const er=[];
- if(v.name.length<2||v.name.length>80)er.push(['name','Please enter the patient’s name.']);
+ if(v.name.length<2||v.name.length>80)er.push(['name','Please enter the patient\'s name.']);
  const p=normPhone(v.phone);if(!/^[6-9]\d{9}$/.test(p))er.push(['phone','Please enter a 10 digit Indian mobile number.']);
- const a=+v.age;if(!v.age||isNaN(a)||a<0||(v.unit==='Years'&&a>120)||(v.unit==='Months'&&a>23))er.push(['age','Please enter the patient’s age.']);
+ const a=+v.age;if(v.age&&(isNaN(a)||a<0||(v.unit==='Years'&&a>120)||(v.unit==='Months'&&a>23)))er.push(['age','Please check the patient\'s age.']);
  if(!v.reason)er.push(['reason','Please choose a reason for the visit.']);
- if(!v.loc)er.push(['loc','Please choose where you would like to be seen.']);
- if(!v.date)er.push(['date','Please choose a preferred date.']);else{const[y,m,dd]=v.date.split('-').map(Number);const dt=new Date(y,m-1,dd);const t=today0();const mx=new Date(t);mx.setDate(mx.getDate()+60);const wd=dt.getDay();
+ if(v.date){const[y,m,dd]=v.date.split('-').map(Number);const dt=new Date(y,m-1,dd);const t=today0();const mx=new Date(t);mx.setDate(mx.getDate()+60);const wd=dt.getDay();
   if(dt<t)er.push(['date','Please choose today or a later date.']);else if(dt>mx)er.push(['date','Please choose a date within the next 60 days.']);
   else if(wd===0)er.push(['date',`${DOC} does not consult on Sundays. Please choose another day.`]);
   else if(v.loc==='tal'&&wd===2)er.push(['date',`${DOC} is at the Wagholi OPD on Tuesdays. Please choose another day, or switch to Wagholi.`]);
   else if(v.loc==='wag'&&wd!==2)er.push(['date','The Wagholi OPD is on Tuesdays only. Please choose a Tuesday, or switch to Talegaon Dabhade.'])}
  const under=v.age&&(v.unit==='Months'||+v.age<18);
- if(under&&!v.minor)er.push(['minor','The patient is under 18. Please tick the box and add a parent or guardian’s name.']);
- if(v.minor&&v.guardian.length<2)er.push(['guardian','Please enter the parent or guardian’s name.']);
+ if(under&&!v.minor)er.push(['minor','The patient is under 18. Please tick the box and add a parent or guardian\'s name.']);
+ if(v.minor&&v.guardian.length<2)er.push(['guardian','Please enter the parent or guardian\'s name.']);
  if(!v.consent)er.push(['consent','Please agree to be contacted about this appointment.']);
  return er};
 const message=v=>{const p=normPhone(v.phone);const L=[`Hello ${DOC}, I would like to request an appointment.`,''];
  const add=(k,x)=>{if(x)L.push(`*${k}:* ${x}`)};
  add('Patient name',v.name);add('Mobile',/^[6-9]\d{9}$/.test(p)?'+91 '+p.slice(0,5)+' '+p.slice(5):clean(v.phone));add('Age',v.age?`${v.age} ${v.unit.toLowerCase()}`:'');add('Reason',v.reason);add('Location',LOCN[v.loc]||'');add('Preferred date',v.date?fmtDate(v.date):'');add('Time of day',v.tod);add('City',v.city);if(v.minor)add('Parent or guardian',v.guardian);
- L.push('');if(v.consent)L.push(`I agree to be contacted by ${DOC}’s clinic about this appointment.`);if(v.minor&&v.guardian)L.push('I am the parent or guardian of the patient and I consent to this request.');L.push(`Sent from ${DOMAIN}`);
+ L.push('');if(v.consent)L.push(`I agree to be contacted by ${DOC}\'s clinic about this appointment.`);if(v.minor&&v.guardian)L.push('I am the parent or guardian of the patient and I consent to this request.');L.push(`Sent from ${DOMAIN}`);
  let m=L.join('\n');return m.slice(0,1500)};
 const url=v=>`https://wa.me/${WA_NUM}?text=${encodeURIComponent(message(v))}`;
 /* live preview */
@@ -102,6 +102,8 @@ const showErr=er=>{clearErr();er.forEach(([k,m])=>{const el=f.elements[k];const 
  esum.innerHTML='<b tabindex="-1">Please check '+(er.length===1?'one thing':er.length+' things')+'</b><ul>'+er.map(([k,m])=>`<li><a href="#f-${k}">${m}</a></li>`).join('')+'</ul>';esum.hidden=false;esum.querySelector('b').focus();
  esum.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();const t=$(a.getAttribute('href'));t.focus();t.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})})};
 f.addEventListener('submit',e=>{e.preventDefault();const v=vals();if(v.hp)return;const er=validate(v);if(er.length){showErr(er);return}clearErr();
+ if(navigator.onLine===false){esum.innerHTML='<b tabindex="-1">You are offline</b><p>Your details are still here. Check your internet and press Send again, or call +91 70095 21950.</p>';esum.hidden=false;esum.querySelector('b').focus();return}
+ trackEvent('form_submit',{form_name:'appointment_request'});
  const u=url(v);if(matchMedia('(pointer: coarse)').matches)location.href=u;else{const w=window.open(u,'_blank');if(w){try{w.opener=null}catch(_){}}else location.href=u}
  $('#again').href=u;fact.hidden=true;sent.classList.add('on');sent.querySelector('h3').focus()});
 $('#edit').onclick=()=>{sent.classList.remove('on');fact.hidden=false;f.elements.name.focus()};

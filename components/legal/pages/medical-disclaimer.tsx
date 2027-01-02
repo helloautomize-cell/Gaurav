@@ -78,7 +78,7 @@ const medicalDisclaimer: LegalContent = {
       plain: "Teaching images are not treatment plans.",
       blocks: [
         { type: "p", children: <>Images, diagrams, dose-colour illustrations and treatment-plan examples on this website are simplified educational tools. They are not your CT scan, contours, dose prescription or approved treatment plan.</> },
-        { type: "p", children: <>AI-generated or illustrative images are labelled where used. They should not be interpreted as photographs of real patients or proof of a result. Real planning images and dose distributions must be reviewed inside the treating centre’s medical record and planning system.</> },
+        { type: "p", children: <>AI-generated or illustrative images are labelled where used. They should not be interpreted as photographs of real patients or proof of a result. Real planning images and dose distributions must be reviewed inside the treating centre's medical record and planning system.</> },
       ],
     },
     {

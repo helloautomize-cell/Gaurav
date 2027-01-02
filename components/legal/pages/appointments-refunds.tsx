@@ -75,7 +75,7 @@ const appointmentsRefunds: LegalContent = {
       title: "Consultation fees and payment",
       plain: "Fees should be known before the consultation.",
       blocks: [
-        { type: "p", children: <>The consultation fee is shared when you book or at registration. Payment methods and receipts are handled through the clinic or hospital’s normal billing process.</> },
+        { type: "p", children: <>The consultation fee is shared when you book or at registration. Payment methods and receipts are handled through the clinic or hospital's normal billing process.</> },
         { type: "p", children: <>Hospital registration, imaging, laboratory tests, medicines, procedures, admissions and radiation treatment are usually billed separately by the treating centre. Always ask which charges are included in a particular estimate.</> },
       ],
     },
@@ -99,11 +99,11 @@ const appointmentsRefunds: LegalContent = {
         { type: "ul", items: [
           <><strong>Consultation:</strong> if the appointment is cancelled before the consultation and a payment was taken in advance, ask the clinic or hospital desk for the applicable refund or adjustment.</>,
           <><strong>Imaging or planning:</strong> once a scan, contrast study, mask-making, simulation or planning work has begun, costs already incurred may not be refundable.</>,
-          <><strong>Radiation course:</strong> unused treatment sessions may be adjusted or refunded according to the treating centre’s billing policy after deducting services already provided.</>,
+          <><strong>Radiation course:</strong> unused treatment sessions may be adjusted or refunded according to the treating centre's billing policy after deducting services already provided.</>,
           <><strong>Medical reasons:</strong> if treatment must stop or change for medical reasons, the treating team and billing office should explain the adjustment process.</>,
-          <><strong>Insurance or third-party payment:</strong> refunds may need to follow the insurer or third-party administrator’s process.</>,
+          <><strong>Insurance or third-party payment:</strong> refunds may need to follow the insurer or third-party administrator's process.</>,
         ] },
-        { type: "p", children: <>Keep receipts and payment references. Refund timing can depend on the original payment method and the hospital’s accounts process. No refund policy can override statutory rights or written terms given at billing.</> },
+        { type: "p", children: <>Keep receipts and payment references. Refund timing can depend on the original payment method and the hospital's accounts process. No refund policy can override statutory rights or written terms given at billing.</> },
       ],
     },
     {
@@ -113,7 +113,7 @@ const appointmentsRefunds: LegalContent = {
       plain: "Tell the treatment team before missing a session; do not decide on your own.",
       blocks: [
         { type: "p", children: <>Radiation schedules are planned carefully. An occasional machine-service delay or unavoidable personal emergency can happen, but repeated or unexplained gaps may affect treatment in some situations.</> },
-        { type: "p", children: <>If you are unwell, travelling, or unable to attend, inform the treatment team as early as possible. They will advise whether the session can be rescheduled or whether review is needed. Billing adjustments, if any, follow the treating centre’s policy.</> },
+        { type: "p", children: <>If you are unwell, travelling, or unable to attend, inform the treatment team as early as possible. They will advise whether the session can be rescheduled or whether review is needed. Billing adjustments, if any, follow the treating centre's policy.</> },
       ],
     },
     {
@@ -134,9 +134,9 @@ const appointmentsRefunds: LegalContent = {
       blocks: [
         { type: "details", items: [
           { q: "Can I book on WhatsApp?", a: <p>Yes. Send a short request and the team will confirm availability. Do not include detailed medical information until asked.</p> },
-          { q: "Can someone else book for me?", a: <p>Yes. They should share the patient’s name, age, contact number, city, diagnosis or reason for visit, and their relationship to the patient.</p> },
+          { q: "Can someone else book for me?", a: <p>Yes. They should share the patient's name, age, contact number, city, diagnosis or reason for visit, and their relationship to the patient.</p> },
           { q: "Will I definitely be seen at the exact time?", a: <p>The team tries to keep appointments on time, but consultations can run longer when reports are complex or a patient needs urgent attention.</p> },
-          { q: "Are radiation sessions refundable if treatment stops?", a: <p>Unused sessions may be adjusted according to the treating centre’s billing policy, after deducting services already used. Ask the billing office for the written position.</p> },
+          { q: "Are radiation sessions refundable if treatment stops?", a: <p>Unused sessions may be adjusted according to the treating centre's billing policy, after deducting services already used. Ask the billing office for the written position.</p> },
           { q: "What if the machine is down?", a: <p>The treatment team will tell you how the schedule will be adjusted. Safety and correct treatment come first.</p> },
         ] },
       ],
