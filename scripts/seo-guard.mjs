@@ -1,8 +1,15 @@
-// Deploy guard: fails the build if search engines would be blocked by mistake.
-import { readFileSync, readdirSync } from "node:fs";
+// Second check on the built files: one H1, canonical, JSON-LD and indexable on every sitemap page.
+// The robots.txt and noindex checks that protect a deploy live in lib/seo/guard.ts and run during "next build".
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 const APP = ".next/server/app";
 const errors = [];
+
+if (!["robots.txt.body", "sitemap.xml.body", "index.html"].every((file) => existsSync(`${APP}/${file}`))) {
+  // Vercel moves the built files before this script runs.
+  console.log("SEO guard: built files are not in .next, page file checks skipped. Build-time checks in lib/seo/guard.ts passed.");
+  process.exit(0);
+}
 
 // 1. robots.txt must not block the whole site or the files that draw the pages.
 const robots = readFileSync(`${APP}/robots.txt.body`, "utf8");

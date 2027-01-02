@@ -1,3 +1,4 @@
+import { assertRobotsAllowed } from "@/lib/seo/guard";
 import { SITE_URL } from "@/lib/seo/url";
 
 const AGENTS = [
@@ -37,7 +38,7 @@ export function GET() {
     `Sitemap: ${SITE_URL}/sitemap.xml`,
     "",
   ].join("\n");
-  return new Response(body, {
+  return new Response(assertRobotsAllowed(body), {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",
       "Cache-Control": "public, max-age=3600",

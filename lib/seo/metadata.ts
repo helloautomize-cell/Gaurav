@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "../site";
+import { assertIndexable } from "./guard";
 import { isIndexable } from "./indexing";
 import { getSeoPage, type SeoPage } from "./pages";
 import { abs } from "./url";
@@ -33,6 +34,7 @@ function robots() {
 }
 
 export function metadataForPage(page: SeoPage): Metadata {
+  assertIndexable(page.path, isIndexable);
   const description = fitDescription(page.description);
   const articleTypes = new Set(["condition", "technique", "guide", "service"]);
   const type = articleTypes.has(page.kind) ? "article" : "website";
