@@ -617,7 +617,7 @@ export const seoPages: SeoPage[] = [
       },
       {
         "q": "Is it worth it if the cancer is advanced?",
-        "a": "Yes. Palliative radiation is one of the most effective ways to improve comfort, and it is quick and well tolerated."
+        "a": "Yes. Palliative radiation is a standard way to improve comfort, and it is quick and well tolerated."
       },
       {
         "q": "What is a pain flare?",

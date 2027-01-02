@@ -3,7 +3,7 @@ import { publicSeoPages } from "@/lib/seo/pages";
 import { site } from "@/lib/site";
 import { abs } from "@/lib/seo/url";
 
-/** Real photos only. AI-made illustrations are left out of the image sitemap. */
+/** Only clinic and event photographs are listed in the image sitemap. */
 const IMAGES: Record<string, string[]> = {
   "/": [site.portrait.path],
   "/about/": [site.portrait.path],
